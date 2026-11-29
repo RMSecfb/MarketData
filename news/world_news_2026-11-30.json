@@ -1,0 +1,149 @@
+{
+  "generated_at": "2026-11-29T23:17:32.639235+00:00",
+  "date": "2026-11-30",
+  "window_hours": 24,
+  "model": "openai/gpt-oss-120b",
+  "headline_count": 70,
+  "feeds": [
+    {
+      "name": "Google News 商業",
+      "ok": true,
+      "count": 43
+    },
+    {
+      "name": "Google News 國際",
+      "ok": true,
+      "count": 42
+    },
+    {
+      "name": "Google News 市場",
+      "ok": true,
+      "count": 99
+    },
+    {
+      "name": "Google News 亞洲",
+      "ok": true,
+      "count": 17
+    },
+    {
+      "name": "Google News 台灣財經",
+      "ok": true,
+      "count": 34
+    },
+    {
+      "name": "CNBC",
+      "ok": true,
+      "count": 9
+    },
+    {
+      "name": "BBC Business",
+      "ok": true,
+      "count": 6
+    }
+  ],
+  "status": "ok",
+  "note": "",
+  "items": [
+    {
+      "market": "bond",
+      "market_name": "債市",
+      "title": "美國聯邦信託銀行倒閉",
+      "summary": "美國監管機構關閉United Fidelity Bank，為2024年以來最大銀行倒閉，First Citizens接手22家分行。",
+      "sources": [
+        {
+          "title": "Regulators close United Fidelity Bank in largest U.S. bank failure since 2024",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQWgxZS11dXZ1VEt5dXlIQXRyWnZ1NWJTVmI5TS16eFV2V2ZPbkxlZHQwaDN6TmY4RU5uZ3V0VGdLQ1M4OTVYcXROM2lfVXNVaHc3UV9uMF9kdFRBcTBROVhZdjZ4SFdVVmh5QjRoc0hXMFpwNFhxZ21Vb3dRdlU2TzVmSDlKVUU3RGRoaUJwcDEzWEhlcFpCeUZBXzRWdmM2YnJpSExDUDZnWjRxTmNNMWs5U01DaUhpN183QWw3QzRydw?oc=5",
+          "source": "The Washington Post",
+          "published": "2026-11-29T22:32:34+00:00"
+        },
+        {
+          "title": "美國爆近2年最大銀行倒閉案！涉及59億美元資產 第一公民銀行接手22家分行",
+          "url": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxNRFRxRTZUSC02ek4xQmh2bEtVZy04ZkNQeU0tZk1CdGx4X1ZtZmpRQWdUVXN1T0t1dmQ4YUk5eVRyemFRQWRCNkRYTnBTWGtDQ0E3WGg5ajI0Wm9WOEdTVTJ5cUJ5WkRQSmJMUXpiYWRWT3U1M2tId3BKckJEZms4TW0zaVFTYUViS0JiUmJ5UkJSWHEwbG15QnRlTkpvLVdqSk5CSm1MYnBQWkdUTTRKcGlHaUdHZ3VlcnJmLW1YcjZyLU5TZE5PanRDM2p6U2Z4U0JnVlB3NHpXMHdwNVVnUlFsMDU4N2hzUjdUZTREMDBaZTVDVXRRbC1RRGZhT1ZPX241NUVrd0hydWF6OER2dzlkZDdWeXprYkNZQ3lkMFFlN2FNZWRvTi0wd0ZlVVNicWRtZVkzZ19rcExHczlRQnc2MlNwNVB6UW91dTVVMjl3Z1RfeG1wUXFfMmpYRm1OaFlMcHNuUV94Tjdpa3N0NVhNVnkxX0FhY2dFdnRhamVFUUFqcDlXR0lOVVBXYURzSjduX005WWZnRnRUWFZRaGtOTkRtN0VPVDQzUmgycmlNVWlrZDhQY3N1LWItbnFXd2c?oc=5",
+          "source": "Yahoo股市",
+          "published": "2026-11-29T10:50:00+00:00"
+        }
+      ]
+    },
+    {
+      "market": "equity",
+      "market_name": "股市",
+      "title": "西班牙大選右派領先結果",
+      "summary": "西班牙選舉初步結果顯示右派聯盟領先，桑切斯承認失敗。",
+      "sources": [
+        {
+          "title": "Spain Election Live Updates: Early Results Show Right-Wing Bloc Ahead",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1obm5idE84MnZhcEo2ZjhPWkZLMDNWSDMtSVRQVmZwQ2lFbTRueTZCT3VQdm9EaExaaXNKTDV1WWJuLTcwWFJaQWJXZHExT0JHX2JrN1Ryem42bG5ZcmhZMWppVDVQbjIteXRRVlVJS3BaZ1c0NWtF?oc=5",
+          "source": "The New York Times",
+          "published": "2026-11-29T21:41:14+00:00"
+        },
+        {
+          "title": "Spain's Sanchez concedes defeat in election that could pull Madrid closer to Trump’s Washington",
+          "url": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
+          "source": "CNBC",
+          "published": "2026-11-29T22:26:45+00:00"
+        }
+      ]
+    },
+    {
+      "market": "equity",
+      "market_name": "股市",
+      "title": "台灣地方選舉民進黨獲勝",
+      "summary": "台灣地方選舉中民進黨取得多項勝利，影響本地股市走向。",
+      "sources": [
+        {
+          "title": "DPP gains ground in Taiwan local elections; KMT keeps lead, Chiang Wan-an re-elected as Taipei City mayor, Taiwan votes to abolish nuclear-free policy, and more...",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MUVJ0TlJ6bkNZWXZpZlhjbGJkMnNqRmRSVUQtbnA0SVJ6b2trQ2dhZGpNQWdCd2dlSVpqSW1DOHl3b3kxdmRYdUxXVWpnRUZtVWtQUUdKbmhvSkVxa3dwVEZXY3o?oc=5",
+          "source": "Rti 中央廣播電臺",
+          "published": "2026-11-29T07:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "market": "fx",
+      "market_name": "匯市",
+      "title": "中國推動人民幣跨境交易",
+      "summary": "中國推動人民幣跨境交易，並以一帶一路合作為支撐。",
+      "sources": [
+        {
+          "title": "China pushes for yuan transactions, BRI-backed cooperation",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbkZXQ19XQjF1VERuQXM4YW1JajZwaURPcjR0VTZvRmZocXIwazhLOGhCNXRucXlVTjJMb291X3V0Z0JRYXVpY2pnOEtfMk1OLS1WcDU5WnY1U2hSOFlMeFppemJSbFZNa2hHcWlkZXlVb0FTVG9yUUNUbUFXbVpzdG1oQTNvQjE5cFh0ZGdMdEJSaGdqTWh1cFRkNUN0UjZfSFE4LVpR?oc=5",
+          "source": "The Kathmandu Post",
+          "published": "2026-11-29T14:43:23+00:00"
+        }
+      ]
+    },
+    {
+      "market": "macro",
+      "market_name": "總經",
+      "title": "OPEC+未就2027決策取得共識",
+      "summary": "OPEC+在2027年關鍵決策上未取得進展，顯示成員間分歧。",
+      "sources": [
+        {
+          "title": "OPEC+ fails to make progress on key 2027 decisions as rifts emerge",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVd0djVRVUhUenVMUUhzbUtiV1JDbEozenJyMTNwUHRuMFdQdi16bGVrT0Y4SFN2UmFIcG1YSC0tYWRTVWdKLThRUUY3dGFHano0XzlLeUNmelIxS0pGR0xHdVpKVXIwTVNPdTByQ3M5MjFGMDV2VngySXJzM3ZoTG1tOWFaeDdyRTJJcUtHMUxHNFNvcVhqa2hxZHZtaUNsZWRRcFRlbTlMVVgtUEQ5Sm9xRHpCYl92Ync?oc=5",
+          "source": "Reuters",
+          "published": "2026-11-29T19:13:52+00:00"
+        }
+      ]
+    },
+    {
+      "market": "fx",
+      "market_name": "匯市",
+      "title": "胡塞組織襲擊沙特天然氣設施",
+      "summary": "胡塞組織宣稱襲擊沙特的天然氣設施及吉達港。",
+      "sources": [
+        {
+          "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16aE9nZmExSWducDdyMGRiNHBrTUtwZ1pzdTlNSnRPQTY1TWsyWjBRU1BRcXVFN3ZBNGk0b1lxckZqajF2b1BSeG9tX255VC1DOGNaWmZNV3d5WEU?oc=5",
+          "source": "BBC",
+          "published": "2026-11-29T21:25:49+00:00"
+        }
+      ]
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2381,
+    "completion_tokens": 2500,
+    "total_tokens": 4881
+  }
+}

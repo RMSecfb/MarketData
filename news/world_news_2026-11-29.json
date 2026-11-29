@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T23:17:22.204401+00:00",
+  "generated_at": "2026-11-29T03:46:47.204279+00:00",
   "date": "2026-11-29",
   "window_hours": 24,
   "model": "openai/gpt-oss-120b",
@@ -8,12 +8,12 @@
     {
       "name": "Google News 商業",
       "ok": true,
-      "count": 37
+      "count": 43
     },
     {
       "name": "Google News 國際",
       "ok": true,
-      "count": 28
+      "count": 31
     },
     {
       "name": "Google News 市場",
@@ -23,12 +23,12 @@
     {
       "name": "Google News 亞洲",
       "ok": true,
-      "count": 27
+      "count": 44
     },
     {
       "name": "Google News 台灣財經",
       "ok": true,
-      "count": 25
+      "count": 21
     },
     {
       "name": "CNBC",
@@ -41,8 +41,137 @@
       "count": 4
     }
   ],
-  "status": "llm_error",
-  "note": "模型呼叫失敗，今日不產生摘要",
-  "items": [],
-  "error": "RuntimeError: Groq HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}}\n"
+  "status": "ok",
+  "note": "",
+  "items": [
+    {
+      "market": "bond",
+      "market_name": "債市",
+      "title": "美國聯邦監管關閉United Fidelity銀行",
+      "summary": "聯邦監管機構關閉United Fidelity，為自2024以來最大美國銀行關閉案。",
+      "sources": [
+        {
+          "title": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNX3hCbjBXZThOZm1DZlNJa2MwZ0VDMFJFUXkwbDBNc2RlTmUtY1B5N0t0MlVPM0wySDh6TkxuY2daN0hHOWVyREdvTjhaWmcyRVpYcHdFc29adU1LRFRLS3R2aUEtcjVEdXBISUVDUXFsemdXa1ZpQXFjY3ZtSnhVeHdsR1NpMUN5elVtY21hNEZBUQ?oc=5",
+          "source": "NPR",
+          "published": "2026-11-29T02:03:19+00:00"
+        }
+      ]
+    },
+    {
+      "market": "equity",
+      "market_name": "股市",
+      "title": "美股科技股修正 輝達跌38%",
+      "summary": "美股科技股進入修正，Nvidia股價下跌38%，成市場震央。",
+      "sources": [
+        {
+          "title": "美股陷修正科技股摔入熊市 輝達重挫38%成震央",
+          "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOVnVYVnlJS0prMXc1eEpEVUZ2eXVNa2pqY0ZhaHhQRDJPTEpqcmZEbDNrSmJkcWxLVEYzREMtUFFTZTlOWnlXdUxkYkdHa1h1WktQQ3FEa25OZ3hLTnBTaHNPTkJrSG9ocngxRWJmNzJYU2h2Y2dmMVdFZG9YUFJjSWp5OGlpSTctVHpFdlNGNGc4dm9jOVNzVk1lcFBfenlSdmRqTU9kS2tQNFRQd2NBYzdNSEZ5M0hIb25yVl9FY1dxa3ptLW1SaWZ5dUpHRW5DU2dfNW1SMndQaTRNOGVXMl84UmtlOEljSnl6V0xIUFVYcVAyZlpoT050VUloYTcyTkE2a1JiWFI1Y0djQWU2c0s4UmY1OFV1dUh3UTN0ZThvNWVQdDVNUEppTTRMUHVkOWhmLWsyYmRaZGRVTm9FSUFUeWw?oc=5",
+          "source": "Yahoo股市",
+          "published": "2026-11-28T15:23:35+00:00"
+        }
+      ]
+    },
+    {
+      "market": "fx",
+      "market_name": "匯市",
+      "title": "美元兌日圓逼近160 日元獲支撐",
+      "summary": "USD/JPY接近160，日元獲支撐，市場預期日本央行於12月會議前加碼。",
+      "sources": [
+        {
+          "title": "Yen Finds Support as USD/JPY Nears 160 and BoJ Bets Build Ahead of December Meeting",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObzdrNUhiZEpKUnA4TVJSY0xnUTAtVDdCeWlEc01aODMxaDBTV2F4NnN3RDFaTnU3V2lod3VQVHJqMzZ1NHh4R1lYWGJoMU9uYm5USWtOOXJFM2xIVkFpSjZxNGZ5UVpwQ0ROUktsMHdqRHBaVXBYbU5UNlV2QkRLWjZHaDFPbE5MNUxfQkhmdWlUQkluVFJralV0dy1SeDZibkxhS25VWnF0bDFfTktRTE9IVlhZd1dhbGdRTnJQSVN6X0NiUVF5YkhRSkI?oc=5",
+          "source": "VT Markets",
+          "published": "2026-11-28T20:46:33+00:00"
+        }
+      ]
+    },
+    {
+      "market": "bond",
+      "market_name": "債市",
+      "title": "韓國穩定基金啟動 債市警示",
+      "summary": "韓國啟動股市穩定基金，規模達10.76兆韓元，市場警示債券波動。",
+      "sources": [
+        {
+          "title": "Bond Market Alert as Stabilization Fund Activation Looms",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcE5pTEoyYm9xZzRHRmt2VFZQWFZZcDRLUzk1cS1jOTdUS2tRbE10dTB3cjZGTWRLT2hDNTkyU0ZyQkRUdmVRVEl5d0gwOXRGQnFHaXBtZ1lIMm9meEltemYwTXJ6dGszMUlaNFVESmdpOUZvamI5aGRCcDFBNE1fNlVSaHk5aWtfUjQ1Z0ZB?oc=5",
+          "source": "조선일보",
+          "published": "2026-11-29T02:52:11+00:00"
+        },
+        {
+          "title": "Stock Market Stabilization Fund readies 10.76 trillion won deployment; expansion to 20 trillion won range under review",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB4NWlHdUQwb3ZmMW1PSzJLQlhOUmh2WXpBRUV0dHdCcFFCSVZWY0lmdmc1VDN4OTctM2hDNzRWME1zdV9PanJ4NVBmZlVHdE52Q1lzZkN0a1JsbDBRb01mTzdB?oc=5",
+          "source": "재경일보",
+          "published": "2026-11-29T02:35:03+00:00"
+        },
+        {
+          "title": "Financial authorities to hold market review meeting on the 30th; discuss implementation of Stock Market Stabilization Fund",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1qR1hPend3QW5wSmpYQ3VzcmxYb1ZFbEV0eVlUc2xuWDlqNnBZaVZqX3RicFBzYjZWbWVOUnBES1N6MTYyYVl5aEtXd3dHaFVXNG1oWUg5TDRyX2hCR1RBVTRB?oc=5",
+          "source": "재경일보",
+          "published": "2026-11-29T02:10:11+00:00"
+        }
+      ]
+    },
+    {
+      "market": "macro",
+      "market_name": "總經",
+      "title": "中國加推台灣統一政策",
+      "summary": "中國在地方選舉結果後，重啟台灣統一推動，影響兩岸及區域局勢。",
+      "sources": [
+        {
+          "title": "China renews Taiwan reunification push following local election results By Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTzVWWWdMZjdpOXdMTEpvX1hpUGZUSl9kSXRmd1JxMlU0dmRqbC1ZMFFIdFZRWXRzM0NIM1ppSnRORDkwT0dtVGdTaFJJOTZxRVIycHh6aFZHSEJvak96ZG9YMGhyRWJ5NlMzTnlzSkt5c1dZWXowamo0X0ttTzg1R2FoaHBxTEpLeGQwVGtfS2otSGJCWElzOTl4V1BtamE5ekliV0FZWjBHc0lidm1JTUVzT0xrVkVKS25iRTdRNA?oc=5",
+          "source": "Investing.com Nigeria",
+          "published": "2026-11-29T03:22:20+00:00"
+        }
+      ]
+    },
+    {
+      "market": "macro",
+      "market_name": "總經",
+      "title": "法國聲援荷蘭 抗美出口管制",
+      "summary": "法國支持荷蘭，反對美國加強對中國的出口管制，涉及歐洲貿易政策。",
+      "sources": [
+        {
+          "title": "法國聲援荷蘭！反對美國強化管制對中出口陣營再添一員| 全球財經| 全球",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBVVDFnXzhKaDBOQW9vZWVvbDF3UmxsVHJJVmoxNUFERXFaMGRTODNpTHpRMGkzbnNxc3Z3U2hOdEdNT1gtLXNCdnRQZ0paUWli?oc=5",
+          "source": "UDN",
+          "published": "2026-11-28T09:21:47+00:00"
+        }
+      ]
+    },
+    {
+      "market": "macro",
+      "market_name": "總經",
+      "title": "烏克蘭深度襲擊擴大至俄",
+      "summary": "烏克蘭的深度襲擊規模擴大，波及俄羅斯及其他地區，提升地緣政治風險。",
+      "sources": [
+        {
+          "title": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNFZjQ2xkMHo2aUpiZUIwaVp4UlV6U1k3R3gyMGFVS1RRS1VpSUFGNzZzcEVEZXBWRE8tdk9wLU13WWlNaFdRV1IxeTZnbi1UMm1Vb1dMNTIxU2lvWlhyTWU0OWNITEs1anYyRDliUTZqdHFLck42TVNPWXA3eUFYX3V3Nnd3aWVaWUFkRUpiQQ?oc=5",
+          "source": "The New York Times",
+          "published": "2026-11-28T20:20:41+00:00"
+        }
+      ]
+    },
+    {
+      "market": "macro",
+      "market_name": "總經",
+      "title": "沙烏地調整Vision 2030支出",
+      "summary": "沙烏地阿拉伯在經濟與安全壓力下調整Vision 2030支出計畫，影響能源市場。",
+      "sources": [
+        {
+          "title": "Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
+          "url": "https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html",
+          "source": "CNBC",
+          "published": "2026-11-28T06:00:01+00:00"
+        }
+      ]
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2361,
+    "completion_tokens": 2342,
+    "total_tokens": 4703
+  }
 }

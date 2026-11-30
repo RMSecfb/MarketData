@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T23:17:32.639235+00:00",
-  "date": "2026-11-30",
+  "generated_at": "2026-11-30T23:17:32.445081+00:00",
+  "date": "2026-12-01",
   "window_hours": 24,
   "model": "openai/gpt-oss-120b",
   "headline_count": 70,
@@ -8,12 +8,12 @@
     {
       "name": "Google News 商業",
       "ok": true,
-      "count": 43
+      "count": 48
     },
     {
       "name": "Google News 國際",
       "ok": true,
-      "count": 42
+      "count": 53
     },
     {
       "name": "Google News 市場",
@@ -23,127 +23,173 @@
     {
       "name": "Google News 亞洲",
       "ok": true,
-      "count": 17
+      "count": 29
     },
     {
       "name": "Google News 台灣財經",
       "ok": true,
-      "count": 34
+      "count": 42
     },
     {
       "name": "CNBC",
       "ok": true,
-      "count": 9
+      "count": 25
     },
     {
       "name": "BBC Business",
       "ok": true,
-      "count": 6
+      "count": 16
     }
   ],
   "status": "ok",
   "note": "",
   "items": [
     {
-      "market": "bond",
-      "market_name": "債市",
-      "title": "美國聯邦信託銀行倒閉",
-      "summary": "美國監管機構關閉United Fidelity Bank，為2024年以來最大銀行倒閉，First Citizens接手22家分行。",
+      "market": "macro",
+      "market_name": "總經",
+      "title": "美聯儲多項監管與流動性措施加劇市場關注",
+      "summary": "美國銀行使用聯儲回購設施 650 億美元、聯儲接近完成巴塞爾資本計畫、推進銀行監督與壓力測試改革。",
       "sources": [
         {
-          "title": "Regulators close United Fidelity Bank in largest U.S. bank failure since 2024",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQWgxZS11dXZ1VEt5dXlIQXRyWnZ1NWJTVmI5TS16eFV2V2ZPbkxlZHQwaDN6TmY4RU5uZ3V0VGdLQ1M4OTVYcXROM2lfVXNVaHc3UV9uMF9kdFRBcTBROVhZdjZ4SFdVVmh5QjRoc0hXMFpwNFhxZ21Vb3dRdlU2TzVmSDlKVUU3RGRoaUJwcDEzWEhlcFpCeUZBXzRWdmM2YnJpSExDUDZnWjRxTmNNMWs5U01DaUhpN183QWw3QzRydw?oc=5",
-          "source": "The Washington Post",
-          "published": "2026-11-29T22:32:34+00:00"
+          "title": "US banks tap Fed repo facility for $65 billion as month-end funding pressure weighs",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWDZpdXRxbzJRVnNXcVlUbGN0dnk5Q0xsSzhxZWlQTnRZZXBIWGwwckJvTXRLTFBxODA5OVllT0N5alk1WnZJUDdSWEZqSWI4enJmMk5EdTM3eWJTeVBWMUMzLVdjTEJWQzV3eHZXdHpiQTVKQXRFSlduZHp0ZEZlYU5QNFZNclJ1UV9OZXZyMVdob1gySUlwYk10czhOWHZVT1I2UF9LdWJOZGtyOVZKRm5OT3NVYUhSbGNrQzVSYTNHZXFWRU1N?oc=5",
+          "source": "Reuters",
+          "published": "2026-11-30T22:53:32+00:00"
         },
         {
-          "title": "美國爆近2年最大銀行倒閉案！涉及59億美元資產 第一公民銀行接手22家分行",
-          "url": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxNRFRxRTZUSC02ek4xQmh2bEtVZy04ZkNQeU0tZk1CdGx4X1ZtZmpRQWdUVXN1T0t1dmQ4YUk5eVRyemFRQWRCNkRYTnBTWGtDQ0E3WGg5ajI0Wm9WOEdTVTJ5cUJ5WkRQSmJMUXpiYWRWT3U1M2tId3BKckJEZms4TW0zaVFTYUViS0JiUmJ5UkJSWHEwbG15QnRlTkpvLVdqSk5CSm1MYnBQWkdUTTRKcGlHaUdHZ3VlcnJmLW1YcjZyLU5TZE5PanRDM2p6U2Z4U0JnVlB3NHpXMHdwNVVnUlFsMDU4N2hzUjdUZTREMDBaZTVDVXRRbC1RRGZhT1ZPX241NUVrd0hydWF6OER2dzlkZDdWeXprYkNZQ3lkMFFlN2FNZWRvTi0wd0ZlVVNicWRtZVkzZ19rcExHczlRQnc2MlNwNVB6UW91dTVVMjl3Z1RfeG1wUXFfMmpYRm1OaFlMcHNuUV94Tjdpa3N0NVhNVnkxX0FhY2dFdnRhamVFUUFqcDlXR0lOVVBXYURzSjduX005WWZnRnRUWFZRaGtOTkRtN0VPVDQzUmgycmlNVWlrZDhQY3N1LWItbnFXd2c?oc=5",
-          "source": "Yahoo股市",
-          "published": "2026-11-29T10:50:00+00:00"
-        }
-      ]
-    },
-    {
-      "market": "equity",
-      "market_name": "股市",
-      "title": "西班牙大選右派領先結果",
-      "summary": "西班牙選舉初步結果顯示右派聯盟領先，桑切斯承認失敗。",
-      "sources": [
-        {
-          "title": "Spain Election Live Updates: Early Results Show Right-Wing Bloc Ahead",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1obm5idE84MnZhcEo2ZjhPWkZLMDNWSDMtSVRQVmZwQ2lFbTRueTZCT3VQdm9EaExaaXNKTDV1WWJuLTcwWFJaQWJXZHExT0JHX2JrN1Ryem42bG5ZcmhZMWppVDVQbjIteXRRVlVJS3BaZ1c0NWtF?oc=5",
-          "source": "The New York Times",
-          "published": "2026-11-29T21:41:14+00:00"
+          "title": "Federal Reserve nears Basel capital plan finalization for Wall Street banks",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb1E0b0lJMktSTjgydE1NOWpjaFY5ZkY5MDkxSUNnZFFFdlZYcHFCZkJTYWJUdUVGUHFLY1Uza1JwcXRsa3psM1NhbEtpZXNfVHFyZWZXZ1JrM2tncW1zZFVKYlVFRVlYRUdZcHBYeWZLTWd2TXdVbmFobmUzdlU2LWZhMU43amFQSWxNT05DTWMyWjg?oc=5",
+          "source": "Traders Union",
+          "published": "2026-11-30T22:40:40+00:00"
         },
         {
-          "title": "Spain's Sanchez concedes defeat in election that could pull Madrid closer to Trump’s Washington",
-          "url": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
-          "source": "CNBC",
-          "published": "2026-11-29T22:26:45+00:00"
-        }
-      ]
-    },
-    {
-      "market": "equity",
-      "market_name": "股市",
-      "title": "台灣地方選舉民進黨獲勝",
-      "summary": "台灣地方選舉中民進黨取得多項勝利，影響本地股市走向。",
-      "sources": [
-        {
-          "title": "DPP gains ground in Taiwan local elections; KMT keeps lead, Chiang Wan-an re-elected as Taipei City mayor, Taiwan votes to abolish nuclear-free policy, and more...",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MUVJ0TlJ6bkNZWXZpZlhjbGJkMnNqRmRSVUQtbnA0SVJ6b2trQ2dhZGpNQWdCd2dlSVpqSW1DOHl3b3kxdmRYdUxXVWpnRUZtVWtQUUdKbmhvSkVxa3dwVEZXY3o?oc=5",
-          "source": "Rti 中央廣播電臺",
-          "published": "2026-11-29T07:00:00+00:00"
+          "title": "Federal Reserve advances bank supervision overhaul, stress test reforms",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPX2JLZmJLOTV3LVAwdEt6SzRwYXpxeGZwY09UTWxNV1VVb0NRZTV1TVpZN0oxUmhnbFVydktDU3VwUWdEd0E5SkVXUFRBWXFjbmdKUHVwRzJYZnVaTXRyWjhwSlY2VlYtUDMwZDVIZVc3eURGQmNKRThGeFBqb0xNNDJKUFB0YlhMUlJsSFVGVDBwSEtuQ2czajhB?oc=5",
+          "source": "Traders Union",
+          "published": "2026-11-30T22:20:36+00:00"
         }
       ]
     },
     {
       "market": "fx",
       "market_name": "匯市",
-      "title": "中國推動人民幣跨境交易",
-      "summary": "中國推動人民幣跨境交易，並以一帶一路合作為支撐。",
+      "title": "歐洲央行拉加德謹慎表態 歐元走低",
+      "summary": "歐洲央行行長拉加德稱謹慎立場適當，歐元因美元走強而下跌。",
       "sources": [
         {
-          "title": "China pushes for yuan transactions, BRI-backed cooperation",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbkZXQ19XQjF1VERuQXM4YW1JajZwaURPcjR0VTZvRmZocXIwazhLOGhCNXRucXlVTjJMb291X3V0Z0JRYXVpY2pnOEtfMk1OLS1WcDU5WnY1U2hSOFlMeFppemJSbFZNa2hHcWlkZXlVb0FTVG9yUUNUbUFXbVpzdG1oQTNvQjE5cFh0ZGdMdEJSaGdqTWh1cFRkNUN0UjZfSFE4LVpR?oc=5",
-          "source": "The Kathmandu Post",
-          "published": "2026-11-29T14:43:23+00:00"
+          "title": "ECB President Lagarde Says Cautious Stance Is Appropriate; Euro Falls on Dollar Strength",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55Z1ExeDdzV20yQUR6SEkxYVN3RWlwZGNINHk4U2djcFkwd1c2aU90cXFtVG40YzVqN2RLejNtU253ellDVDc4VHVGOGNtMGRKTktwakZZQmYzdGxfR2FlZ3ZETUNkMUxPUDJTa2tJX0E1ZWJzUVE?oc=5",
+          "source": "BigGo Finance",
+          "published": "2026-11-30T15:55:00+00:00"
+        }
+      ]
+    },
+    {
+      "market": "equity",
+      "market_name": "股市",
+      "title": "台股上揚、台幣持續貶值 市場關注央行升息",
+      "summary": "台股大漲 1,811 點，台幣連三個月跌破 33，央行預計 12 月加息半碼。",
+      "sources": [
+        {
+          "title": "Taiwan Dollar Slides 4.68 Cents in November; Taiwan's Central Bank Counters Rate-Gap Theory With Four Data Points",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1b01hMC03R3V2aWwtbEdUWExOcmpSRnNKenczREs5U01zbWVjYy1ZRUNyd1JmbVU2N3VHMzNxWkRISWg5MHA4MktXZkhPblhRVFFLd0dvNWQ5UGxISENOc3BpRTQyRm9jR1ZiQkV5MUNFMERsdHc?oc=5",
+          "source": "BigGo Finance",
+          "published": "2026-11-30T11:55:00+00:00"
+        },
+        {
+          "title": "Taiwan Stocks Surge 1,811 Points, but Taiwan Dollar Breaks Below 33 Against US Dollar, Sinking 4.68 Cents in November for Third Straight Monthly Loss",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBTeHdWRWtmeGdqSWF5bDM0NGx4OFc2R0RVQVVObU5wWVcxSDFzSUYtRmxERll0dVhvN21PYkNBRkgxUFBsMEFlclZtemM5eUhwT2VpRl9fekNuU2x4clA5SVpmYzFfSG5sRVJjZ29kdENZeDRTVHc?oc=5",
+          "source": "BigGo Finance",
+          "published": "2026-11-30T10:57:39+00:00"
+        },
+        {
+          "title": "Taiwan Cooperative Financial Holding on Rates: 70% Chance Taiwan's Central Bank Hikes Half a Code in December, Fed to \"Tighten First, Ease Later\" Next Year",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xSXZyLV9TZmxBaHNaYnVpRFlwcHZJNjlzYWY0cVc3d2NTV2Jxdnh5bWR4VUM2MkdoVmF3eHlSRkNPWUxPUmZvOEhRc2c3UlVpektIV2E0ekM0SXpObW1ELTROYmNLUTdkLUQ4T0w3MUxhU2w1NUE?oc=5",
+          "source": "BigGo Finance",
+          "published": "2026-11-30T09:35:00+00:00"
+        }
+      ]
+    },
+    {
+      "market": "fx",
+      "market_name": "匯市",
+      "title": "美元與人民幣雙雙上揚",
+      "summary": "美元與人民幣在 11 月最後一天因 BCSE 上漲。",
+      "sources": [
+        {
+          "title": "US Dollar and Chinese Yuan Rise on BCSE on the Last Day of November",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcVdXUEtDc25oNzk2RndwanhhdzhycTR1TUlLUEwtMW1ieVYtYjNJVmY5X3UxS2k2dm1NOWF3dGo4UFdxZHpiMW5Ld1d0NXJmZF9EWC1LN3N0c3FnZXFKV3E0ajFuc3hCYkdtV2lxbHFkUEh1Yl9XbUtUNVFmUUJQUUthRnVYVTVNTEZtWEVZeEExRU1JUGfSAZsBQVVfeXFMTmR3UlpEdUZFTTVvcEc4TkZTQnBfd0hwV2hZdVVtLXRwOUdRY2ZNRFdNc09UWFRsRDZSMGM5X3pBZmFXTXZHRmFSQzBkSndOMVFaUWk2OF9BMVo3cEloQkRsX1c0MUJ2S1RDM3IxTV9nLTBCS2pIOS1rS2NUYnAtV3RCcnJERG5VQzdHeVlnZTNuQ3IyWkZ3X0wxaFk?oc=5",
+          "source": "REFORM.news",
+          "published": "2026-11-30T12:26:07+00:00"
+        }
+      ]
+    },
+    {
+      "market": "equity",
+      "market_name": "股市",
+      "title": "First Citizens 收購破產銀行資產 股價跳升",
+      "summary": "First Citizens 收購 2024 年最大銀行倒閉後資產，股價上漲。",
+      "sources": [
+        {
+          "title": "First Citizens stock jumps after scooping up assets from largest bank failure since 2024",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTl93Mzhkb1VPcWE3NXhKU0RBcUVVNjZaY0RQNDhFdVc0a19pWUtrR1RkdjNSTGNWX2M2RVRaU0s5djhndXc0eUt4TU8xMGpOMGt2X1MwU3ZOR0FGM0s3eDNCREdTclAxRjF1S3hXTEdBbmNCZGw2ODNpZG02aDdKZzVSdE1wa3RaMmVEU01nalJhVFpDQU5RVWJxN1FwcDlPSk0wWTBaV0R0ZjdyRjNEWDVOZnhBeFpXeEN3cTZNMEJqdlNmYzdlTF9wMmwxRjVHeFk3aU5CdldWeEJnQVE?oc=5",
+          "source": "Yahoo Finance",
+          "published": "2026-11-30T20:55:14+00:00"
         }
       ]
     },
     {
       "market": "macro",
       "market_name": "總經",
-      "title": "OPEC+未就2027決策取得共識",
-      "summary": "OPEC+在2027年關鍵決策上未取得進展，顯示成員間分歧。",
+      "title": "OPEC 持續運作 伊拉克否認退出",
+      "summary": "沙烏地能源部長稱 OPEC 未解散，伊拉克否認有意暫停會員資格。",
       "sources": [
         {
-          "title": "OPEC+ fails to make progress on key 2027 decisions as rifts emerge",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVd0djVRVUhUenVMUUhzbUtiV1JDbEozenJyMTNwUHRuMFdQdi16bGVrT0Y4SFN2UmFIcG1YSC0tYWRTVWdKLThRUUY3dGFHano0XzlLeUNmelIxS0pGR0xHdVpKVXIwTVNPdTByQ3M5MjFGMDV2VngySXJzM3ZoTG1tOWFaeDdyRTJJcUtHMUxHNFNvcVhqa2hxZHZtaUNsZWRRcFRlbTlMVVgtUEQ5Sm9xRHpCYl92Ync?oc=5",
+          "title": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
+          "url": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html",
+          "source": "CNBC",
+          "published": "2026-11-30T19:55:38+00:00"
+        },
+        {
+          "title": "EXCLUSIVE: Iraq denies intention to suspend OPEC membership, dispute with Saudi Arabia",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUTM1aFdnS3VUSk9pZGFlczNnbm9vM3hRTnJaTWF4R0pETlo4R1FuVUJhZjA3dFZhd1Y1UVliRzQ5ZnN6U3JLTXJXTFYtNmlfQXFkb2FmR05xckJfSEJWX0JJaFlFcFB6cjZmLTQ5S3BMT0dfMmFnYzN6VHA0OWJpclNsTnIzZERCbDNuZWtRTmp6TWFaR2ZpZ0xJcXd0YlRYa1VMRjdSOFhoMDVaSWdQVTFBOVdDSDRrS1VRb3E1RXIweTQ?oc=5",
           "source": "Reuters",
-          "published": "2026-11-29T19:13:52+00:00"
+          "published": "2026-11-30T17:30:18+00:00"
         }
       ]
     },
     {
-      "market": "fx",
-      "market_name": "匯市",
-      "title": "胡塞組織襲擊沙特天然氣設施",
-      "summary": "胡塞組織宣稱襲擊沙特的天然氣設施及吉達港。",
+      "market": "macro",
+      "market_name": "總經",
+      "title": "美國原油月跌幅創 2020 年以來最大",
+      "summary": "美國原油價格本月下跌幅度為自 2020 年三月以來最大。",
       "sources": [
         {
-          "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16aE9nZmExSWducDdyMGRiNHBrTUtwZ1pzdTlNSnRPQTY1TWsyWjBRU1BRcXVFN3ZBNGk0b1lxckZqajF2b1BSeG9tX255VC1DOGNaWmZNV3d5WEU?oc=5",
-          "source": "BBC",
-          "published": "2026-11-29T21:25:49+00:00"
+          "title": "U.S. crude oil posts biggest monthly loss since March 2020",
+          "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
+          "source": "CNBC",
+          "published": "2026-11-30T20:13:09+00:00"
+        }
+      ]
+    },
+    {
+      "market": "macro",
+      "market_name": "總經",
+      "title": "波蘭官員稱若俄羅斯攻擊波羅的海將宣戰",
+      "summary": "波蘭官員表示若俄羅斯攻擊波羅的海國家，波蘭將宣佈對俄戰爭。",
+      "sources": [
+        {
+          "title": "Poland would declare war on Russia if it attacks the Baltics, say officials",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTzY3U3pLQ2psTTVEUXlseUJzejlsQnpXNU9aSWVBX204T0UwZElwWUFyTXlHTU5RUlh3ZzNwUkRPVmxEMzhzbC1iRTZxVkE1a0d0bmtzbXdkMy1TMV84QTVmTmh0TkgtdEMySTllVXhPbDU5NlZWWnJyUGlBdFU3alRUd2ExdlRLaWVBZ3NrbHZLbUE?oc=5",
+          "source": "POLITICO.eu",
+          "published": "2026-11-30T18:33:00+00:00"
         }
       ]
     }
   ],
   "usage": {
-    "prompt_tokens": 2381,
-    "completion_tokens": 2500,
-    "total_tokens": 4881
+    "prompt_tokens": 2362,
+    "completion_tokens": 1849,
+    "total_tokens": 4211
   }
 }

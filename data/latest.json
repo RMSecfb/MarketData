@@ -226,10 +226,10 @@
     },
     "fx": {
       "usdtwd": {
-        "value": 32.865,
+        "value": 32.874,
         "prev": 32.9179,
-        "chg_abs": -0.052898,
-        "chg_pct": -0.1607,
+        "chg_abs": -0.0439,
+        "chg_pct": -0.1334,
         "date": "2026-11-30",
         "target_date": "2026-11-30",
         "is_stale": false,
@@ -238,10 +238,10 @@
         "symbol": "TWD=X"
       },
       "usdhkd": {
-        "value": 7.8323,
+        "value": 7.8314,
         "prev": 7.8365,
-        "chg_abs": -0.00416,
-        "chg_pct": -0.0531,
+        "chg_abs": -0.00506,
+        "chg_pct": -0.0646,
         "date": "2026-11-30",
         "target_date": "2026-11-30",
         "is_stale": false,
@@ -250,10 +250,10 @@
         "symbol": "HKD=X"
       },
       "usdjpy": {
-        "value": 159.571,
+        "value": 159.631,
         "prev": 159.281,
-        "chg_abs": 0.289993,
-        "chg_pct": 0.1821,
+        "chg_abs": 0.349991,
+        "chg_pct": 0.2197,
         "date": "2026-11-30",
         "target_date": "2026-11-30",
         "is_stale": false,
@@ -262,10 +262,10 @@
         "symbol": "JPY=X"
       },
       "audusd": {
-        "value": 0.6614,
+        "value": 0.6616,
         "prev": 0.6636,
-        "chg_abs": -0.002177,
-        "chg_pct": -0.3281,
+        "chg_abs": -0.002002,
+        "chg_pct": -0.3017,
         "date": "2026-11-30",
         "target_date": "2026-11-30",
         "is_stale": false,

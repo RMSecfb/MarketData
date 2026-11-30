@@ -51,7 +51,7 @@
     "is_stale": false,
     "source": "treasury_gov"
   },
-  "spread": 25.0,
+  "spread": 25,
   "sox": {
     "value": 9186.7061,
     "prev": 8774.8604,
@@ -79,7 +79,7 @@
     "TSM": {
       "value": 353.34,
       "prev": 342.34,
-      "chg_abs": 11.0,
+      "chg_abs": 11,
       "chg_pct": 3.2132,
       "date": "2026-11-27",
       "target_date": "2026-11-27",
@@ -116,7 +116,7 @@
       "grade": "IG1"
     },
     "TSLA": {
-      "value": 400.0,
+      "value": 400,
       "prev": 380.14,
       "chg_abs": 19.859985,
       "chg_pct": 5.2244,
@@ -276,10 +276,10 @@
     },
     "credit": {
       "hy_oas": {
-        "value": 377.0,
-        "prev": 377.0,
-        "chg_abs": 0.0,
-        "chg_pct": 0.0,
+        "value": 377,
+        "prev": 377,
+        "chg_abs": 0,
+        "chg_pct": 0,
         "date": "2026-11-26",
         "target_date": "2026-11-27",
         "is_stale": true,
@@ -313,5 +313,59 @@
       "has_stale": true,
       "has_missing": false
     }
-  }
+  },
+  "cds": {
+    "US": {
+      "value": 45.75,
+      "prev": 47.93,
+      "chg_abs": -2.18,
+      "chg_pct": -4.55,
+      "date": "2026-11-27",
+      "name": "美國",
+      "flag": "🇺🇸",
+      "source": "manual"
+    },
+    "KR": {
+      "value": 23.69,
+      "prev": 23.78,
+      "chg_abs": -0.09,
+      "chg_pct": -0.38,
+      "date": "2026-11-27",
+      "name": "南韓",
+      "flag": "🇰🇷",
+      "source": "manual"
+    },
+    "JP": {
+      "value": 30,
+      "prev": 29.87,
+      "chg_abs": 0.13,
+      "chg_pct": 0.44,
+      "date": "2026-11-27",
+      "name": "日本",
+      "flag": "🇯🇵",
+      "source": "manual"
+    },
+    "CN": {
+      "value": 34.69,
+      "prev": 34.79,
+      "chg_abs": -0.1,
+      "chg_pct": -0.29,
+      "date": "2026-11-27",
+      "name": "中國",
+      "flag": "🇨🇳",
+      "source": "manual"
+    },
+    "HK": {
+      "value": 25.19,
+      "prev": 25.51,
+      "chg_abs": -0.32,
+      "chg_pct": -1.25,
+      "date": "2026-11-27",
+      "name": "香港",
+      "flag": "🇭🇰",
+      "source": "manual"
+    }
+  },
+  "cds_updated_at": "2026-11-30T00:38:32.060Z",
+  "cds_updated_by": "Cloudflare Pages user"
 }

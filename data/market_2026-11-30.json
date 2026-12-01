@@ -159,43 +159,43 @@
         "date": "2026-11-30",
         "target_date": "2026-11-30",
         "is_stale": false,
-        "source": "yahoo_meta:query2.finance.yahoo.com",
+        "source": "yahoo_daily:query2.finance.yahoo.com",
         "name": "日經 225",
         "symbol": "^N225"
       },
       "kospi": {
-        "value": 5221.17,
+        "value": 5221.1699,
         "prev": 4915.6802,
-        "chg_abs": 305.489824,
+        "chg_abs": 305.489746,
         "chg_pct": 6.2146,
         "date": "2026-11-30",
         "target_date": "2026-11-30",
         "is_stale": false,
-        "source": "yahoo_meta:query2.finance.yahoo.com",
+        "source": "yahoo_daily:query2.finance.yahoo.com",
         "name": "韓國 KOSPI",
         "symbol": "^KS11"
       },
       "hsi": {
-        "value": 22902.43,
+        "value": 22902.4297,
         "prev": 22694.7695,
-        "chg_abs": 207.660469,
+        "chg_abs": 207.660156,
         "chg_pct": 0.915,
         "date": "2026-11-30",
         "target_date": "2026-11-30",
         "is_stale": false,
-        "source": "yahoo_meta:query2.finance.yahoo.com",
+        "source": "yahoo_daily:query2.finance.yahoo.com",
         "name": "香港恒生",
         "symbol": "^HSI"
       },
       "sse": {
-        "value": 3674.4922,
+        "value": 3674.4919,
         "prev": 3606.4871,
-        "chg_abs": 68.005139,
+        "chg_abs": 68.004883,
         "chg_pct": 1.8856,
         "date": "2026-11-30",
         "target_date": "2026-11-30",
         "is_stale": false,
-        "source": "yahoo_meta:query2.finance.yahoo.com",
+        "source": "yahoo_daily:query2.finance.yahoo.com",
         "name": "上海綜合",
         "symbol": "000001.SS"
       },
@@ -212,9 +212,9 @@
         "symbol": "^GSPC"
       },
       "ixic": {
-        "value": 24479.207,
+        "value": 24479.2109,
         "prev": 24129.5,
-        "chg_abs": 349.707031,
+        "chg_abs": 349.710938,
         "chg_pct": 1.4493,
         "date": "2026-11-30",
         "target_date": "2026-11-30",
@@ -226,10 +226,10 @@
     },
     "fx": {
       "usdtwd": {
-        "value": 32.874,
+        "value": 32.9871,
         "prev": 32.9179,
-        "chg_abs": -0.0439,
-        "chg_pct": -0.1334,
+        "chg_abs": 0.069199,
+        "chg_pct": 0.2102,
         "date": "2026-11-30",
         "target_date": "2026-11-30",
         "is_stale": false,
@@ -238,10 +238,10 @@
         "symbol": "TWD=X"
       },
       "usdhkd": {
-        "value": 7.8314,
+        "value": 7.8274,
         "prev": 7.8365,
-        "chg_abs": -0.00506,
-        "chg_pct": -0.0646,
+        "chg_abs": -0.00902,
+        "chg_pct": -0.1151,
         "date": "2026-11-30",
         "target_date": "2026-11-30",
         "is_stale": false,
@@ -250,10 +250,10 @@
         "symbol": "HKD=X"
       },
       "usdjpy": {
-        "value": 159.631,
+        "value": 159.561,
         "prev": 159.281,
-        "chg_abs": 0.349991,
-        "chg_pct": 0.2197,
+        "chg_abs": 0.279999,
+        "chg_pct": 0.1758,
         "date": "2026-11-30",
         "target_date": "2026-11-30",
         "is_stale": false,
@@ -262,10 +262,10 @@
         "symbol": "JPY=X"
       },
       "audusd": {
-        "value": 0.6616,
+        "value": 0.6648,
         "prev": 0.6636,
-        "chg_abs": -0.002002,
-        "chg_pct": -0.3017,
+        "chg_abs": 0.001173,
+        "chg_pct": 0.1768,
         "date": "2026-11-30",
         "target_date": "2026-11-30",
         "is_stale": false,
@@ -292,15 +292,14 @@
     },
     "volatility": {
       "vxn": {
-        "value": 33.34,
-        "prev": 38.53,
-        "chg_abs": -5.189999,
-        "chg_pct": -13.47,
-        "date": "2026-11-27",
+        "value": 30.46,
+        "prev": 33.34,
+        "chg_abs": -2.880001,
+        "chg_pct": -8.6383,
+        "date": "2026-11-30",
         "target_date": "2026-11-30",
-        "is_stale": true,
+        "is_stale": false,
         "source": "yahoo_daily:query2.finance.yahoo.com",
-        "fallback_reason": "target_date_unavailable",
         "name": "VXN 那斯達克100波動率",
         "symbol": "^VXN"
       }
@@ -308,8 +307,7 @@
     "quality": {
       "target_date": "2026-11-30",
       "stale_items": [
-        "hy_oas",
-        "vxn"
+        "hy_oas"
       ],
       "missing_items": [],
       "has_stale": true,

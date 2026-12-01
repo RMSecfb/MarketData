@@ -51,7 +51,7 @@
     "is_stale": false,
     "source": "treasury_gov"
   },
-  "spread": 19.0,
+  "spread": 19,
   "sox": {
     "value": 9438.709,
     "prev": 9186.71,
@@ -117,7 +117,7 @@
     },
     "TSLA": {
       "value": 413.73,
-      "prev": 400.0,
+      "prev": 400,
       "chg_abs": 13.730011,
       "chg_pct": 3.4325,
       "date": "2026-11-30",
@@ -276,9 +276,9 @@
     },
     "credit": {
       "hy_oas": {
-        "value": 368.0,
-        "prev": 377.0,
-        "chg_abs": -9.0,
+        "value": 368,
+        "prev": 377,
+        "chg_abs": -9,
         "chg_pct": -2.3873,
         "date": "2026-11-27",
         "target_date": "2026-11-30",
@@ -315,5 +315,59 @@
       "has_stale": true,
       "has_missing": false
     }
-  }
+  },
+  "cds": {
+    "US": {
+      "value": 46.11,
+      "prev": 45.75,
+      "chg_abs": 0.36,
+      "chg_pct": 0.79,
+      "date": "2026-11-30",
+      "name": "美國",
+      "flag": "🇺🇸",
+      "source": "manual"
+    },
+    "KR": {
+      "value": 23.33,
+      "prev": 23.69,
+      "chg_abs": -0.36,
+      "chg_pct": -1.52,
+      "date": "2026-11-30",
+      "name": "南韓",
+      "flag": "🇰🇷",
+      "source": "manual"
+    },
+    "JP": {
+      "value": 29.67,
+      "prev": 30,
+      "chg_abs": -0.33,
+      "chg_pct": -1.1,
+      "date": "2026-11-30",
+      "name": "日本",
+      "flag": "🇯🇵",
+      "source": "manual"
+    },
+    "CN": {
+      "value": 34.2,
+      "prev": 34.69,
+      "chg_abs": -0.49,
+      "chg_pct": -1.41,
+      "date": "2026-11-30",
+      "name": "中國",
+      "flag": "🇨🇳",
+      "source": "manual"
+    },
+    "HK": {
+      "value": 24.89,
+      "prev": 25.19,
+      "chg_abs": -0.3,
+      "chg_pct": -1.19,
+      "date": "2026-11-30",
+      "name": "香港",
+      "flag": "🇭🇰",
+      "source": "manual"
+    }
+  },
+  "cds_updated_at": "2026-12-01T00:48:10.783Z",
+  "cds_updated_by": "Cloudflare Pages user"
 }

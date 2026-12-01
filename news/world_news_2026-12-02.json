@@ -1,0 +1,150 @@
+{
+  "generated_at": "2026-12-01T23:17:26.317989+00:00",
+  "date": "2026-12-02",
+  "window_hours": 24,
+  "model": "openai/gpt-oss-120b",
+  "headline_count": 70,
+  "feeds": [
+    {
+      "name": "Google News 商業",
+      "ok": true,
+      "count": 44
+    },
+    {
+      "name": "Google News 國際",
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError"
+    },
+    {
+      "name": "Google News 市場",
+      "ok": true,
+      "count": 99
+    },
+    {
+      "name": "Google News 亞洲",
+      "ok": true,
+      "count": 39
+    },
+    {
+      "name": "Google News 台灣財經",
+      "ok": true,
+      "count": 49
+    },
+    {
+      "name": "CNBC",
+      "ok": true,
+      "count": 30
+    },
+    {
+      "name": "BBC Business",
+      "ok": true,
+      "count": 13
+    }
+  ],
+  "status": "ok",
+  "note": "",
+  "items": [
+    {
+      "market": "bond",
+      "market_name": "債市",
+      "title": "美元升至21個月高點",
+      "summary": "美元連續四日上漲至21個月高，油價與就業數據出乎意料。",
+      "sources": [
+        {
+          "title": "US Treasury yields, oil prices surge amid stronger economic outlook",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNTZnUzNZOEdIZTFwVUM1N0NVWFZuSXZxMzEzR0lpdXdSbWR0elpZbnI1WExqV3VZNjl3Ujk4RzFCOUZBcTBSeEhmTERzZ2FiS1U4RGRMcEVSLWhoQ2k2XzJ6ZnJ3Q0JzZGdkTlBhdUFpSHlON3o5aVdEZlV6bjYwdVExMlpNSm96XzFja2tCZ182NDRNaVdQTlpB?oc=5",
+          "source": "Crypto Briefing",
+          "published": "2026-12-01T22:47:49+00:00"
+        },
+        {
+          "title": "Financials Tick Higher as Treasury Yields Spike - Financials Roundup",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcEstWVRSYVd0eVBYU0FXdU9mekRSanB0MTliamZNT20zV3Q4NWRlLUxfNFJFdnBualc3XzRvT1puOUxVenpNMzNiVEI4N2ZQRlJ1TzZFcUFaM3BaTmY3TE1GTVhsMUJRaFoyVFg0RzlzMjd2STJHczJiYWlreFBkaXZsTDlKMTd0YU9sWmJpLVRRWVA2YlQ5Q210NlRaY1kxS2w2VTRnZW9VX2NWa1J3ZzNEWEp6aVVMOW9z?oc=5",
+          "source": "marketscreener.com",
+          "published": "2026-12-01T22:32:18+00:00"
+        },
+        {
+          "title": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObW1SV2NsQnB4WmE5MjU1YUQ2c0UybEdyaU5vcnBSdTB4NTdmNE05M2FaRHdpU1drMTNLQm9OOWxELUpVR212YTMzSENXSVR1MU1zRG1SeXRxQkl1UlB0LU9nVWQ1S2VsekxMbjBYYjN5M2EzdDVYaW9ZZTV3OWxYOElMOTJEQ2V5aXlubnNZc0V5YU5TMGhSMXRMSnNiRVpJU1pPVjBkU3Z0cVhMZFJTZ19zOWlrMDBzTTJWOFZwbjQ0eUVBRUNoZ0hyRVBybXU4bmJ2a0F6OWw4MGFxYklvelM1Rmk?oc=5",
+          "source": "MarketWatch",
+          "published": "2026-12-01T22:22:00+00:00"
+        }
+      ]
+    },
+    {
+      "market": "bond",
+      "market_name": "債市",
+      "title": "美國與歐洲殖利率上揚",
+      "summary": "美國國債殖利率上升，歐元區殖利率因通膨數據回升。",
+      "sources": [
+        {
+          "title": "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOellLMjExWUcwZjg1VEVPWWpEVE92VmdaUGFGb2g1OGk3VTdKWWdReE5oV0VteHlyQ2pWSXpDYnljYW1TRXdHWUhBN1FMUjhxMk1nMGp4NTB2LVNLYVZfbi00QkRrcjdkOXM1VGdrX2VRQm03amhncXhyS3BnYmU0dHJ4OGNwdjY1NTJ0YTFHMmU5NHFicWdKS1B5amRsRUdFTmZhRzdHeUFrdTVCUTEyX0R3d08zQlI4dGgteUZWX19QUQ?oc=5",
+          "source": "WSJ",
+          "published": "2026-12-01T20:03:00+00:00"
+        }
+      ]
+    },
+    {
+      "market": "fx",
+      "market_name": "匯市",
+      "title": "美元升至21個月高點",
+      "summary": "美元連續四日上漲至21個月高，油價與就業數據出乎意料。",
+      "sources": [
+        {
+          "title": "Dollar Extends Four-Day Rally to 21-Month Peak as Oil Surges, Jobs Data Surprise",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5KT2I4THpTZmtUMnp2UGVFQUxjUE9KNS1jcGx1R1hkcEE2bTF3S3drdFFQMkFHdXl6S2lvb0pUd1RSLTctY2FJbGRtRDlySVpNRXZ2MzljcF8zcjVncG9XYUFweE01cEJxMXVLWUdRTW92dDRObXc?oc=5",
+          "source": "BigGo Finance",
+          "published": "2026-12-01T20:35:00+00:00"
+        }
+      ]
+    },
+    {
+      "market": "fx",
+      "market_name": "匯市",
+      "title": "林吉特跌破4.13兌美元",
+      "summary": "林吉特匯率跌至4.1320，投資人等待美聯儲決策與美國就業數據。",
+      "sources": [
+        {
+          "title": "Ringgit Slips to 4.1320 Per Dollar as Traders Await Fed Decision and US Jobs Data",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5yWEpIbk1iZEJVZzdyQWZzT0NiZTk3TFpFZUh0eW9EaXRBcGlDTHg5NkVoTXFvSGw5eUZLVGRKRWdEVnhPOC1TUTZzaW04ZVREZktaRkR3N0g0TkRrVHVBUjJwR1dmcE4zcU1HQTF0UzZXQ3RZRFE?oc=5",
+          "source": "BigGo Finance",
+          "published": "2026-12-01T12:36:00+00:00"
+        }
+      ]
+    },
+    {
+      "market": "fx",
+      "market_name": "匯市",
+      "title": "亞洲科技股上漲美元逼近高點",
+      "summary": "亞洲科技股上揚，美元接近20個月高點，市場預期美聯儲升息。",
+      "sources": [
+        {
+          "title": "Asian tech stocks rise, dollar nears 20-month high as markets brace for Fed rate hike",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU0tTZi1VYkNjcW9hdmk5NEViVHROMEpqcWZzY1h6Zm83RlVReE1lUDliUkpJZWJMa3lvSjNKQmxZTEcyVmh3ZTBib2h4T3B5a2Q2eTlfeDJ4RXRPQXZkdWRlN28zQkQ4NE5kRzVGY2p2dFBDUDZXZXNINUxGSk5YRFNENWdhVGoxRGNTU2FqejdGZ1VZb0dFb2VyVlU5X0FYekF6UllBZUZKWjBKcWlEOE5rQmpVUENqaE9iaWRPMHJwOXh6YmhXRUdxUQ?oc=5",
+          "source": "Profit by Pakistan Today",
+          "published": "2026-12-01T09:08:36+00:00"
+        }
+      ]
+    },
+    {
+      "market": "equity",
+      "market_name": "股市",
+      "title": "台灣證交所加強短線賣空管制",
+      "summary": "台灣金管會推出新短線賣空限制，預期提升台股表現。",
+      "sources": [
+        {
+          "title": "Taiwan's FSC Rolls Out Fresh Short-Selling Curbs; Taishin Securities Investment Trust Says Taiwan Stocks Rose by Double Digits on Average in the Two Weeks After the Last Three Such Measures",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95UzZsbjBxTVplX1J1bVRBYW55RjRpU0RSbzdOazhTQ2laN0htdTNfTF81NnBIeWUxMzVrQ2ZTb0pZX0ZlWGNIdXptVWY2UlBrRU1Ic1ZvV2h6eUJ6RjVZazVacUZIWnN6VVlqOU9YTndETnh2WkE?oc=5",
+          "source": "BigGo Finance",
+          "published": "2026-12-01T12:35:00+00:00"
+        }
+      ]
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2407,
+    "completion_tokens": 2500,
+    "total_tokens": 4907
+  }
+}

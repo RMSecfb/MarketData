@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T23:17:32.445081+00:00",
-  "date": "2026-12-01",
+  "generated_at": "2026-12-01T23:17:26.317989+00:00",
+  "date": "2026-12-02",
   "window_hours": 24,
   "model": "openai/gpt-oss-120b",
   "headline_count": 70,
@@ -8,12 +8,13 @@
     {
       "name": "Google News 商業",
       "ok": true,
-      "count": 48
+      "count": 44
     },
     {
       "name": "Google News 國際",
-      "ok": true,
-      "count": 53
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError"
     },
     {
       "name": "Google News 市場",
@@ -23,173 +24,127 @@
     {
       "name": "Google News 亞洲",
       "ok": true,
-      "count": 29
+      "count": 39
     },
     {
       "name": "Google News 台灣財經",
       "ok": true,
-      "count": 42
+      "count": 49
     },
     {
       "name": "CNBC",
       "ok": true,
-      "count": 25
+      "count": 30
     },
     {
       "name": "BBC Business",
       "ok": true,
-      "count": 16
+      "count": 13
     }
   ],
   "status": "ok",
   "note": "",
   "items": [
     {
-      "market": "macro",
-      "market_name": "總經",
-      "title": "美聯儲多項監管與流動性措施加劇市場關注",
-      "summary": "美國銀行使用聯儲回購設施 650 億美元、聯儲接近完成巴塞爾資本計畫、推進銀行監督與壓力測試改革。",
+      "market": "bond",
+      "market_name": "債市",
+      "title": "美元升至21個月高點",
+      "summary": "美元連續四日上漲至21個月高，油價與就業數據出乎意料。",
       "sources": [
         {
-          "title": "US banks tap Fed repo facility for $65 billion as month-end funding pressure weighs",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWDZpdXRxbzJRVnNXcVlUbGN0dnk5Q0xsSzhxZWlQTnRZZXBIWGwwckJvTXRLTFBxODA5OVllT0N5alk1WnZJUDdSWEZqSWI4enJmMk5EdTM3eWJTeVBWMUMzLVdjTEJWQzV3eHZXdHpiQTVKQXRFSlduZHp0ZEZlYU5QNFZNclJ1UV9OZXZyMVdob1gySUlwYk10czhOWHZVT1I2UF9LdWJOZGtyOVZKRm5OT3NVYUhSbGNrQzVSYTNHZXFWRU1N?oc=5",
-          "source": "Reuters",
-          "published": "2026-11-30T22:53:32+00:00"
+          "title": "US Treasury yields, oil prices surge amid stronger economic outlook",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNTZnUzNZOEdIZTFwVUM1N0NVWFZuSXZxMzEzR0lpdXdSbWR0elpZbnI1WExqV3VZNjl3Ujk4RzFCOUZBcTBSeEhmTERzZ2FiS1U4RGRMcEVSLWhoQ2k2XzJ6ZnJ3Q0JzZGdkTlBhdUFpSHlON3o5aVdEZlV6bjYwdVExMlpNSm96XzFja2tCZ182NDRNaVdQTlpB?oc=5",
+          "source": "Crypto Briefing",
+          "published": "2026-12-01T22:47:49+00:00"
         },
         {
-          "title": "Federal Reserve nears Basel capital plan finalization for Wall Street banks",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb1E0b0lJMktSTjgydE1NOWpjaFY5ZkY5MDkxSUNnZFFFdlZYcHFCZkJTYWJUdUVGUHFLY1Uza1JwcXRsa3psM1NhbEtpZXNfVHFyZWZXZ1JrM2tncW1zZFVKYlVFRVlYRUdZcHBYeWZLTWd2TXdVbmFobmUzdlU2LWZhMU43amFQSWxNT05DTWMyWjg?oc=5",
-          "source": "Traders Union",
-          "published": "2026-11-30T22:40:40+00:00"
+          "title": "Financials Tick Higher as Treasury Yields Spike - Financials Roundup",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcEstWVRSYVd0eVBYU0FXdU9mekRSanB0MTliamZNT20zV3Q4NWRlLUxfNFJFdnBualc3XzRvT1puOUxVenpNMzNiVEI4N2ZQRlJ1TzZFcUFaM3BaTmY3TE1GTVhsMUJRaFoyVFg0RzlzMjd2STJHczJiYWlreFBkaXZsTDlKMTd0YU9sWmJpLVRRWVA2YlQ5Q210NlRaY1kxS2w2VTRnZW9VX2NWa1J3ZzNEWEp6aVVMOW9z?oc=5",
+          "source": "marketscreener.com",
+          "published": "2026-12-01T22:32:18+00:00"
         },
         {
-          "title": "Federal Reserve advances bank supervision overhaul, stress test reforms",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPX2JLZmJLOTV3LVAwdEt6SzRwYXpxeGZwY09UTWxNV1VVb0NRZTV1TVpZN0oxUmhnbFVydktDU3VwUWdEd0E5SkVXUFRBWXFjbmdKUHVwRzJYZnVaTXRyWjhwSlY2VlYtUDMwZDVIZVc3eURGQmNKRThGeFBqb0xNNDJKUFB0YlhMUlJsSFVGVDBwSEtuQ2czajhB?oc=5",
-          "source": "Traders Union",
-          "published": "2026-11-30T22:20:36+00:00"
+          "title": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObW1SV2NsQnB4WmE5MjU1YUQ2c0UybEdyaU5vcnBSdTB4NTdmNE05M2FaRHdpU1drMTNLQm9OOWxELUpVR212YTMzSENXSVR1MU1zRG1SeXRxQkl1UlB0LU9nVWQ1S2VsekxMbjBYYjN5M2EzdDVYaW9ZZTV3OWxYOElMOTJEQ2V5aXlubnNZc0V5YU5TMGhSMXRMSnNiRVpJU1pPVjBkU3Z0cVhMZFJTZ19zOWlrMDBzTTJWOFZwbjQ0eUVBRUNoZ0hyRVBybXU4bmJ2a0F6OWw4MGFxYklvelM1Rmk?oc=5",
+          "source": "MarketWatch",
+          "published": "2026-12-01T22:22:00+00:00"
+        }
+      ]
+    },
+    {
+      "market": "bond",
+      "market_name": "債市",
+      "title": "美國與歐洲殖利率上揚",
+      "summary": "美國國債殖利率上升，歐元區殖利率因通膨數據回升。",
+      "sources": [
+        {
+          "title": "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOellLMjExWUcwZjg1VEVPWWpEVE92VmdaUGFGb2g1OGk3VTdKWWdReE5oV0VteHlyQ2pWSXpDYnljYW1TRXdHWUhBN1FMUjhxMk1nMGp4NTB2LVNLYVZfbi00QkRrcjdkOXM1VGdrX2VRQm03amhncXhyS3BnYmU0dHJ4OGNwdjY1NTJ0YTFHMmU5NHFicWdKS1B5amRsRUdFTmZhRzdHeUFrdTVCUTEyX0R3d08zQlI4dGgteUZWX19QUQ?oc=5",
+          "source": "WSJ",
+          "published": "2026-12-01T20:03:00+00:00"
         }
       ]
     },
     {
       "market": "fx",
       "market_name": "匯市",
-      "title": "歐洲央行拉加德謹慎表態 歐元走低",
-      "summary": "歐洲央行行長拉加德稱謹慎立場適當，歐元因美元走強而下跌。",
+      "title": "美元升至21個月高點",
+      "summary": "美元連續四日上漲至21個月高，油價與就業數據出乎意料。",
       "sources": [
         {
-          "title": "ECB President Lagarde Says Cautious Stance Is Appropriate; Euro Falls on Dollar Strength",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55Z1ExeDdzV20yQUR6SEkxYVN3RWlwZGNINHk4U2djcFkwd1c2aU90cXFtVG40YzVqN2RLejNtU253ellDVDc4VHVGOGNtMGRKTktwakZZQmYzdGxfR2FlZ3ZETUNkMUxPUDJTa2tJX0E1ZWJzUVE?oc=5",
+          "title": "Dollar Extends Four-Day Rally to 21-Month Peak as Oil Surges, Jobs Data Surprise",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5KT2I4THpTZmtUMnp2UGVFQUxjUE9KNS1jcGx1R1hkcEE2bTF3S3drdFFQMkFHdXl6S2lvb0pUd1RSLTctY2FJbGRtRDlySVpNRXZ2MzljcF8zcjVncG9XYUFweE01cEJxMXVLWUdRTW92dDRObXc?oc=5",
           "source": "BigGo Finance",
-          "published": "2026-11-30T15:55:00+00:00"
-        }
-      ]
-    },
-    {
-      "market": "equity",
-      "market_name": "股市",
-      "title": "台股上揚、台幣持續貶值 市場關注央行升息",
-      "summary": "台股大漲 1,811 點，台幣連三個月跌破 33，央行預計 12 月加息半碼。",
-      "sources": [
-        {
-          "title": "Taiwan Dollar Slides 4.68 Cents in November; Taiwan's Central Bank Counters Rate-Gap Theory With Four Data Points",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1b01hMC03R3V2aWwtbEdUWExOcmpSRnNKenczREs5U01zbWVjYy1ZRUNyd1JmbVU2N3VHMzNxWkRISWg5MHA4MktXZkhPblhRVFFLd0dvNWQ5UGxISENOc3BpRTQyRm9jR1ZiQkV5MUNFMERsdHc?oc=5",
-          "source": "BigGo Finance",
-          "published": "2026-11-30T11:55:00+00:00"
-        },
-        {
-          "title": "Taiwan Stocks Surge 1,811 Points, but Taiwan Dollar Breaks Below 33 Against US Dollar, Sinking 4.68 Cents in November for Third Straight Monthly Loss",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBTeHdWRWtmeGdqSWF5bDM0NGx4OFc2R0RVQVVObU5wWVcxSDFzSUYtRmxERll0dVhvN21PYkNBRkgxUFBsMEFlclZtemM5eUhwT2VpRl9fekNuU2x4clA5SVpmYzFfSG5sRVJjZ29kdENZeDRTVHc?oc=5",
-          "source": "BigGo Finance",
-          "published": "2026-11-30T10:57:39+00:00"
-        },
-        {
-          "title": "Taiwan Cooperative Financial Holding on Rates: 70% Chance Taiwan's Central Bank Hikes Half a Code in December, Fed to \"Tighten First, Ease Later\" Next Year",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xSXZyLV9TZmxBaHNaYnVpRFlwcHZJNjlzYWY0cVc3d2NTV2Jxdnh5bWR4VUM2MkdoVmF3eHlSRkNPWUxPUmZvOEhRc2c3UlVpektIV2E0ekM0SXpObW1ELTROYmNLUTdkLUQ4T0w3MUxhU2w1NUE?oc=5",
-          "source": "BigGo Finance",
-          "published": "2026-11-30T09:35:00+00:00"
+          "published": "2026-12-01T20:35:00+00:00"
         }
       ]
     },
     {
       "market": "fx",
       "market_name": "匯市",
-      "title": "美元與人民幣雙雙上揚",
-      "summary": "美元與人民幣在 11 月最後一天因 BCSE 上漲。",
+      "title": "林吉特跌破4.13兌美元",
+      "summary": "林吉特匯率跌至4.1320，投資人等待美聯儲決策與美國就業數據。",
       "sources": [
         {
-          "title": "US Dollar and Chinese Yuan Rise on BCSE on the Last Day of November",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcVdXUEtDc25oNzk2RndwanhhdzhycTR1TUlLUEwtMW1ieVYtYjNJVmY5X3UxS2k2dm1NOWF3dGo4UFdxZHpiMW5Ld1d0NXJmZF9EWC1LN3N0c3FnZXFKV3E0ajFuc3hCYkdtV2lxbHFkUEh1Yl9XbUtUNVFmUUJQUUthRnVYVTVNTEZtWEVZeEExRU1JUGfSAZsBQVVfeXFMTmR3UlpEdUZFTTVvcEc4TkZTQnBfd0hwV2hZdVVtLXRwOUdRY2ZNRFdNc09UWFRsRDZSMGM5X3pBZmFXTXZHRmFSQzBkSndOMVFaUWk2OF9BMVo3cEloQkRsX1c0MUJ2S1RDM3IxTV9nLTBCS2pIOS1rS2NUYnAtV3RCcnJERG5VQzdHeVlnZTNuQ3IyWkZ3X0wxaFk?oc=5",
-          "source": "REFORM.news",
-          "published": "2026-11-30T12:26:07+00:00"
+          "title": "Ringgit Slips to 4.1320 Per Dollar as Traders Await Fed Decision and US Jobs Data",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5yWEpIbk1iZEJVZzdyQWZzT0NiZTk3TFpFZUh0eW9EaXRBcGlDTHg5NkVoTXFvSGw5eUZLVGRKRWdEVnhPOC1TUTZzaW04ZVREZktaRkR3N0g0TkRrVHVBUjJwR1dmcE4zcU1HQTF0UzZXQ3RZRFE?oc=5",
+          "source": "BigGo Finance",
+          "published": "2026-12-01T12:36:00+00:00"
+        }
+      ]
+    },
+    {
+      "market": "fx",
+      "market_name": "匯市",
+      "title": "亞洲科技股上漲美元逼近高點",
+      "summary": "亞洲科技股上揚，美元接近20個月高點，市場預期美聯儲升息。",
+      "sources": [
+        {
+          "title": "Asian tech stocks rise, dollar nears 20-month high as markets brace for Fed rate hike",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU0tTZi1VYkNjcW9hdmk5NEViVHROMEpqcWZzY1h6Zm83RlVReE1lUDliUkpJZWJMa3lvSjNKQmxZTEcyVmh3ZTBib2h4T3B5a2Q2eTlfeDJ4RXRPQXZkdWRlN28zQkQ4NE5kRzVGY2p2dFBDUDZXZXNINUxGSk5YRFNENWdhVGoxRGNTU2FqejdGZ1VZb0dFb2VyVlU5X0FYekF6UllBZUZKWjBKcWlEOE5rQmpVUENqaE9iaWRPMHJwOXh6YmhXRUdxUQ?oc=5",
+          "source": "Profit by Pakistan Today",
+          "published": "2026-12-01T09:08:36+00:00"
         }
       ]
     },
     {
       "market": "equity",
       "market_name": "股市",
-      "title": "First Citizens 收購破產銀行資產 股價跳升",
-      "summary": "First Citizens 收購 2024 年最大銀行倒閉後資產，股價上漲。",
+      "title": "台灣證交所加強短線賣空管制",
+      "summary": "台灣金管會推出新短線賣空限制，預期提升台股表現。",
       "sources": [
         {
-          "title": "First Citizens stock jumps after scooping up assets from largest bank failure since 2024",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTl93Mzhkb1VPcWE3NXhKU0RBcUVVNjZaY0RQNDhFdVc0a19pWUtrR1RkdjNSTGNWX2M2RVRaU0s5djhndXc0eUt4TU8xMGpOMGt2X1MwU3ZOR0FGM0s3eDNCREdTclAxRjF1S3hXTEdBbmNCZGw2ODNpZG02aDdKZzVSdE1wa3RaMmVEU01nalJhVFpDQU5RVWJxN1FwcDlPSk0wWTBaV0R0ZjdyRjNEWDVOZnhBeFpXeEN3cTZNMEJqdlNmYzdlTF9wMmwxRjVHeFk3aU5CdldWeEJnQVE?oc=5",
-          "source": "Yahoo Finance",
-          "published": "2026-11-30T20:55:14+00:00"
-        }
-      ]
-    },
-    {
-      "market": "macro",
-      "market_name": "總經",
-      "title": "OPEC 持續運作 伊拉克否認退出",
-      "summary": "沙烏地能源部長稱 OPEC 未解散，伊拉克否認有意暫停會員資格。",
-      "sources": [
-        {
-          "title": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
-          "url": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html",
-          "source": "CNBC",
-          "published": "2026-11-30T19:55:38+00:00"
-        },
-        {
-          "title": "EXCLUSIVE: Iraq denies intention to suspend OPEC membership, dispute with Saudi Arabia",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUTM1aFdnS3VUSk9pZGFlczNnbm9vM3hRTnJaTWF4R0pETlo4R1FuVUJhZjA3dFZhd1Y1UVliRzQ5ZnN6U3JLTXJXTFYtNmlfQXFkb2FmR05xckJfSEJWX0JJaFlFcFB6cjZmLTQ5S3BMT0dfMmFnYzN6VHA0OWJpclNsTnIzZERCbDNuZWtRTmp6TWFaR2ZpZ0xJcXd0YlRYa1VMRjdSOFhoMDVaSWdQVTFBOVdDSDRrS1VRb3E1RXIweTQ?oc=5",
-          "source": "Reuters",
-          "published": "2026-11-30T17:30:18+00:00"
-        }
-      ]
-    },
-    {
-      "market": "macro",
-      "market_name": "總經",
-      "title": "美國原油月跌幅創 2020 年以來最大",
-      "summary": "美國原油價格本月下跌幅度為自 2020 年三月以來最大。",
-      "sources": [
-        {
-          "title": "U.S. crude oil posts biggest monthly loss since March 2020",
-          "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
-          "source": "CNBC",
-          "published": "2026-11-30T20:13:09+00:00"
-        }
-      ]
-    },
-    {
-      "market": "macro",
-      "market_name": "總經",
-      "title": "波蘭官員稱若俄羅斯攻擊波羅的海將宣戰",
-      "summary": "波蘭官員表示若俄羅斯攻擊波羅的海國家，波蘭將宣佈對俄戰爭。",
-      "sources": [
-        {
-          "title": "Poland would declare war on Russia if it attacks the Baltics, say officials",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTzY3U3pLQ2psTTVEUXlseUJzejlsQnpXNU9aSWVBX204T0UwZElwWUFyTXlHTU5RUlh3ZzNwUkRPVmxEMzhzbC1iRTZxVkE1a0d0bmtzbXdkMy1TMV84QTVmTmh0TkgtdEMySTllVXhPbDU5NlZWWnJyUGlBdFU3alRUd2ExdlRLaWVBZ3NrbHZLbUE?oc=5",
-          "source": "POLITICO.eu",
-          "published": "2026-11-30T18:33:00+00:00"
+          "title": "Taiwan's FSC Rolls Out Fresh Short-Selling Curbs; Taishin Securities Investment Trust Says Taiwan Stocks Rose by Double Digits on Average in the Two Weeks After the Last Three Such Measures",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95UzZsbjBxTVplX1J1bVRBYW55RjRpU0RSbzdOazhTQ2laN0htdTNfTF81NnBIeWUxMzVrQ2ZTb0pZX0ZlWGNIdXptVWY2UlBrRU1Ic1ZvV2h6eUJ6RjVZazVacUZIWnN6VVlqOU9YTndETnh2WkE?oc=5",
+          "source": "BigGo Finance",
+          "published": "2026-12-01T12:35:00+00:00"
         }
       ]
     }
   ],
   "usage": {
-    "prompt_tokens": 2362,
-    "completion_tokens": 1849,
-    "total_tokens": 4211
+    "prompt_tokens": 2407,
+    "completion_tokens": 2500,
+    "total_tokens": 4907
   }
 }

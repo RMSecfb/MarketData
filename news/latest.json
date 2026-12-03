@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02T18:16:30.175057+00:00",
-  "date": "2026-12-03",
+  "generated_at": "2026-12-03T22:08:28.722903+00:00",
+  "date": "2026-12-04",
   "window_hours": 24,
   "model": "openai/gpt-oss-120b",
   "headline_count": 70,
@@ -8,150 +8,74 @@
     {
       "name": "Google News 商業",
       "ok": true,
-      "count": 53
+      "count": 51
     },
     {
       "name": "Google News 國際",
       "ok": true,
-      "count": 39
+      "count": 42
     },
     {
       "name": "Google News 市場",
       "ok": true,
-      "count": 100
+      "count": 99
     },
     {
       "name": "Google News 亞洲",
       "ok": true,
-      "count": 26
+      "count": 42
     },
     {
       "name": "Google News 台灣財經",
       "ok": true,
-      "count": 35
+      "count": 39
     },
     {
       "name": "CNBC",
       "ok": true,
-      "count": 29
+      "count": 30
     },
     {
       "name": "BBC Business",
       "ok": true,
-      "count": 16
+      "count": 19
     }
   ],
   "status": "ok",
   "note": "",
   "items": [
     {
-      "market": "fx",
-      "market_name": "匯市",
-      "title": "美元指數創21月高，日圓破161、台幣跌33",
-      "summary": "美元指數升至21個月高，日圓突破161，台幣即時跌破33。",
-      "sources": [
-        {
-          "title": "US Dollar Index Hits 21-Month High as Japanese Yen Breaks 161 and Taiwan Dollar Slips Below 33 in Intraday Trading",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FcGx3VE95aWJzU0YxU3ZyUE5UMzgzRERFbldfdDBNMVRHX0N1dTVvVHpfMzAya3lBeXFIUmlsZkpsZ2NZX2FoNjhtV045bXdianBuaXlfUWRPa1hwZkNxblhVZW52NGh4dmluaFJDeGk3SE8zS2c?oc=5",
-          "source": "BigGo Finance",
-          "published": "2026-12-02T11:25:00+00:00"
-        }
-      ]
-    },
-    {
-      "market": "fx",
-      "market_name": "匯市",
-      "title": "人民幣匯率走弱至6.7079，貿易加權升至2022最高",
-      "summary": "人民幣對美元走弱至6.7079，同時貿易加權指數升至2022以來最高。",
-      "sources": [
-        {
-          "title": "Yuan slips against dollar, climbs to strongest trade-weighted level since 2022",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQa290WVZGNWljRkU4UVlpZW1wQmlweEVlTzdGMEtUTmJjNFRLVUhoZEQ4SmplTmU4dElReGszYW82R2pHN0dET1dMRm82ckJTVy1BNk92UVhwWl90eVBNUG5OTHZoV0lTdl9VVXdoVDZ3dzJvdmpYQXc3aE5nNXpyamRId2dxRWxGZGtxWjZ2c0dQQ3gyZndibE1vNTZKbVhWc21Ob0NRUU1vYzJocTlKNjBUSTAyZjJpdldPNQ?oc=5",
-          "source": "Investify",
-          "published": "2026-12-02T07:36:14+00:00"
-        },
-        {
-          "title": "PBOC Nudges Yuan Fix Weaker at 6.7079 vs US Dollar",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcldlYkRGYm5PaF9fSGxrS3hkRU5DN1BXOHVjR2IwOEJBZzRJNVBRUEhmVmkxczVvTGJCWnJqcXNzVzV6QjZRVE1VTTNiSldrTzk3SFA2eFNXUG5HaXJ3NlpTQUtDc2tiekxMN2RuNEJBU0x1TG9BQXFfWGRoTXhnd01SZGg0cjZtZFNDeGVsZDgxZ0swa3c?oc=5",
-          "source": "TradingPedia",
-          "published": "2026-12-02T07:18:48+00:00"
-        }
-      ]
-    },
-    {
-      "market": "fx",
-      "market_name": "匯市",
-      "title": "美債收益率上升推升日圓干預風險",
-      "summary": "美國國債殖利率上升，使市場預期日圓可能被干預。",
-      "sources": [
-        {
-          "title": "Yen Intervention Risks Rise as US Yields Overpower Bank of Japan Hike Bets",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRnJLU3d2QXg2dTZ0aUdGb3NPSWZ4WExCVjFoM3owNEU4dUkyaERBRlZVT2ljUDI2dGpjRElqdkVjbnRoMG9PN3ppbUJFYUhQcHk3cjcyVWthVWJQbFZWR3NEV2RCU3VUTHpybEpVOW1BdEhLdjhYOEFMSFp2T0lxcWxKTlQ3MkpmUzZDVEFBcjc1MVlwdFZNRko5MTI1NmVjT25VaXBwWHhJZVVVb1F0ejZzcw?oc=5",
-          "source": "Pound Sterling Live",
-          "published": "2026-12-02T07:53:07+00:00"
-        }
-      ]
-    },
-    {
-      "market": "macro",
-      "market_name": "總經",
-      "title": "美國私營部門11月新增就業76,000人",
-      "summary": "美國私營企業11月新增7.6萬工作，接近預期。",
-      "sources": [
-        {
-          "title": "Private companies added 76,000 jobs in November, close to expectations",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPR0ZTOTF1MWRsOThGOFRhM0ZHSC1zb1ZyU3R6ZlNHY3E4bV90NTk5akdtOTBYa2JpcDFQcHVoamJNQW5ISTc5R1hmeTJBQVFCRUFNNEVxLW42NDlCSlBYNXpXekN2YTlUUDdpb2dnSVg2Y3dSR0F0UGhHMXJaOHd0dUJkcTlIS2x4bF9ucDlDZTAwak41OE45U0F3NVcyWmREMXp3Q0M5NznSAa4BQVVfeXFMTklSdVA0aWZwYXNDWDJhZ2NHNFgwUXBfeDg5S3dZVFZTMEVmSDg3ZDZfVXdJMnVocnFZZF94QmhqSGk2dTF0d0twR0pCb3p1dUJMei0yN0JtSWk0QmhObDlEd28yVG1CcDRjWVc3RkhjSmZNVHBJSzdOWFhlRm5hZXZ3YWpRcmdKYkFvNmpxVWlmNHhrY3prOWVlZTVUTFR5a3ZnZGpmUDFNYjlkZXNR?oc=5",
-          "source": "CNBC",
-          "published": "2026-12-02T13:15:01+00:00"
-        }
-      ]
-    },
-    {
-      "market": "equity",
-      "market_name": "股市",
-      "title": "Nvidia股價下跌3%因傳票消息",
-      "summary": "因美國司法部傳票，Nvidia股價下跌3%。",
-      "sources": [
-        {
-          "title": "Nvidia Slides 3% on Subpoenas, Health Care Rallies: Stock Market Today",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd05hdHZuTEpTWVB4dmNkN01UeUtSZF9VQkVpRXVxeWlHVWo5LVFoUmJ0VXQ5Y0FsNUV4VzNxX0hvTUFYY0V0eks3UmhHSXJpV0pNNzJQd2JvenlPeXNvSUNnNDJmTXBRX2YwdWlnelBKRE1EWXhNOGFnYkF5MXRLOFRlWnFXU3ZLU2lrYWF5eDEyam5vZFpmS3VGUVh6TTNmbnI1R21jTndscmhNYzJnczduLURlNzQ?oc=5",
-          "source": "Benzinga",
-          "published": "2026-12-02T17:47:07+00:00"
-        }
-      ]
-    },
-    {
-      "market": "equity",
-      "market_name": "股市",
-      "title": "Nvidia聯合創辦人承認晶片流向中國",
-      "summary": "Nvidia聯合創辦人透露其晶片被轉往中國。",
-      "sources": [
-        {
-          "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
-          "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
-          "source": "CNBC",
-          "published": "2026-12-02T17:48:47+00:00"
-        }
-      ]
-    },
-    {
       "market": "bond",
       "market_name": "債市",
-      "title": "鴻海確認遭受網路攻擊",
-      "summary": "鴻海證實遭受駭客攻擊，資料外洩。",
+      "title": "美國國債殖利率逼近5% 市場關注就業數據",
+      "summary": "美國國債殖利率持穩在5%附近，投資人等待本週非農就業報告與聯儲決策。",
       "sources": [
         {
-          "title": "駭客宣稱取得55GB資料 鴻海證實遭受網路攻擊",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE94UEhnMVE0N2w5RFJ5ai1sam1HYUZvWndPMTRJLTVVQW9zT2wzby1CV3RmWXdiSUltU21wN1pyTnBtT0FpV1FYWlJJb0sxa0hmVzZ5N2RNLUUzZWpIUHJJ0gFkQVVfeXFMTi1QU09ZNS1wb05CTzczSmhtdXRnY3BOcEp0UzFSbWtMbEV0Nl92MEdGZU40Q29hWG54UUlUMG9qaWwzTV8yOUtHc0ptUDJ1M2lZZG0wcW5tS2tZNnN3eDZrSkktag?oc=5",
-          "source": "自由財經",
-          "published": "2026-12-02T11:00:42+00:00"
+          "title": "Treasury Yields Hold Near 5% as Traders Brace for Friday Payrolls Test",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5BSF9JM3p5dFJWRmtpano3d0ZWeGFoTUkwemk1UDdNWUtrcGJyVzF2Vy00ajdxbUR3WU81N3otYkEyLU45ZnNuWHJ4RDlKcTI1NmpZaDB5clhFMllsTnhXLUZjMFY5VF9tWkFmTkcxUkVqRjZjWGc?oc=5",
+          "source": "BigGo Finance",
+          "published": "2026-12-03T21:35:00+00:00"
+        }
+      ]
+    },
+    {
+      "market": "fx",
+      "market_name": "匯市",
+      "title": "美元波動突破8% 受薪資與聯儲影響",
+      "summary": "美元一週波動率升至8%，因市場在非農就業與聯儲決策前謹慎布局。",
+      "sources": [
+        {
+          "title": "Dollar One-Week Volatility Breaks 8% Ahead of Nonfarm Payrolls and Fed Decision; Hedging Costs Hit Eight-Month High",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE14WWVhMXVib3NTSkFiOGl1OGlmaGtYTkZ2cjdxZXoyQ0F3dDN6OTcyNGFGTkJIZWFvN2NzYzlEUWhyTHNhc0dVbXdVdkJyUzhXazduekZrSVhFR0VzanZCbmhJWVFQOVV2VlZFWFJPQUs3ellYQ3c?oc=5",
+          "source": "BigGo Finance",
+          "published": "2026-12-03T11:55:00+00:00"
         }
       ]
     }
   ],
   "usage": {
-    "prompt_tokens": 2300,
-    "completion_tokens": 2430,
-    "total_tokens": 4730
+    "prompt_tokens": 2396,
+    "completion_tokens": 2500,
+    "total_tokens": 4896
   }
 }

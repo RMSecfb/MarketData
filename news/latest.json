@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T22:08:28.722903+00:00",
-  "date": "2026-12-04",
+  "generated_at": "2026-12-04T23:17:34.494795+00:00",
+  "date": "2026-12-05",
   "window_hours": 24,
   "model": "openai/gpt-oss-120b",
   "headline_count": 70,
@@ -8,27 +8,27 @@
     {
       "name": "Google News 商業",
       "ok": true,
-      "count": 51
+      "count": 37
     },
     {
       "name": "Google News 國際",
       "ok": true,
-      "count": 42
+      "count": 36
     },
     {
       "name": "Google News 市場",
       "ok": true,
-      "count": 99
+      "count": 100
     },
     {
       "name": "Google News 亞洲",
       "ok": true,
-      "count": 42
+      "count": 49
     },
     {
       "name": "Google News 台灣財經",
       "ok": true,
-      "count": 39
+      "count": 30
     },
     {
       "name": "CNBC",
@@ -45,37 +45,137 @@
   "note": "",
   "items": [
     {
-      "market": "bond",
-      "market_name": "債市",
-      "title": "美國國債殖利率逼近5% 市場關注就業數據",
-      "summary": "美國國債殖利率持穩在5%附近，投資人等待本週非農就業報告與聯儲決策。",
+      "market": "macro",
+      "market_name": "總經",
+      "title": "美國11月就業意外下降",
+      "summary": "美國11月非農就業減少6,000人，令市場懷疑聯儲進一步升息的必要性。",
       "sources": [
         {
-          "title": "Treasury Yields Hold Near 5% as Traders Brace for Friday Payrolls Test",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5BSF9JM3p5dFJWRmtpano3d0ZWeGFoTUkwemk1UDdNWUtrcGJyVzF2Vy00ajdxbUR3WU81N3otYkEyLU45ZnNuWHJ4RDlKcTI1NmpZaDB5clhFMllsTnhXLUZjMFY5VF9tWkFmTkcxUkVqRjZjWGc?oc=5",
-          "source": "BigGo Finance",
-          "published": "2026-12-03T21:35:00+00:00"
+          "title": "美國11月就業意外降溫Fed未來進一步升息添變數| 全球財經| 全球",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5PamJpY3Zob0xBaUM2UkdQY1pPVjctOHNwNlR1N1VyNEpBSkEzTzZROW9NUXpqdmphVmxHUmI3LV9UR1d2WTdkdl9nN2ZDcDNm?oc=5",
+          "source": "UDN",
+          "published": "2026-12-04T14:01:19+00:00"
+        },
+        {
+          "title": "10-year Treasury yield slides after unexpected November decline in jobs",
+          "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+          "source": "CNBC",
+          "published": "2026-12-04T21:11:46+00:00"
+        },
+        {
+          "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+          "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "published": "2026-12-04T14:59:42+00:00"
+        }
+      ]
+    },
+    {
+      "market": "bond",
+      "market_name": "債市",
+      "title": "投資等級垃圾債殖利率突破18%",
+      "summary": "CCC級垃圾債殖利率升至超過18%，顯示高風險債券市場壓力加大。",
+      "sources": [
+        {
+          "title": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
+          "url": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html",
+          "source": "CNBC",
+          "published": "2026-12-04T21:42:58+00:00"
+        }
+      ]
+    },
+    {
+      "market": "equity",
+      "market_name": "股市",
+      "title": "Nvidia延遲10‑Q致美股大跌",
+      "summary": "Nvidia推遲提交10‑Q報告，股價開盤暴跌逾7%，引發科技股連鎖賣出。",
+      "sources": [
+        {
+          "title": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
+          "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+          "source": "CNBC",
+          "published": "2026-12-04T23:04:12+00:00"
+        },
+        {
+          "title": "輝達延後遞交10-Q報告拖累美股！開盤「暴跌逾7％」AI股倒一片",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jZEVCanctb2dWWlhOOXdoVUo3YlZ0OG1CV0hLTXlHVG1pQi01VUpWOWVSb1hxQkZfM1JMNzR4Nk9zaUZXckkwcjNaZ0RTaXNBLVHSAVBBVV95cUxQa1Z6VFNCUjF0NWFSUTR5T3VPSXRGX0dvZ2V1U3VyZ2VRQWE0YkJCNS1DOFJGMVIzMVY0WW1LWF9iWWVFN0Z4c3B6WWw2R0FfYQ?oc=5",
+          "source": "ETtoday財經雲",
+          "published": "2026-12-04T14:49:00+00:00"
+        },
+        {
+          "title": "Stock Market Today, Dec. 4: Nvidia Stock Sinks 8% as SEC Filing Fears Spark a Semiconductor Sell-Off",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNYnBVcXJMR0tId0EzNGdRbGQta2RpTmdNdzZJZkpuRkNaMDlNZmpZM2xpZWNGWmJWQXFZV3VUWFF3bERsZkNINkYyZEFTaTRxelNrQkk1ZGlhZW9XUXFNNzhVeFpFZGI0QmVxRE1ua2ZhQlN5RERSSDM4b2w2UVpCRWp5NlNHTGF1T0pycHFtc1VYcDNkMk9nbzhldHppSy1wRW9iR0NZSVZTUmpfOWpxbjdEanNOVmFQN2RVR3l1enlKckhmRnpjeFFDd2lJZ0UxZlgwclNpY3g4QkYxal8xWXpoaEx4UFhfb0c5bmlR?oc=5",
+          "source": "The Motley Fool",
+          "published": "2026-12-04T21:51:55+00:00"
+        }
+      ]
+    },
+    {
+      "market": "equity",
+      "market_name": "股市",
+      "title": "AI股大幅拋售致道指下跌",
+      "summary": "受AI相關公司股價急跌影響，道瓊斯指數跌近400點，納指跌2%。",
+      "sources": [
+        {
+          "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+          "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "published": "2026-12-04T21:14:42+00:00"
+        },
+        {
+          "title": "Dow drops nearly 400 points, Nasdaq loses 2% as Nvidia leads tech sell-off",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBFbDlLX1dkMmdLMVhtUkpPNHlRQUdhNi1COF9CZU1EMXo5X2RJQ2Y2Z0Vtbm1GM0FBNFo2VmtGcm1lSXFvT3ZLT1V3TjVvdmtidUdoREktMWhRUnBqNVN0NVJFQUljUmZiNGdrUC1jWVN2bkpQcWY00gF8QVVfeXFMT3RMbzFIMEJJUFR1eko2eDNIeGpXanpsSTNHbll1YVBGUnpMTkU5aUxkY1pBdV9GY2xDclVPTUwzaXJWZlFzRXUzR3RWQzdTTXJEWS1JdEhaX29iSFhmelhla2Q1alotcDlBYldROGlqWGdrdXFvaTJ0RU1TQw?oc=5",
+          "source": "CNBC",
+          "published": "2026-12-04T21:25:00+00:00"
+        }
+      ]
+    },
+    {
+      "market": "equity",
+      "market_name": "股市",
+      "title": "SK Hynix取消紐約晶圓廠計畫",
+      "summary": "韓國SK Hynix放棄在紐約投資450億美元晶圓廠，對韓國半導體股造成衝擊。",
+      "sources": [
+        {
+          "title": "SK Hynix drops plans for $45 billion chip factory in New York",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTHJZeEpsSFc5SUJiRmZ4aXNRTFNLbEdsV252MVhfZlp6NHFXVDU1TmE1dkNCTUVpMXo3ZzBLNHZMdlg0Yk1oWFBRaTZBNklmN2g4ZkRnNFlfN0s4ZDRiRHNuS3ltbEtqLTZCUmwzNFFJbzd6STJUME55eENPcngtUkRxc3hTei1hZG9fc0FXWnVUVm5wbUt5Qm9yTFVkXzd5ZjdOQWV3dWwxSjU3MVBrWHJlZGU4ZWVXemVfZUZLNGdNa3BhM1E?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-04T20:01:04+00:00"
+        }
+      ]
+    },
+    {
+      "market": "macro",
+      "market_name": "總經",
+      "title": "德國軍方稱俄導彈侵波蘭為警訊",
+      "summary": "德國軍事首長指出俄羅斯導彈越過波蘭領空，警告西方可能升級安全風險。",
+      "sources": [
+        {
+          "title": "German military chief says Russian missile incursion into Poland was a 'clear signal' to the West",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVzNoSll3a210RlN1Sm1CUnp0aVptbE5xaWZYNTBhYnpxLTNRSjAybzVuVkRzazhCcmxwd3JpX2JIWWIwaTFBeWtERDU1d1QxVUNsajhIaE4xcHJGUzlHeXVpSUtiOE5wS2pVaTQta1Z1Z3ZCeEUyNGJHZ0lGVzhyWkt2b0pYb3QyRG9TdG1tOEh4RjQ1LTg1TmdrRFBVRWlmVWtKakszUzEzSWJEaDR4QnFQNG5hRkphd29xRm4ycm1zcC1sb1RyLW9rTUNvU3JCOHVN?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-04T18:01:43+00:00"
         }
       ]
     },
     {
       "market": "fx",
       "market_name": "匯市",
-      "title": "美元波動突破8% 受薪資與聯儲影響",
-      "summary": "美元一週波動率升至8%，因市場在非農就業與聯儲決策前謹慎布局。",
+      "title": "台灣外匯存底月減68億美元",
+      "summary": "台灣外匯存底本月減少68億美元，創一年半新低，顯示資金外流壓力。",
       "sources": [
         {
-          "title": "Dollar One-Week Volatility Breaks 8% Ahead of Nonfarm Payrolls and Fed Decision; Hedging Costs Hit Eight-Month High",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE14WWVhMXVib3NTSkFiOGl1OGlmaGtYTkZ2cjdxZXoyQ0F3dDN6OTcyNGFGTkJIZWFvN2NzYzlEUWhyTHNhc0dVbXdVdkJyUzhXazduekZrSVhFR0VzanZCbmhJWVFQOVV2VlZFWFJPQUs3ellYQ3c?oc=5",
-          "source": "BigGo Finance",
-          "published": "2026-12-03T11:55:00+00:00"
+          "title": "外資提款落跑！我國外匯存底月減68億美元 創1年半新低",
+          "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOemhxYW01VmF5MWIwN0Fab1lDZVZDQU9KeWp2VTJMYXFMeEs1TnVjVVE2b2REWXp3dVhFX0lFZi1oVTltVVRSeFZHSXliU2FrQnJDSm0wcjN4Y3RtZ1d6OUR3S1BCUmZ3MDhYdlZLX3lPNUU4ajJaZ3hOMXhhemp3NXU2MXBpc1hoWXBJUElKbDJlakVXckhUOFhmRGV3LXVwWDNRMGRIT0t3YzlrbTZjcEdMNU44VE1DRTNmaE9EeFNNdURzRmNDZ3dWYktBV0o4S1VpWVZhemc2YlRpdEFkSGp0Mm9RUEQ4Ny0zMzhWMDI1d0xNeDRLaUt6UkZRRXF1VlFlX2poUTdoank5c3NsU2hZLTRrSW5IRm54UFhRaTM3ZmxjVGdxdDRxVFdjU3kxYWtHS3N1cFJNRDBKQnJUNHZTUW1IOFJ4QlBOczZ0YVBGSDAxV3Z4ZE41U2huZU1nUEEwZDZidjVEOG5OMVJhZDRoSzg?oc=5",
+          "source": "Yahoo股市",
+          "published": "2026-12-04T10:38:54+00:00"
         }
       ]
     }
   ],
   "usage": {
-    "prompt_tokens": 2396,
-    "completion_tokens": 2500,
-    "total_tokens": 4896
+    "prompt_tokens": 2354,
+    "completion_tokens": 2297,
+    "total_tokens": 4651
   }
 }

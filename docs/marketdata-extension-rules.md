@@ -25,7 +25,7 @@
 - 現象：12/2–12/4 台北早上 workflow 全部失敗（DATA_UNAVAILABLE），latest.json 停在 11/30
 - 原因：Treasury.gov 殖利率 XML（`pages/xml?data=daily_treasury_yield_curve`）回 404，2Y/10Y/30Y 在完整性檢查內，缺一項就整天不寫；VIX、MOVE、SOX、個股其實都有抓到
 - Treasury.gov 於 12/4 上午（台北）恢復；當日以 workflow_dispatch 在 main 依序補跑 12/1、12/2、12/3，三天皆同日資料齊全
-- 修正（分支 `fix/treasury-fred-fallback`）：Treasury 無資料時改抓 FRED `DGS2/DGS10/DGS30`（`fred_get(..., scale=1, unit=None)`），FRED 通常晚 1 天，會標示非同日並照常重抓 Treasury
+- 修正（2026-12-04 合併至 main，commit `e50277f`）：Treasury 無資料時改抓 FRED `DGS2/DGS10/DGS30`（`fred_get(..., scale=1, unit=None)`），FRED 通常晚 1 天，會標示非同日並照常重抓 Treasury
 - 補跑產生的新檔不含人工維護的 CDS，需另行補登
 - 監控建議：workflow 連續失敗時應有通知，這次三天後才被發現
 

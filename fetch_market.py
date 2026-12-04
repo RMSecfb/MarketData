@@ -388,7 +388,13 @@ def treasury_get(target_date):
         except Exception as exc:
             print(f"  ❌ Treasury.gov {ym}: {type(exc).__name__}: {exc}")
     if not rows:
-        return None, None, None
+        # 2026-12-01 起 Treasury.gov XML/CSV 回 404，改用 FRED H.15（DGS2/10/30）備援。
+        # FRED 通常晚 1 個交易日，會標示非同日，06:30／07:00 仍會重抓 Treasury。
+        print("  ↪ Treasury.gov 無資料，改用 FRED DGS2 / DGS10 / DGS30")
+        return tuple(
+            fred_get(series_id, target_date, scale=1, unit=None)
+            for series_id in ("DGS2", "DGS10", "DGS30")
+        )
     rows = sorted(set(rows), key=lambda x: x[0], reverse=True)
     curr = rows[0]
     prev = rows[1] if len(rows) > 1 else None
@@ -544,8 +550,9 @@ def ext_market_get(symbol, target_date):
             return result
     return None
 
-def fred_get(series_id, target_date):
-    """FRED 序列（百分比）轉為 bp。有 FRED_KEY 用官方 API，否則用公開 CSV。"""
+def fred_get(series_id, target_date, scale=100, unit="bp"):
+    """FRED 序列（百分比）預設轉為 bp。有 FRED_KEY 用官方 API，否則用公開 CSV。
+    scale=1, unit=None 時保留原始百分比（公債殖利率備援用）。"""
     rows = []
     key = os.environ.get("FRED_KEY", "").strip()
     try:
@@ -592,13 +599,14 @@ def fred_get(series_id, target_date):
     curr = rows[0]
     prev = rows[1] if len(rows) > 1 else None
     entry = make_entry(
-        curr[1] * 100, prev[1] * 100 if prev else None, curr[0], source, target_date
+        curr[1] * scale, prev[1] * scale if prev else None, curr[0], source, target_date
     )
     if entry:
-        entry["unit"] = "bp"
+        if unit:
+            entry["unit"] = unit
         if entry["is_stale"]:
             entry["fallback_reason"] = "target_date_unavailable"
-        print(f"  {'⚠' if entry['is_stale'] else '✅'} {series_id}: {entry['value']}bp ({entry['date']})")
+        print(f"  {'⚠' if entry['is_stale'] else '✅'} {series_id}: {entry['value']}{unit or '%'} ({entry['date']})")
     return entry
 
 def fetch_ext(target_date):

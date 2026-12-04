@@ -1,0 +1,326 @@
+{
+  "generated_at": "2026-12-04T22:07:45.126172+00:00",
+  "target_date": "2026-12-04",
+  "vix": {
+    "value": 21.67,
+    "prev": 18.46,
+    "chg_abs": 3.210001,
+    "chg_pct": 17.389,
+    "date": "2026-12-04",
+    "target_date": "2026-12-04",
+    "is_stale": false,
+    "source": "yahoo_daily:query2.finance.yahoo.com"
+  },
+  "move": {
+    "value": 90.4278,
+    "prev": 92.72,
+    "chg_abs": -2.292198,
+    "chg_pct": -2.4722,
+    "date": "2026-12-04",
+    "target_date": "2026-12-04",
+    "is_stale": false,
+    "source": "yahoo_daily:query2.finance.yahoo.com"
+  },
+  "y2": {
+    "value": 4.86,
+    "prev": 4.86,
+    "chg_abs": 0.0,
+    "chg_pct": 0.0,
+    "date": "2026-12-03",
+    "target_date": "2026-12-04",
+    "is_stale": true,
+    "source": "treasury_gov",
+    "fallback_reason": "target_date_unavailable"
+  },
+  "y10": {
+    "value": 5.08,
+    "prev": 5.07,
+    "chg_abs": 0.01,
+    "chg_pct": 0.1972,
+    "date": "2026-12-03",
+    "target_date": "2026-12-04",
+    "is_stale": true,
+    "source": "treasury_gov",
+    "fallback_reason": "target_date_unavailable"
+  },
+  "y30": {
+    "value": 5.42,
+    "prev": 5.42,
+    "chg_abs": 0.0,
+    "chg_pct": 0.0,
+    "date": "2026-12-03",
+    "target_date": "2026-12-04",
+    "is_stale": true,
+    "source": "treasury_gov",
+    "fallback_reason": "target_date_unavailable"
+  },
+  "spread": 22.0,
+  "sox": {
+    "value": 9362.4824,
+    "prev": 10002.29,
+    "chg_abs": -639.807617,
+    "chg_pct": -6.3966,
+    "date": "2026-12-04",
+    "target_date": "2026-12-04",
+    "is_stale": false,
+    "source": "yahoo_daily:query2.finance.yahoo.com"
+  },
+  "stocks": {
+    "NVDA": {
+      "value": 138.81,
+      "prev": 150.57,
+      "chg_abs": -11.76001,
+      "chg_pct": -7.8103,
+      "date": "2026-12-04",
+      "target_date": "2026-12-04",
+      "is_stale": false,
+      "source": "yahoo_daily:query2.finance.yahoo.com",
+      "name": "輝達",
+      "emoji": "🟢",
+      "grade": "IG1"
+    },
+    "TSM": {
+      "value": 358.41,
+      "prev": 376.05,
+      "chg_abs": -17.639984,
+      "chg_pct": -4.6909,
+      "date": "2026-12-04",
+      "target_date": "2026-12-04",
+      "is_stale": false,
+      "source": "yahoo_daily:query2.finance.yahoo.com",
+      "name": "台積電",
+      "emoji": "🔵",
+      "grade": "IG1"
+    },
+    "SMCI": {
+      "value": 24.53,
+      "prev": 25.93,
+      "chg_abs": -1.4,
+      "chg_pct": -5.3992,
+      "date": "2026-12-04",
+      "target_date": "2026-12-04",
+      "is_stale": false,
+      "source": "yahoo_daily:query2.finance.yahoo.com",
+      "name": "超微電腦",
+      "emoji": "⚡",
+      "grade": "HY1"
+    },
+    "ARM": {
+      "value": 161.39,
+      "prev": 179.63,
+      "chg_abs": -18.240005,
+      "chg_pct": -10.1542,
+      "date": "2026-12-04",
+      "target_date": "2026-12-04",
+      "is_stale": false,
+      "source": "yahoo_daily:query2.finance.yahoo.com",
+      "name": "安謀控股",
+      "emoji": "💻",
+      "grade": "IG1"
+    },
+    "TSLA": {
+      "value": 410.65,
+      "prev": 424.76,
+      "chg_abs": -14.110016,
+      "chg_pct": -3.3219,
+      "date": "2026-12-04",
+      "target_date": "2026-12-04",
+      "is_stale": false,
+      "source": "yahoo_daily:query2.finance.yahoo.com",
+      "name": "特斯拉",
+      "emoji": "🚗",
+      "grade": "IG3"
+    }
+  },
+  "data_quality": {
+    "target_date": "2026-12-04",
+    "stale_items": [
+      "2Y",
+      "10Y",
+      "30Y"
+    ],
+    "missing_items": [],
+    "has_stale": true,
+    "has_missing": false,
+    "all_same_day": false
+  },
+  "markets_ext": {
+    "indices": {
+      "twii": {
+        "value": 40963.46,
+        "prev": 42043.09,
+        "chg_abs": -1079.63,
+        "chg_pct": -2.5679,
+        "date": "2026-12-04",
+        "target_date": "2026-12-04",
+        "is_stale": false,
+        "source": "twse_mi_index",
+        "name": "台股加權",
+        "symbol": "^TWII"
+      },
+      "n225": {
+        "value": 59944.73,
+        "prev": 61609.8984,
+        "chg_abs": -1665.168437,
+        "chg_pct": -2.7028,
+        "date": "2026-12-04",
+        "target_date": "2026-12-04",
+        "is_stale": false,
+        "source": "yahoo_meta:query2.finance.yahoo.com",
+        "name": "日經 225",
+        "symbol": "^N225"
+      },
+      "kospi": {
+        "value": 5241.55,
+        "prev": 5518.27,
+        "chg_abs": -276.72002,
+        "chg_pct": -5.0146,
+        "date": "2026-12-04",
+        "target_date": "2026-12-04",
+        "is_stale": false,
+        "source": "yahoo_meta:query2.finance.yahoo.com",
+        "name": "韓國 KOSPI",
+        "symbol": "^KS11"
+      },
+      "hsi": {
+        "value": 22272.52,
+        "prev": 22536.6191,
+        "chg_abs": -264.099141,
+        "chg_pct": -1.1719,
+        "date": "2026-12-04",
+        "target_date": "2026-12-04",
+        "is_stale": false,
+        "source": "yahoo_meta:query2.finance.yahoo.com",
+        "name": "香港恒生",
+        "symbol": "^HSI"
+      },
+      "sse": {
+        "value": 3618.689,
+        "prev": 3664.021,
+        "chg_abs": -45.331996,
+        "chg_pct": -1.2372,
+        "date": "2026-12-04",
+        "target_date": "2026-12-04",
+        "is_stale": false,
+        "source": "yahoo_meta:query2.finance.yahoo.com",
+        "name": "上海綜合",
+        "symbol": "000001.SS"
+      },
+      "spx": {
+        "value": 7297.0698,
+        "prev": 7405.98,
+        "chg_abs": -108.910156,
+        "chg_pct": -1.4706,
+        "date": "2026-12-04",
+        "target_date": "2026-12-04",
+        "is_stale": false,
+        "source": "yahoo_daily:query2.finance.yahoo.com",
+        "name": "S&P 500",
+        "symbol": "^GSPC"
+      },
+      "ixic": {
+        "value": 24186.7793,
+        "prev": 24773.0195,
+        "chg_abs": -586.240234,
+        "chg_pct": -2.3664,
+        "date": "2026-12-04",
+        "target_date": "2026-12-04",
+        "is_stale": false,
+        "source": "yahoo_daily:query2.finance.yahoo.com",
+        "name": "NASDAQ 綜合",
+        "symbol": "^IXIC"
+      }
+    },
+    "fx": {
+      "usdtwd": {
+        "value": 33.039,
+        "prev": 32.9627,
+        "chg_abs": 0.076302,
+        "chg_pct": 0.2315,
+        "date": "2026-12-04",
+        "target_date": "2026-12-04",
+        "is_stale": false,
+        "source": "yahoo_daily:query2.finance.yahoo.com",
+        "name": "美元兌台幣",
+        "symbol": "TWD=X"
+      },
+      "usdhkd": {
+        "value": 7.8343,
+        "prev": 7.8351,
+        "chg_abs": -0.0008,
+        "chg_pct": -0.0102,
+        "date": "2026-12-04",
+        "target_date": "2026-12-04",
+        "is_stale": false,
+        "source": "yahoo_daily:query2.finance.yahoo.com",
+        "name": "美元兌港幣",
+        "symbol": "HKD=X"
+      },
+      "usdjpy": {
+        "value": 160.706,
+        "prev": 160.578,
+        "chg_abs": 0.127991,
+        "chg_pct": 0.0797,
+        "date": "2026-12-04",
+        "target_date": "2026-12-04",
+        "is_stale": false,
+        "source": "yahoo_daily:query2.finance.yahoo.com",
+        "name": "美元兌日圓",
+        "symbol": "JPY=X"
+      },
+      "audusd": {
+        "value": 0.6586,
+        "prev": 0.6636,
+        "chg_abs": -0.004992,
+        "chg_pct": -0.7523,
+        "date": "2026-12-04",
+        "target_date": "2026-12-04",
+        "is_stale": false,
+        "source": "yahoo_daily:query2.finance.yahoo.com",
+        "name": "澳幣兌美元",
+        "symbol": "AUDUSD=X"
+      }
+    },
+    "credit": {
+      "hy_oas": {
+        "value": 348.0,
+        "prev": 348.0,
+        "chg_abs": 0.0,
+        "chg_pct": 0.0,
+        "date": "2026-12-03",
+        "target_date": "2026-12-04",
+        "is_stale": true,
+        "source": "fred_api",
+        "unit": "bp",
+        "fallback_reason": "target_date_unavailable",
+        "name": "美國高收益債利差",
+        "symbol": "FRED:BAMLH0A0HYM2"
+      }
+    },
+    "volatility": {
+      "vxn": {
+        "value": 26.46,
+        "prev": 26.46,
+        "chg_abs": 0.0,
+        "chg_pct": 0.0,
+        "date": "2026-12-03",
+        "target_date": "2026-12-04",
+        "is_stale": true,
+        "source": "yahoo_daily:query2.finance.yahoo.com",
+        "fallback_reason": "target_date_unavailable",
+        "name": "VXN 那斯達克100波動率",
+        "symbol": "^VXN"
+      }
+    },
+    "quality": {
+      "target_date": "2026-12-04",
+      "stale_items": [
+        "vxn",
+        "hy_oas"
+      ],
+      "missing_items": [],
+      "has_stale": true,
+      "has_missing": false
+    }
+  }
+}

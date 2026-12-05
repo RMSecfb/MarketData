@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T23:07:34.942727+00:00",
+  "generated_at": "2026-12-05T03:36:47.281374+00:00",
   "target_date": "2026-12-04",
   "vix": {
     "value": 21.67,
@@ -159,50 +159,50 @@
         "symbol": "^TWII"
       },
       "n225": {
-        "value": 59944.73,
+        "value": 59944.7305,
         "prev": 61609.8984,
-        "chg_abs": -1665.168437,
+        "chg_abs": -1665.167969,
         "chg_pct": -2.7028,
         "date": "2026-12-04",
         "target_date": "2026-12-04",
         "is_stale": false,
-        "source": "yahoo_meta:query2.finance.yahoo.com",
+        "source": "yahoo_daily:query2.finance.yahoo.com",
         "name": "日經 225",
         "symbol": "^N225"
       },
       "kospi": {
-        "value": 5241.55,
+        "value": 5241.5498,
         "prev": 5518.27,
-        "chg_abs": -276.72002,
+        "chg_abs": -276.720215,
         "chg_pct": -5.0146,
         "date": "2026-12-04",
         "target_date": "2026-12-04",
         "is_stale": false,
-        "source": "yahoo_meta:query2.finance.yahoo.com",
+        "source": "yahoo_daily:query2.finance.yahoo.com",
         "name": "韓國 KOSPI",
         "symbol": "^KS11"
       },
       "hsi": {
-        "value": 22272.52,
+        "value": 22272.5195,
         "prev": 22536.6191,
-        "chg_abs": -264.099141,
+        "chg_abs": -264.099609,
         "chg_pct": -1.1719,
         "date": "2026-12-04",
         "target_date": "2026-12-04",
         "is_stale": false,
-        "source": "yahoo_meta:query2.finance.yahoo.com",
+        "source": "yahoo_daily:query2.finance.yahoo.com",
         "name": "香港恒生",
         "symbol": "^HSI"
       },
       "sse": {
         "value": 3618.689,
         "prev": 3664.021,
-        "chg_abs": -45.331996,
+        "chg_abs": -45.332031,
         "chg_pct": -1.2372,
         "date": "2026-12-04",
         "target_date": "2026-12-04",
         "is_stale": false,
-        "source": "yahoo_meta:query2.finance.yahoo.com",
+        "source": "yahoo_daily:query2.finance.yahoo.com",
         "name": "上海綜合",
         "symbol": "000001.SS"
       },
@@ -233,10 +233,10 @@
     },
     "fx": {
       "usdtwd": {
-        "value": 33.039,
+        "value": 32.918,
         "prev": 32.9627,
-        "chg_abs": 0.076302,
-        "chg_pct": 0.2315,
+        "chg_abs": -0.044701,
+        "chg_pct": -0.1356,
         "date": "2026-12-04",
         "target_date": "2026-12-04",
         "is_stale": false,
@@ -245,10 +245,10 @@
         "symbol": "TWD=X"
       },
       "usdhkd": {
-        "value": 7.8346,
+        "value": 7.8341,
         "prev": 7.8351,
-        "chg_abs": -0.0005,
-        "chg_pct": -0.0064,
+        "chg_abs": -0.001,
+        "chg_pct": -0.0128,
         "date": "2026-12-04",
         "target_date": "2026-12-04",
         "is_stale": false,
@@ -257,10 +257,10 @@
         "symbol": "HKD=X"
       },
       "usdjpy": {
-        "value": 160.706,
+        "value": 160.935,
         "prev": 160.578,
-        "chg_abs": 0.127991,
-        "chg_pct": 0.0797,
+        "chg_abs": 0.356995,
+        "chg_pct": 0.2223,
         "date": "2026-12-04",
         "target_date": "2026-12-04",
         "is_stale": false,
@@ -269,10 +269,10 @@
         "symbol": "JPY=X"
       },
       "audusd": {
-        "value": 0.6586,
+        "value": 0.662,
         "prev": 0.6636,
-        "chg_abs": -0.004992,
-        "chg_pct": -0.7523,
+        "chg_abs": -0.00154,
+        "chg_pct": -0.2321,
         "date": "2026-12-04",
         "target_date": "2026-12-04",
         "is_stale": false,
@@ -299,15 +299,14 @@
     },
     "volatility": {
       "vxn": {
-        "value": 26.46,
+        "value": 30.33,
         "prev": 26.46,
-        "chg_abs": 0.0,
-        "chg_pct": 0.0,
-        "date": "2026-12-03",
+        "chg_abs": 3.870001,
+        "chg_pct": 14.6259,
+        "date": "2026-12-04",
         "target_date": "2026-12-04",
-        "is_stale": true,
+        "is_stale": false,
         "source": "yahoo_daily:query2.finance.yahoo.com",
-        "fallback_reason": "target_date_unavailable",
         "name": "VXN 那斯達克100波動率",
         "symbol": "^VXN"
       }
@@ -315,7 +314,6 @@
     "quality": {
       "target_date": "2026-12-04",
       "stale_items": [
-        "vxn",
         "hy_oas"
       ],
       "missing_items": [],

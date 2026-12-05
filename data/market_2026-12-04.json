@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T03:47:23.637311+00:00",
+  "generated_at": "2026-12-05T04:14:28.720368+00:00",
   "target_date": "2026-12-04",
   "vix": {
     "value": 21.67,
@@ -12,10 +12,10 @@
     "source": "yahoo_daily:query2.finance.yahoo.com"
   },
   "move": {
-    "value": 90.4278,
+    "value": 90.43,
     "prev": 92.72,
-    "chg_abs": -2.292198,
-    "chg_pct": -2.4722,
+    "chg_abs": -2.290001,
+    "chg_pct": -2.4698,
     "date": "2026-12-04",
     "target_date": "2026-12-04",
     "is_stale": false,

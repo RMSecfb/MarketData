@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T23:17:23.302364+00:00",
-  "date": "2026-12-06",
+  "generated_at": "2026-12-06T23:17:25.594117+00:00",
+  "date": "2026-12-07",
   "window_hours": 24,
   "model": "openai/gpt-oss-120b",
   "headline_count": 70,
@@ -8,12 +8,12 @@
     {
       "name": "Google News 商業",
       "ok": true,
-      "count": 36
+      "count": 50
     },
     {
       "name": "Google News 國際",
       "ok": true,
-      "count": 24
+      "count": 39
     },
     {
       "name": "Google News 市場",
@@ -28,17 +28,17 @@
     {
       "name": "Google News 台灣財經",
       "ok": true,
-      "count": 23
+      "count": 30
     },
     {
       "name": "CNBC",
       "ok": true,
-      "count": 18
+      "count": 13
     },
     {
       "name": "BBC Business",
       "ok": true,
-      "count": 5
+      "count": 9
     }
   ],
   "status": "ok",
@@ -48,96 +48,32 @@
       "market": "macro",
       "market_name": "總經",
       "title": "美聯儲與加拿大央行年底加息",
-      "summary": "美聯儲與加拿大央行將於年末啟動新一輪加息，預示利率上升。",
+      "summary": "美聯儲與加拿大央行宣布將於年底啟動新一輪加息，提升短期利率，影響全球債券與匯市。",
       "sources": [
         {
           "title": "Fed, Bank of Canada to Kick Off Year-End Round of Rate Hikes",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa3VGWUJKYllqaDFkXzBuZFlYa2V3WXF2dzVhbUdnYzFNODluRlRJeG5McEhwaXFBajZkUWRhQWdVVWFZY1J3bnlZb2FKQmpfemFOczM4cU5LejdleWlvZFZ5bi1MTTgwY2lKQWZpblo2QWg5LTZ3WlNESnMyWUlEa0lncE5GVTZXRUZOaFYzOXBDVmYtX2d6eEFQcDY5MkcyM1VrMlBZRUJLUUxnRGlF?oc=5",
-          "source": "Bloomberg.com",
-          "published": "2026-12-05T21:00:00+00:00"
+          "source": "Bloomberg",
+          "published": "2026-12-06T21:46:25+00:00"
         },
         {
-          "title": "S&P 500 Breaks Support As Nvidia Delays 10-Q; Fed Set To Hike",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQODBLbnU0UTFldDVQNktuMFBka2M1U1dyYWthWkQwOHBHTXc0Zk5Xd0pNSEs1OWhhME5qZl9OTlhwZ2lrbDNfU04zT25vbklCV3NsZGVuUVZCTzM3RGgyNmgzV0twT0pwaWlFVkRZNmpWUm5QXzc5WlFmdDFuYjhBaHdSSnpmZUZlaGx1ZEpqWjI2bU5aVlZZTV9WZ0tqUFVMWVFqR3gwWEpMd1dBRVlQdmV4U2dNNDZuN210RnhCMHhuc2xySXFhczRrTHJ2SWM?oc=5",
-          "source": "Investor's Business Daily",
-          "published": "2026-12-05T20:31:00+00:00"
-        }
-      ]
-    },
-    {
-      "market": "bond",
-      "market_name": "債市",
-      "title": "甲骨文信用評等接近垃圾債",
-      "summary": "甲骨文信用評等降至距垃圾債僅一級，股價暴跌9.44%。",
-      "sources": [
+          "title": "Ticker: Fed rate decision looms",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5jMjNxdmZVdFJLbm5RLTVVNGEzTkFyUV9wd214dGZVOHhlS0oxN2NhZEtVbnBLZFZHdXV2X0ItN0hzanMyQUxHZXBBb2kyNlN6RkpCdk9NUTdhc0dRUk1PTlFlWFRCX3VyVHVfcWZaWXc1SlFGbW9SNkJKbw?oc=5",
+          "source": "Boston Herald",
+          "published": "2026-12-06T22:11:31+00:00"
+        },
         {
-          "title": "AI債務風險升溫！甲骨文信用評等「距垃圾債僅剩一級」 股價暴跌9.44%",
-          "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxNWDBrR3FMWDE5Wk1Pd3ZNV0VwbkJDeEFUYUhOTHQ3dEttRTBQVmQ1VWtvLUdNYW9aN211eHYtall5aS10MUZMeGl0NHVNU2hrRXhiLTZtRnYxU3ZXaTY0eDVEa2hMX3ZyUFVoclNBc2tJUG14TEVOdFMtTVk1a3cyMmZmRjBnR1ZlUEI3Z0o0cmVia2dlcmowOWlEYUNVOEZiYmxob2phU1FiQVI3NlJqSklGX1VIWFRfZnA5TXl2azBSdmF2ZDlfWmw2ejRjcHFNaUdMeFVPeWl3ZzY4S0FsSFloWXJXeVR1Qkx5VnJZZU9UVzZER0VrNUVlUzQwSVFpY0ZnZ3NfbG5NNjhkSTRIcVBpLXpIeG1hNDUzRURtSy1QU2ZFQTNJcWotZGc5VmZaX2o5VFExR1k5NGtFVmx1ckhVZnM0U0NKZEhjUHVSMVJKbmZJell3V2VGS003bW9VSXV2OVVjUEEzRnhKbFllQzBRTFZfS2YzaC1IajlyRTRkNmFU?oc=5",
-          "source": "Yahoo股市",
-          "published": "2026-12-05T08:03:00+00:00"
-        }
-      ]
-    },
-    {
-      "market": "equity",
-      "market_name": "股市",
-      "title": "輝達查緝台灣AI供應鏈暫停出貨",
-      "summary": "輝達突查兩家台灣AI供應鏈廠商，要求暫停出貨，涉及中國市場。",
-      "sources": [
-        {
-          "title": "晶片流入中國疑雲重重！輝達突查台灣AI供應鏈 傳2廠被要求暫停出貨",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0alp1bEFGVXdPZDlaQ1NKcDM2SzRhbi0yRG5pRTlZa29LdlRJdDVaQ3Rka2t6Ungydm5lVjBCcW1OUk5CSTVlNThvVEMtaGkySFVVN3VRdVZwZzhhX1R30gFkQVVfeXFMT0lJYUdmUS1DRkc1em4yY2QzVXBrc1pTY1QxdGFzODdhWmxObmJqRG9XRHNBaDJ1VFkxZzA2SlZsTVBtT0JsenZ6Y2NFaUV2Y0VBTGVINkZ5ZV8zZFZkQk4yRm56bQ?oc=5",
-          "source": "自由財經",
-          "published": "2026-12-05T10:39:00+00:00"
-        }
-      ]
-    },
-    {
-      "market": "macro",
-      "market_name": "總經",
-      "title": "沙烏地聯軍對胡塞武裝發動行動",
-      "summary": "沙烏地聯軍在也門對胡塞武裝展開新一輪軍事行動。",
-      "sources": [
-        {
-          "title": "Yemen: Saudi coalition launches operation against Houthis",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeFYtay1HRnZBUUdhSHVlZHFoakJHeDl3YVM5RG1CVHJnZnRySnR3ekhLVUxXcFptc012R1BVa0R6WFVBTXlMeFBBYy11Y0JrdldwTmlRemQ2empyWlQxRHN5SmNCcGREcGZKMVl0blAzWmRQYXppS2MxMEVBbmkxUVFnOGpISDlBQnkzdUV5SWJlRjDSAZMBQVVfeXFMTm00V2ZtUW9fZEpOYW12dWRqWHFIbDc5NmxwMU9jTmlsMTRCVjJGTVFXbkJXc3F6cE8yNXl2VDd0OFhzNVoxdkRMbnp3eVdIT2kxOTF2NEVxOUUwQlNpc2FnMUtvdG55ZzNrNlY3dnB3QXZCNWdITVM4Vng3SUhGNkFFdGhzcjY3UGZYQ1NZTThRMlBN?oc=5",
-          "source": "DW.com",
-          "published": "2026-12-05T18:23:26+00:00"
-        }
-      ]
-    },
-    {
-      "market": "macro",
-      "market_name": "總經",
-      "title": "伊朗稱美國戰爭仍具波動性",
-      "summary": "伊朗在多哈論壇表示與美國的戰爭仍然不穩定。",
-      "sources": [
-        {
-          "title": "Iran says war with U.S. remains volatile as leaders at Doha Forum voice frustration",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMmJtZnlEY0ZVWFNFYjk5dmFIRW9MRDY0bXVhOHJacWpiMWhKVE94OEJoeThXZmtGLWp3NEgzZFdJSXV1U0JBczZONzJIekRMLTdMVVBWLWt0WDBWTW1NUzlxT3hQNjM0cU9oRTcwLW0tNndTanBTUkpUMWV5REdPYnktZFJPOUF2TEpPMk44MEJ2V1lzcTFsZUM5LWltME9TOGxBWnFCRkpnUzBSd1A5TmZlRTVsLVF20gG-AUFVX3lxTE0zbko0c3ZsWUxnWXlueXFVUWI1dThGakNEUjFVQnJaLXdZUnJBY2d4SFFjaWVpWjZkdXowWnJZbHo0aUdiNTlRZDFON29yTDFvbHpHZmNJRVppM0pXdTBVTXZjWE9NX2VSdEowT0JvY2pRUkMtaVBHRmJ3VS1OZ1ZzQU9FNmFMN2trMUlLNFZzb2lYaEctSnBMcFhzSGoyU3RlWHRmcGRuSlBNQ0lzOFVpN0tWSTRUTTU0a0hFUlE?oc=5",
-          "source": "PBS",
-          "published": "2026-12-05T17:03:49+00:00"
-        }
-      ]
-    },
-    {
-      "market": "macro",
-      "market_name": "總經",
-      "title": "國際油價仍處高檔或再調漲",
-      "summary": "國際油價持續高位，中油宣布下週調整油價。",
-      "sources": [
-        {
-          "title": "快訊／國際油價「仍處高檔」會調漲？中油宣布下週油價了",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1oMEw5RG5xWUIxX0xRZGFYcjlZV05aZFotblJvVXZUOGxUYkM3RVBUdllpMlVnZGNRdG14cUNmX2Z3OHpVd1VfTdIBTEFVX3lxTE9fYXlDUkNxYjhzbnVYWEtiazVwT3RiNUNiM2xYTWZiUUFBZ0xhaDVndkJxZllMVEVKNmtKd2xlZHpQblloU0ZKSTR0eFQ?oc=5",
-          "source": "三立新聞",
-          "published": "2026-12-05T09:08:00+00:00"
+          "title": "Fed鷹、鴿兩派合流都主張12月升息對明年展望仍有歧見| 全球財經| 全球",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1KM2hfSzYtQ3RFWmNxN0RSenl6eFE5NFdaRUk0QXEwcTFTNUp2TTY5T2prYlJHdnJMc3pZTzVPQXpQRmU0QjFYWHEyQ2hqOVRU?oc=5",
+          "source": "UDN",
+          "published": "2026-12-06T10:59:02+00:00"
         }
       ]
     }
   ],
   "usage": {
-    "prompt_tokens": 2339,
-    "completion_tokens": 1973,
-    "total_tokens": 4312
+    "prompt_tokens": 2379,
+    "completion_tokens": 2500,
+    "total_tokens": 4879
   }
 }

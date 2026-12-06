@@ -1,0 +1,79 @@
+{
+  "generated_at": "2026-12-06T23:17:25.594117+00:00",
+  "date": "2026-12-07",
+  "window_hours": 24,
+  "model": "openai/gpt-oss-120b",
+  "headline_count": 70,
+  "feeds": [
+    {
+      "name": "Google News 商業",
+      "ok": true,
+      "count": 50
+    },
+    {
+      "name": "Google News 國際",
+      "ok": true,
+      "count": 39
+    },
+    {
+      "name": "Google News 市場",
+      "ok": true,
+      "count": 100
+    },
+    {
+      "name": "Google News 亞洲",
+      "ok": true,
+      "count": 47
+    },
+    {
+      "name": "Google News 台灣財經",
+      "ok": true,
+      "count": 30
+    },
+    {
+      "name": "CNBC",
+      "ok": true,
+      "count": 13
+    },
+    {
+      "name": "BBC Business",
+      "ok": true,
+      "count": 9
+    }
+  ],
+  "status": "ok",
+  "note": "",
+  "items": [
+    {
+      "market": "macro",
+      "market_name": "總經",
+      "title": "美聯儲與加拿大央行年底加息",
+      "summary": "美聯儲與加拿大央行宣布將於年底啟動新一輪加息，提升短期利率，影響全球債券與匯市。",
+      "sources": [
+        {
+          "title": "Fed, Bank of Canada to Kick Off Year-End Round of Rate Hikes",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa3VGWUJKYllqaDFkXzBuZFlYa2V3WXF2dzVhbUdnYzFNODluRlRJeG5McEhwaXFBajZkUWRhQWdVVWFZY1J3bnlZb2FKQmpfemFOczM4cU5LejdleWlvZFZ5bi1MTTgwY2lKQWZpblo2QWg5LTZ3WlNESnMyWUlEa0lncE5GVTZXRUZOaFYzOXBDVmYtX2d6eEFQcDY5MkcyM1VrMlBZRUJLUUxnRGlF?oc=5",
+          "source": "Bloomberg",
+          "published": "2026-12-06T21:46:25+00:00"
+        },
+        {
+          "title": "Ticker: Fed rate decision looms",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5jMjNxdmZVdFJLbm5RLTVVNGEzTkFyUV9wd214dGZVOHhlS0oxN2NhZEtVbnBLZFZHdXV2X0ItN0hzanMyQUxHZXBBb2kyNlN6RkpCdk9NUTdhc0dRUk1PTlFlWFRCX3VyVHVfcWZaWXc1SlFGbW9SNkJKbw?oc=5",
+          "source": "Boston Herald",
+          "published": "2026-12-06T22:11:31+00:00"
+        },
+        {
+          "title": "Fed鷹、鴿兩派合流都主張12月升息對明年展望仍有歧見| 全球財經| 全球",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1KM2hfSzYtQ3RFWmNxN0RSenl6eFE5NFdaRUk0QXEwcTFTNUp2TTY5T2prYlJHdnJMc3pZTzVPQXpQRmU0QjFYWHEyQ2hqOVRU?oc=5",
+          "source": "UDN",
+          "published": "2026-12-06T10:59:02+00:00"
+        }
+      ]
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2379,
+    "completion_tokens": 2500,
+    "total_tokens": 4879
+  }
+}

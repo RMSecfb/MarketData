@@ -1,0 +1,201 @@
+{
+  "generated_at": "2026-12-07T23:17:26.919982+00:00",
+  "date": "2026-12-08",
+  "window_hours": 24,
+  "model": "openai/gpt-oss-120b",
+  "headline_count": 70,
+  "feeds": [
+    {
+      "name": "Google News 商業",
+      "ok": true,
+      "count": 48
+    },
+    {
+      "name": "Google News 國際",
+      "ok": true,
+      "count": 54
+    },
+    {
+      "name": "Google News 市場",
+      "ok": true,
+      "count": 100
+    },
+    {
+      "name": "Google News 亞洲",
+      "ok": true,
+      "count": 46
+    },
+    {
+      "name": "Google News 台灣財經",
+      "ok": true,
+      "count": 42
+    },
+    {
+      "name": "CNBC",
+      "ok": true,
+      "count": 29
+    },
+    {
+      "name": "BBC Business",
+      "ok": true,
+      "count": 14
+    }
+  ],
+  "status": "ok",
+  "note": "",
+  "items": [
+    {
+      "market": "equity",
+      "market_name": "股市",
+      "title": "Nvidia財報問題致股價大跌",
+      "summary": "因延遲10-Q及內部控制缺失，Nvidia股價持續下跌，影響美股科技板塊。",
+      "sources": [
+        {
+          "title": "Stock Market Today, Dec. 7: Nvidia Falls After Delayed 10-Q Filing Discloses Material Internal-Control Weaknesses",
+          "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQaUx1NTN1Q0l3bmdNUGZHWDdGVlljSTRXcXFldldIZU1aT1FwVmlhdHJPOUtkMlhwX0UxMUZCZzdILTdQenhiN2d2VnlBdjRqS2hfaUR5cE9yd3kxSWlLYlZnVzFyUzhlb0Z1S1FLZmFDTVdhTndXUzZVQjhQbEg5QUV6X2JNX0JFUTRpeFdDN1BFOWtCYnBTYnRWVWVsSWN1U1U5b1ZlMWdCWVR3cHY0ajE3WGtDMkthRE5FRGZ6NEc4TzVGWmNMV09QRUwwQURGckh1WUxCdjNSQmtRdEg4a1lQOWR6ekIxYjBFV0NvWTloRE5RTExrYi1VTHJFdm9FaC0zcXQ5VzZfT1hreHF4RTJUemFhX3pTX3d5V0p1NA?oc=5",
+          "source": "The Globe and Mail",
+          "published": "2026-12-07T22:58:15+00:00"
+        },
+        {
+          "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+          "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "published": "2026-12-07T21:16:30+00:00"
+        },
+        {
+          "title": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
+          "url": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
+          "source": "CNBC",
+          "published": "2026-12-07T22:55:00+00:00"
+        }
+      ]
+    },
+    {
+      "market": "macro",
+      "market_name": "總經",
+      "title": "美聯儲利率決策受關注",
+      "summary": "市場關注美聯儲即將加息，金價與美元波動加劇。",
+      "sources": [
+        {
+          "title": "Gold Wavers Near $3,790 as Markets Await Federal Reserve Decision",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBnSVFDdXp1RVozb0NpUDY3N2RZblVzem5yQUd3OE52bF9zMkdWM0tpY3lmVTRsMkFrWllTRWxkR3B0T2Fndm90bkhHNV9ZaFBOejMxaTZQaUJ4LUhRcVotNTFSWGtteWxiM3JOak51NV9KQWFSR3c?oc=5",
+          "source": "BigGo Finance",
+          "published": "2026-12-07T22:25:00+00:00"
+        },
+        {
+          "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
+          "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
+          "source": "CNBC",
+          "published": "2026-12-07T20:42:19+00:00"
+        },
+        {
+          "title": "U.S. Fed interest rate decision looms, global markets brace",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQUhBa3B6WFplYTJIeHRwdTE0SGhVM3c1UHhsNzlMYl9rWmJSR1Nkb19pLVJ3empjX1R4ZUJfY3Z5QmtOOXlxWGYzZlNJbEJDaWRZRk1wMnMzZFJWX1pPV3BaWS1CQU03Z2Z2dnllRFJLUXpCQkdmektuaU0xVUQzdUJlRWQ0OHdNTUhWQ0lWU1FMT3c?oc=5",
+          "source": "Ticker News",
+          "published": "2026-12-07T22:09:36+00:00"
+        }
+      ]
+    },
+    {
+      "market": "fx",
+      "market_name": "匯市",
+      "title": "美元走強壓迫主要貨幣",
+      "summary": "美元持續上漲，使歐元、英鎊等主要貨幣承壓。",
+      "sources": [
+        {
+          "title": "FX weekly: Dollar rally pressures major currencies",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUnNhT1E4eGFaU3EzVXVLQkYxdmZTcnZWN1BkV3FUOXpiUFlhek9HZm1ieENTYTVEc2x3VzVxVEVyYlFLVDd0bWFwbzFob1ZSSUZFMUl6c2RXRUpCTG16bGtQYmNHdC1Kc2VnVjhlSEoyM1hQQ29TendhQ012d1lZTjQ2Sk14NFJPdVNTRHdGZ1JkbHFLajBtVjR3cVJYbFJ3d2w3aGd0TXRpaHQxVWxwRXd3?oc=5",
+          "source": "TradingView",
+          "published": "2026-12-07T21:16:00+00:00"
+        }
+      ]
+    },
+    {
+      "market": "macro",
+      "market_name": "總經",
+      "title": "荷蘭海峽封鎖油價暴跌20%",
+      "summary": "荷蘭海峽仍被封鎖，國際油價快速下跌20%，影響能源市場。",
+      "sources": [
+        {
+          "title": "荷姆茲海峽仍遭封鎖 油價為何暴跌20%",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4yOUxBX21SS2tHSnpnNF9fSUVUUlJCX2R4ZVhEUkxoMHBCdlBrWERJcWY4dVBJSTg0LTNKY1VmV1BNYVpKblFoT3VUdlp0NE5TYmdrN0ZDZw?oc=5",
+          "source": "Business Insider Taiwan",
+          "published": "2026-12-07T18:04:44+00:00"
+        }
+      ]
+    },
+    {
+      "market": "bond",
+      "market_name": "債市",
+      "title": "人民幣債券將成全球第二大",
+      "summary": "人民幣債券規模逼近歐元債券，成為全球第二大債市。",
+      "sources": [
+        {
+          "title": "Yuan bonds edge ahead of euro market to become second largest in world",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQ3lpQW5jRzFXR0RFQjhkbEVUSFJBOURjS3VJOG5hZ1RTTW9Ucjd0MjJhaFZ3V0VxUG94RHRSTy1sZlNiWTlZdnAwSG0zZm4zdlJLUlNfaFhxbXpvOUphVTJ6TTc2cXZaTlRyZ0dySUdZZDNwM3psNjNFa21MNGdObV9Hd281OUhyZXJTYTRPbVFpTHJfNmNtZzhXR1UxLVh4TE5FbE0zQ0xyMHZRYnNmQVlNOWhPekU5ZExSQm83ci3SAcABQVVfeXFMTmxEV2QwNlBpVGFqQXpXR1VnYVpIVk9iVXdCZ1c0ZWhGNW1xcFpJN050S1NBazNKazNzN0NUVUJJSXYyQUIzTWVJY2pIVFQ5ZVRhMGxDWm5DNmdQeV8yUHVOaVBMemlDbGFLclBWazRNLXF1anUzMDZWaHdSZDRxRGNoLVlhTnp4UVhoRWVnaEJuZHBVTFB4SnNSVm9Sci12OV9hRm52bHUxaDREeU44UVVQeFJzdG1HamNSSVc3bGJk?oc=5",
+          "source": "South China Morning Post",
+          "published": "2026-12-07T12:00:10+00:00"
+        }
+      ]
+    },
+    {
+      "market": "bond",
+      "market_name": "債市",
+      "title": "法國億萬富翁Bollore涉貪腐審判",
+      "summary": "Bollore因貪腐案進入法庭，可能影響其企業信用評等。",
+      "sources": [
+        {
+          "title": "French billionaire Bollore slapped on entering court as corruption trial begins",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSEFXVV9VWllmYXZDT0t0ZTF1V3RiekxyTkVyNHRhdXg3VFdObGctZkduVTBURFRNQ2VWU3JIaHJVWm96R0JMVnF1V2kxTmgwTmNveEFQeEZwNDJDNGtvbHBGVlRha0tvVVBPRjhuS3V0WkgxaFYyNEEzc2R1SkNualZrelIzOUNxSTF2cG5SNWRqcDhaZUphUU9SLW5MM0xOQ1pNTUV2SW5iYU5tSnNONmZhVQ?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-07T20:01:39+00:00"
+        }
+      ]
+    },
+    {
+      "market": "equity",
+      "market_name": "股市",
+      "title": "特斯拉與SpaceX合併談判破局",
+      "summary": "因估值分歧，特斯拉與SpaceX終止合併談判，衝擊美股科技股。",
+      "sources": [
+        {
+          "title": "SpaceX and Tesla terminate merger talks after valuation clash",
+          "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+          "source": "CNBC",
+          "published": "2026-12-07T21:44:32+00:00"
+        },
+        {
+          "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+          "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "published": "2026-12-07T14:50:45+00:00"
+        },
+        {
+          "title": "同屬馬斯克也談不攏！特斯拉與SpaceX合併破局 分析師憂科技股估值",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFByNGZhVnZXdWhneUF3Y1JoQzR2MzMtRC1kM3loOGlVMXpLZlhKQm5DaDRIZlBxRDNLblZGYjNUbUtWRHc3dlJtMk9mMEpxTm8?oc=5",
+          "source": "鉅亨網",
+          "published": "2026-12-07T15:10:04+00:00"
+        }
+      ]
+    },
+    {
+      "market": "equity",
+      "market_name": "股市",
+      "title": "美股盤後特斯拉跌10% 台積ADR失守",
+      "summary": "美股盤後特斯拉下跌10%，台積電ADR跌破350美元，顯示科技股波動。",
+      "sources": [
+        {
+          "title": "〈美股盤後〉特斯拉崩10% 輝達再挫近6% 費半摔約4% 台積ADR失守350美元",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1uYk9QekRHbmowdkhVQzhYTEZDMXRMSk5hY2NpUWxqcW9uZDR5cmhvZE5PcndlbnNkR3dNMVNlaVdUeWlMYXk5MG5mUW01RkE?oc=5",
+          "source": "鉅亨網",
+          "published": "2026-12-07T21:49:57+00:00"
+        }
+      ]
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2263,
+    "completion_tokens": 2440,
+    "total_tokens": 4703
+  }
+}

@@ -226,10 +226,10 @@
     },
     "fx": {
       "usdtwd": {
-        "value": 32.969,
+        "value": 32.964,
         "prev": 32.918,
-        "chg_abs": 0.051003,
-        "chg_pct": 0.1549,
+        "chg_abs": 0.046001,
+        "chg_pct": 0.1397,
         "date": "2026-12-07",
         "target_date": "2026-12-07",
         "is_stale": false,
@@ -238,10 +238,10 @@
         "symbol": "TWD=X"
       },
       "usdhkd": {
-        "value": 7.8342,
+        "value": 7.8347,
         "prev": 7.8341,
-        "chg_abs": 0.0001,
-        "chg_pct": 0.0013,
+        "chg_abs": 0.0006,
+        "chg_pct": 0.0077,
         "date": "2026-12-07",
         "target_date": "2026-12-07",
         "is_stale": false,
@@ -250,10 +250,10 @@
         "symbol": "HKD=X"
       },
       "usdjpy": {
-        "value": 160.351,
+        "value": 160.338,
         "prev": 160.935,
-        "chg_abs": -0.584,
-        "chg_pct": -0.3629,
+        "chg_abs": -0.597,
+        "chg_pct": -0.371,
         "date": "2026-12-07",
         "target_date": "2026-12-07",
         "is_stale": false,
@@ -262,10 +262,10 @@
         "symbol": "JPY=X"
       },
       "audusd": {
-        "value": 0.6587,
+        "value": 0.6585,
         "prev": 0.662,
-        "chg_abs": -0.003365,
-        "chg_pct": -0.5083,
+        "chg_abs": -0.003539,
+        "chg_pct": -0.5345,
         "date": "2026-12-07",
         "target_date": "2026-12-07",
         "is_stale": false,
@@ -308,8 +308,8 @@
     "quality": {
       "target_date": "2026-12-07",
       "stale_items": [
-        "vxn",
-        "hy_oas"
+        "hy_oas",
+        "vxn"
       ],
       "missing_items": [],
       "has_stale": true,

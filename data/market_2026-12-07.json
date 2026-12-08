@@ -24,8 +24,8 @@
   "y2": {
     "value": 4.79,
     "prev": 4.79,
-    "chg_abs": 0.0,
-    "chg_pct": 0.0,
+    "chg_abs": 0,
+    "chg_pct": 0,
     "date": "2026-12-07",
     "target_date": "2026-12-07",
     "is_stale": false,
@@ -34,8 +34,8 @@
   "y10": {
     "value": 5.01,
     "prev": 5.01,
-    "chg_abs": 0.0,
-    "chg_pct": 0.0,
+    "chg_abs": 0,
+    "chg_pct": 0,
     "date": "2026-12-07",
     "target_date": "2026-12-07",
     "is_stale": false,
@@ -44,14 +44,14 @@
   "y30": {
     "value": 5.37,
     "prev": 5.37,
-    "chg_abs": 0.0,
-    "chg_pct": 0.0,
+    "chg_abs": 0,
+    "chg_pct": 0,
     "date": "2026-12-07",
     "target_date": "2026-12-07",
     "is_stale": false,
     "source": "treasury_gov"
   },
-  "spread": 22.0,
+  "spread": 22,
   "sox": {
     "value": 8991.8457,
     "prev": 9362.4805,
@@ -276,9 +276,9 @@
     },
     "credit": {
       "hy_oas": {
-        "value": 355.0,
-        "prev": 348.0,
-        "chg_abs": 7.0,
+        "value": 355,
+        "prev": 348,
+        "chg_abs": 7,
         "chg_pct": 2.0115,
         "date": "2026-12-04",
         "target_date": "2026-12-07",
@@ -315,5 +315,59 @@
       "has_stale": true,
       "has_missing": false
     }
-  }
+  },
+  "cds": {
+    "US": {
+      "value": 45.66,
+      "prev": 45.43,
+      "chg_abs": 0.23,
+      "chg_pct": 0.51,
+      "date": "2026-12-07",
+      "name": "美國",
+      "flag": "🇺🇸",
+      "source": "manual"
+    },
+    "KR": {
+      "value": 23.73,
+      "prev": 23.56,
+      "chg_abs": 0.17,
+      "chg_pct": 0.72,
+      "date": "2026-12-07",
+      "name": "南韓",
+      "flag": "🇰🇷",
+      "source": "manual"
+    },
+    "JP": {
+      "value": 30.7,
+      "prev": 30.29,
+      "chg_abs": 0.41,
+      "chg_pct": 1.35,
+      "date": "2026-12-07",
+      "name": "日本",
+      "flag": "🇯🇵",
+      "source": "manual"
+    },
+    "CN": {
+      "value": 34.88,
+      "prev": 34.17,
+      "chg_abs": 0.71,
+      "chg_pct": 2.08,
+      "date": "2026-12-07",
+      "name": "中國",
+      "flag": "🇨🇳",
+      "source": "manual"
+    },
+    "HK": {
+      "value": 25.3,
+      "prev": 25.19,
+      "chg_abs": 0.11,
+      "chg_pct": 0.44,
+      "date": "2026-12-07",
+      "name": "香港",
+      "flag": "🇭🇰",
+      "source": "manual"
+    }
+  },
+  "cds_updated_at": "2026-12-08T00:34:54.112Z",
+  "cds_updated_by": "Cloudflare Pages user"
 }

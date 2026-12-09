@@ -1,0 +1,155 @@
+{
+  "generated_at": "2026-12-09T23:17:21.761514+00:00",
+  "date": "2026-12-10",
+  "window_hours": 24,
+  "model": "openai/gpt-oss-120b",
+  "headline_count": 70,
+  "feeds": [
+    {
+      "name": "Google News 商業",
+      "ok": true,
+      "count": 51
+    },
+    {
+      "name": "Google News 國際",
+      "ok": true,
+      "count": 42
+    },
+    {
+      "name": "Google News 市場",
+      "ok": true,
+      "count": 100
+    },
+    {
+      "name": "Google News 亞洲",
+      "ok": true,
+      "count": 60
+    },
+    {
+      "name": "Google News 台灣財經",
+      "ok": true,
+      "count": 38
+    },
+    {
+      "name": "CNBC",
+      "ok": true,
+      "count": 30
+    },
+    {
+      "name": "BBC Business",
+      "ok": true,
+      "count": 20
+    }
+  ],
+  "status": "ok",
+  "note": "",
+  "items": [
+    {
+      "market": "macro",
+      "market_name": "總經",
+      "title": "美聯儲升息至4.5% 續加息",
+      "summary": "美聯儲將基準利率上調至4.5%以上，並預期未來仍會持續加息。",
+      "sources": [
+        {
+          "title": "Federal Reserve raises key interest rate to 4.5% despite Trump’s push for cuts",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBsQUV6MDV2bEZVTHBJZW5taUNzbU0teFV5TlZhejRpQUhMbjRnTU5VNDRhbER0ZnE0b1RvMjdDMHNzY2QxWlc5YzA2RURId2I2WTMwMUtVXzl4dUdodHFSOUtVakhld9IBa0FVX3lxTFBBQm96OTRpMHB5eWFLOHJrSVhGczI5VWZvZFZMLXJnaEZkOERfbXRkNDg5SkV3RWhMZGlwcDNiOWpDd3FTQzE3N21WQS1XSG1wb1pvVkhxQXNIYS1FXzB1elBJYWhyVS1YY2Vr?oc=5",
+          "source": "FOX 32 Chicago",
+          "published": "2026-12-09T23:09:08+00:00"
+        },
+        {
+          "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
+          "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "published": "2026-12-09T21:05:59+00:00"
+        },
+        {
+          "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+          "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "published": "2026-12-09T21:02:37+00:00"
+        }
+      ]
+    },
+    {
+      "market": "fx",
+      "market_name": "匯市",
+      "title": "美元指數升至104.57受加息刺激",
+      "summary": "美聯儲加息後，美元指數一度升至104.57，隨後回落。",
+      "sources": [
+        {
+          "title": "Fed Ignores Trump's Rate-Cut Calls, Hikes Anyway; Dollar Index Spikes Then Reverses to Close at 104.57",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Vc0ZWZnIwZ0kycTQyYktZYzU3YWJFRHRrU1RobkE3XzZOb2pKXzAyUk1odWVCanotNlpOOWJCR25BcEc3V1RQWXI0VjZLdU43X1FhWEJsU19XVHlHWXUtVXl5SC1BS2dqX29ac2ZtNWVTYXR2REE?oc=5",
+          "source": "BigGo Finance",
+          "published": "2026-12-09T21:55:00+00:00"
+        }
+      ]
+    },
+    {
+      "market": "fx",
+      "market_name": "匯市",
+      "title": "人民幣升值 抗衡歐元與美元",
+      "summary": "人民幣對歐元與美元走強，歐元跌至7.2472元。",
+      "sources": [
+        {
+          "title": "Yuan Strengthens Against Euro and Dollar as Euro Falls to 7.2472 Yuan",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdXJjUHpNQXZaR2RscGFtYjRNczdYenMyRlB1Z2RibG4yRzhvaTgtUmhCRV9taFI5WHFXWmJ6ZnIzREZ4RHY3ZmRfbG5od2ZqeF8xTEhkRk9lN2NicmlhYjEyYm9FV3o3b1pMM2tnM1V4cmhwX1ZNaU1nR2ZBelRpbA?oc=5",
+          "source": "Wisevoter",
+          "published": "2026-12-09T14:36:00+00:00"
+        }
+      ]
+    },
+    {
+      "market": "fx",
+      "market_name": "匯市",
+      "title": "日圓逼近160匯率受美債收益率牽動",
+      "summary": "美元兌日圓持續在159-160區間波動，受美國收益率影響。",
+      "sources": [
+        {
+          "title": "Dollar-Yen Heavy Above 159, Pulled Between 160 Intervention Watch and U.S. Yields",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15c2xETHJBeXEzX1ZGZld1Q1VrdVM3MzdFZ1Y1Q3dydm16bE9YaG1KdjNqQkZEYXV2ajEtZjFiMmhTOXRUc1NoTGY1ZDBjXzh1N2NtdV9uajRYbUVIOXBBcEYyOUk3SzhnaldVR3lsa05IVHpHenc?oc=5",
+          "source": "BigGo Finance",
+          "published": "2026-12-09T14:26:24+00:00"
+        },
+        {
+          "title": "Is the Yen Still Sliding Near 160.8 Per Dollar Even After Two Bank of Japan Increases, and Where Does Invesco CurrencyShares Japanese Yen Trust (NYSEARCA:FXY) Fit?",
+          "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPN2dkY0trSjhiMlZmbzJvanZGdHJ3LU9aV1QyeGZ5LTZ3VzF4OXV2Rnk1YUFOcFZrWW1GTDlWMmdCTjZnbzhFWHNGaDJEMC15OXVjYTdJQVNwZzhDNFppRmVZM3dmTGRrQm9nNlp3TThhTzdaMFR2ZHJpRjJPZUFaTmRrU0YyYnRYbEdQbFFFM0Z5TEZyTXdiMDVNVzJzeHlmMk9pLV84T0F2TDd3TThwTFB4ZlNYb2JsLTlPX0N3RVU5eUtjMmhmeVp6SzU5RTVGUllIQm9CTlBDbzlRMzRKOVdfZ3VfcGNjMERRbGNQelQ2MHFtM0xzdFlRNnpaNUFtdXNZbUpfNlJuamI2dU5IX3U2OHhQaDNRcHVUenU2ZEs?oc=5",
+          "source": "kalkine.ca",
+          "published": "2026-12-09T12:26:00+00:00"
+        }
+      ]
+    },
+    {
+      "market": "macro",
+      "market_name": "總經",
+      "title": "胡塞襲擊沙烏地99層摩天樓",
+      "summary": "胡塞武裝擊中沙烏地象徵性99層摩天大樓，提升中東緊張局勢。",
+      "sources": [
+        {
+          "title": "A 99-story skyscraper is struck as Houthis attack symbols of Saudi power",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcEFDcW9uMzVseXJFall2Y1BIbXVrWlloV21aNlR2b0JvMjJXYVczUTdCTGFlTDQ3VlVSRDN0enlvalItYW14dHVUd3FvX2ZaaDNsZDNLR1o2Qk1XMzJoTUFTalIzMXZvTEFPVkljbWhnMkVGdkZaV1FJTzVUVG51YmR6d2dpSjJRQ2lZcDlNOEhxNHRMX1BTdmFmd0Z2YUlUMkE?oc=5",
+          "source": "The Washington Post",
+          "published": "2026-12-09T22:50:34+00:00"
+        }
+      ]
+    },
+    {
+      "market": "macro",
+      "market_name": "總經",
+      "title": "北韓發射彈道導彈 南韓警戒",
+      "summary": "北韓向海面發射多枚彈道導彈，南韓表示關注。",
+      "sources": [
+        {
+          "title": "North Korea fires multiple ballistic missiles towards sea, South Korea says",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTk5HNC1yMGlxRXVhS3FnYS13N0RRQTdid1VLZUozNmxzanl1WmRVNjVzRU5iNE5aV2FrXzBmUmI0TVdjdDhFZVNLNWVOTkFRTmZhbU45RzdqTWhuczI0azNXR2laNG02bjh6Q29MZG5xTDlwcTVDYjh0SjdITldZMEt0R2t2d0l2UWZ6QTE2aUhUQWcyZDdOcU9ZeU9qWHk3ZUx0X29VWEJCNFNIWHlEa25kUVVnSExHWFZoSW1qck1GZ2h3ek1ZTkJNelI?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-09T19:01:23+00:00"
+        }
+      ]
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2315,
+    "completion_tokens": 2500,
+    "total_tokens": 4815
+  }
+}

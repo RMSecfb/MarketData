@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T23:17:25.311832+00:00",
-  "date": "2026-12-09",
+  "generated_at": "2026-12-09T23:17:21.761514+00:00",
+  "date": "2026-12-10",
   "window_hours": 24,
   "model": "openai/gpt-oss-120b",
   "headline_count": 70,
@@ -8,38 +8,37 @@
     {
       "name": "Google News 商業",
       "ok": true,
-      "count": 40
+      "count": 51
     },
     {
       "name": "Google News 國際",
       "ok": true,
-      "count": 44
+      "count": 42
     },
     {
       "name": "Google News 市場",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError"
+      "ok": true,
+      "count": 100
     },
     {
       "name": "Google News 亞洲",
       "ok": true,
-      "count": 46
+      "count": 60
     },
     {
       "name": "Google News 台灣財經",
       "ok": true,
-      "count": 34
+      "count": 38
     },
     {
       "name": "CNBC",
       "ok": true,
-      "count": 29
+      "count": 30
     },
     {
       "name": "BBC Business",
       "ok": true,
-      "count": 14
+      "count": 20
     }
   ],
   "status": "ok",
@@ -48,137 +47,109 @@
     {
       "market": "macro",
       "market_name": "總經",
-      "title": "美國通膨持續高於2% 聯儲升息預期升溫",
-      "summary": "美國CPI連續第七個月高於2%，市場預期本週將升息1碼。",
+      "title": "美聯儲升息至4.5% 續加息",
+      "summary": "美聯儲將基準利率上調至4.5%以上，並預期未來仍會持續加息。",
       "sources": [
         {
-          "title": "Fed真正難題在後頭！本周升息1碼幾成定局 美銀估明年再升2次、學者警告鑄大錯",
-          "url": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxNbW5NSTQ1M0V0a0t6ckU0Rzk2MU9nNFR5TzZsSXVjcGNPTVhOZWhwWGhTbHBLbGFzMGdyeHhVUlhkamh1VV83NmVhVk1NSVdXb3FhSXBsTDlFQmxwOUk1U3QtVE9sQWNmQ0hkaTNrNjN6NmRON3F5dmpjazVHWVBNdkE4N3VyMUt0c3RYWWt0VUc5VXliYXcxV2xUSS1iWklPMEhLREFtaFNYT0tGb0xJQ09NcHJHTkltbWx5bE5WQVhycjhXa0tCVFltbHhMcGlWdkl1Z3M1aWF5SDR6M18yMF9la0VENVZLdXQ5YXVHVmVGMVhlYlVTR0k5aVFTMkd1aXVXVVNSQXhQMWtBdlBlbnY2ckxERi03STA2NmNMZmJuSlRLZ2FJUFdRZnNyR2VPR1ZCaDY4VUJmem81WlNEOUFfVmV5VzZNeDVsZ1JPc0luZ05YNkcyTkV6Z3U5OGVuWjNhNGNYWXV2RDZLTW5fTEZ2cGlrSTlKWlZiZDlvanFDTHdDSDRQR09NUTJQSXJkZWtTeHMyQWNFbUh0amhhQjUxd3hBVkFBNG51ZVNCa1dweC0tOF9mc3QzMjV1bzJ5QWcwS0FUTmRDdEIzLTI0M0xFRzE3dHNpd1E?oc=5",
-          "source": "Yahoo股市",
-          "published": "2026-12-08T16:00:03+00:00"
+          "title": "Federal Reserve raises key interest rate to 4.5% despite Trump’s push for cuts",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBsQUV6MDV2bEZVTHBJZW5taUNzbU0teFV5TlZhejRpQUhMbjRnTU5VNDRhbER0ZnE0b1RvMjdDMHNzY2QxWlc5YzA2RURId2I2WTMwMUtVXzl4dUdodHFSOUtVakhld9IBa0FVX3lxTFBBQm96OTRpMHB5eWFLOHJrSVhGczI5VWZvZFZMLXJnaEZkOERfbXRkNDg5SkV3RWhMZGlwcDNiOWpDd3FTQzE3N21WQS1XSG1wb1pvVkhxQXNIYS1FXzB1elBJYWhyVS1YY2Vr?oc=5",
+          "source": "FOX 32 Chicago",
+          "published": "2026-12-09T23:09:08+00:00"
         },
         {
-          "title": "CPI inflation stays above 2% alert threshold for 7th straight month",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1CYmVQcUVjcUIzYy14X19sVTFfUFRibTNHNkVJUVNxc2g3NFFTRVdCVVhlMHE2dGxjbF9MZ1NYS3prcklUS3k5Z0lPdDdIMmdLSXJaNU53Zw?oc=5",
-          "source": "Focus Taiwan",
-          "published": "2026-12-08T12:20:00+00:00"
-        }
-      ]
-    },
-    {
-      "market": "bond",
-      "market_name": "債市",
-      "title": "Nvidia高層涉違法 信用評等恐受波及",
-      "summary": "多位與Nvidia晶片外流相關人員被起訴，評等機構可能下調其信用評等。",
-      "sources": [
-        {
-          "title": "黃仁勳風暴再擴大！3人涉偷運輝達晶片遭起訴 Megaspeed高層傳接觸中國國安部",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5GMzJzVjFOTFM5YlVqS1UyQUtjamJ2YlJtc2trRjdwV05naW96RVFPczEtWFQtVWFDZzdJV2lJcUFFVFNoMHk2TDN6bk1HUDg?oc=5",
-          "source": "鉅亨網",
-          "published": "2026-12-08T23:10:03+00:00"
-        },
-        {
-          "title": "Nvidia's credit rating could be next casualty of Jensen Huang scandal",
-          "url": "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html",
-          "source": "CNBC",
-          "published": "2026-12-08T22:56:25+00:00"
-        },
-        {
-          "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-          "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+          "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
+          "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Business",
-          "published": "2026-12-08T18:58:15+00:00"
+          "published": "2026-12-09T21:05:59+00:00"
+        },
+        {
+          "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+          "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "published": "2026-12-09T21:02:37+00:00"
         }
       ]
     },
     {
-      "market": "equity",
-      "market_name": "股市",
-      "title": "美股啟用23小時交易制度",
-      "summary": "美國推出全天候23小時交易新制度，預期提升市場流動性。",
+      "market": "fx",
+      "market_name": "匯市",
+      "title": "美元指數升至104.57受加息刺激",
+      "summary": "美聯儲加息後，美元指數一度升至104.57，隨後回落。",
       "sources": [
         {
-          "title": "New 23-Hour U.S. Stock Trading Regime Kicks Off; Institutions Say Taiwan Dollar-Denominated ETFs Avoid Overnight-Session Slippage Risk",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42TlNwd190M0VrdVVLM0kyZDYyWUVCZC1TOHhMbEMxTXdrQnhVcmxQZkdBWFRhcDFYa3ZrMUM0emdYd2NSY1NfajZhajhWdlhOb2tGeXpKRVN3RXRraElaSWV2dWJBR1I2UUlqWkdZMlpQczRySGc?oc=5",
+          "title": "Fed Ignores Trump's Rate-Cut Calls, Hikes Anyway; Dollar Index Spikes Then Reverses to Close at 104.57",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Vc0ZWZnIwZ0kycTQyYktZYzU3YWJFRHRrU1RobkE3XzZOb2pKXzAyUk1odWVCanotNlpOOWJCR25BcEc3V1RQWXI0VjZLdU43X1FhWEJsU19XVHlHWXUtVXl5SC1BS2dqX29ac2ZtNWVTYXR2REE?oc=5",
           "source": "BigGo Finance",
-          "published": "2026-12-08T18:15:00+00:00"
+          "published": "2026-12-09T21:55:00+00:00"
         }
       ]
     },
     {
       "market": "fx",
       "market_name": "匯市",
-      "title": "伊朗新制裁打擊油運 經濟急速惡化",
-      "summary": "伊朗經濟因最新針對油運的制裁而快速惡化，影響油價與區域匯率。",
+      "title": "人民幣升值 抗衡歐元與美元",
+      "summary": "人民幣對歐元與美元走強，歐元跌至7.2472元。",
       "sources": [
         {
-          "title": "Bessent says Iran's economy is collapsing as fresh sanctions target oil transport",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUzU1QkpLWmhfNFNMSUl3QXhOdktjNHVWX2ZqZ3BlQmFxM3VzX3FQellUTWpaalJTZFoxcE4tR1Y5M3pGVTNDYmZXbkxOLXE0RUY3cTJLZWNoVHJBYko1dnJvMlBvOVVPWWNWTDlDc2ZlS0lPRXBiQ1o0T2RuQ3JhY1lqSlMwaXBwa2tJUg?oc=5",
-          "source": "Reuters",
-          "published": "2026-12-08T20:54:29+00:00"
+          "title": "Yuan Strengthens Against Euro and Dollar as Euro Falls to 7.2472 Yuan",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdXJjUHpNQXZaR2RscGFtYjRNczdYenMyRlB1Z2RibG4yRzhvaTgtUmhCRV9taFI5WHFXWmJ6ZnIzREZ4RHY3ZmRfbG5od2ZqeF8xTEhkRk9lN2NicmlhYjEyYm9FV3o3b1pMM2tnM1V4cmhwX1ZNaU1nR2ZBelRpbA?oc=5",
+          "source": "Wisevoter",
+          "published": "2026-12-09T14:36:00+00:00"
         }
       ]
     },
     {
       "market": "fx",
       "market_name": "匯市",
-      "title": "中國貿易順差創新高 人民幣升值受限",
-      "summary": "中國年內貿易順差創紀錄，但對人民幣匯率影響有限。",
+      "title": "日圓逼近160匯率受美債收益率牽動",
+      "summary": "美元兌日圓持續在159-160區間波動，受美國收益率影響。",
       "sources": [
         {
-          "title": "Record year-to-date Chinese trade surplus does little for yuan",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdGVoczl6ckhqb18tZVFNa1RjbmQ0eWhvTnB0bnlycVhvUFpMWWhZREZ1c3k5OGpMdlBMdFZPZ3hpNmx3bGVJVXo1UXBaVm9DcmkzYW56WmNMeEVkQmVKVFQ2UlNhNXZuT29uYjBYOFNfN3NmX3Y3bHNqTXZfMzFRclJidGQzNXJBRUU1SWQzdks4RnJOVlpXeWd2Y3M0aVptMmRlZXlZcHFCZw?oc=5",
-          "source": "TipRanks",
-          "published": "2026-12-08T14:40:23+00:00"
-        }
-      ]
-    },
-    {
-      "market": "fx",
-      "market_name": "匯市",
-      "title": "機構外匯成交量回升 人民幣交易激增60%",
-      "summary": "Cboe資料顯示，機構外匯成交量回升，人民幣交易量跳升60%。",
-      "sources": [
+          "title": "Dollar-Yen Heavy Above 159, Pulled Between 160 Intervention Watch and U.S. Yields",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15c2xETHJBeXEzX1ZGZld1Q1VrdVM3MzdFZ1Y1Q3dydm16bE9YaG1KdjNqQkZEYXV2ajEtZjFiMmhTOXRUc1NoTGY1ZDBjXzh1N2NtdV9uajRYbUVIOXBBcEYyOUk3SzhnaldVR3lsa05IVHpHenc?oc=5",
+          "source": "BigGo Finance",
+          "published": "2026-12-09T14:26:24+00:00"
+        },
         {
-          "title": "Institutional FX Volumes Rebound as Yuan Trading Jumps 60% on Cboe",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObkpZTG9yZzhyVVlROGxBR3J5Ulp4TGdjYkNqOGNWQThkVmtEa1BWSGNxN1dHSXI0ejBmZVhkbmNjZnRFLVh0aEVOWVJiOWlnNHdYb1FZZVF4WmpLUXVXdDJ4SDVJRXhMNXIwd1ljTE0zbjgzTVRiLXQ2cEk2RHpDNnRnTWdTZkFqX00xVTRtZXRxZDNfVl9SSjJtQWdSTUREaWVVNk9zMDlYeTU3X1EzUnoxRWtpdGFkM2ZTcXRrNXFpSWhOYzdGdXI5NWNMWE8zTHdkQm1aSE0tNTFJVlQyRUpLdnk?oc=5",
-          "source": "TradingView",
-          "published": "2026-12-08T12:16:00+00:00"
-        }
-      ]
-    },
-    {
-      "market": "bond",
-      "market_name": "債市",
-      "title": "台灣人壽遭駭客入侵 資安風險升高",
-      "summary": "台灣人壽被植入後門程式，初估影響54萬筆個資，可能衝擊信用評等。",
-      "sources": [
-        {
-          "title": "金管會：台灣人壽遭駭客植入後門程式初估影響54萬筆個資| 產經",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8yXzYzOEtGSG9CZjVManE5RC1xTDBHamswa1cyT25rYUxra2dxdmZRTkZPUXQ0bzhVWDZjWmQ4UnJNSjRaMUFpczc5WmQ0NjJQRThld2Q4dGhzWUhwV1E?oc=5",
-          "source": "中央社 CNA",
-          "published": "2026-12-08T11:48:00+00:00"
+          "title": "Is the Yen Still Sliding Near 160.8 Per Dollar Even After Two Bank of Japan Increases, and Where Does Invesco CurrencyShares Japanese Yen Trust (NYSEARCA:FXY) Fit?",
+          "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPN2dkY0trSjhiMlZmbzJvanZGdHJ3LU9aV1QyeGZ5LTZ3VzF4OXV2Rnk1YUFOcFZrWW1GTDlWMmdCTjZnbzhFWHNGaDJEMC15OXVjYTdJQVNwZzhDNFppRmVZM3dmTGRrQm9nNlp3TThhTzdaMFR2ZHJpRjJPZUFaTmRrU0YyYnRYbEdQbFFFM0Z5TEZyTXdiMDVNVzJzeHlmMk9pLV84T0F2TDd3TThwTFB4ZlNYb2JsLTlPX0N3RVU5eUtjMmhmeVp6SzU5RTVGUllIQm9CTlBDbzlRMzRKOVdfZ3VfcGNjMERRbGNQelQ2MHFtM0xzdFlRNnpaNUFtdXNZbUpfNlJuamI2dU5IX3U2OHhQaDNRcHVUenU2ZEs?oc=5",
+          "source": "kalkine.ca",
+          "published": "2026-12-09T12:26:00+00:00"
         }
       ]
     },
     {
       "market": "macro",
       "market_name": "總經",
-      "title": "油價持平兩週低點 經濟憂慮壓低價格",
-      "summary": "油價在兩週低點附近徘徊，因全球經濟擔憂導致需求前景黯淡。",
+      "title": "胡塞襲擊沙烏地99層摩天樓",
+      "summary": "胡塞武裝擊中沙烏地象徵性99層摩天大樓，提升中東緊張局勢。",
       "sources": [
         {
-          "title": "Oil prices hold near two-week low as economic worries weigh",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMmNEeHY1a2F2X2d6SWcwYVp3N1lBZk0xdDFabHBPYzI5Y1JNdlFFUEpXQXVoTmdFT3h1N1lua0hhVmNRdm5wLWhSRHdDSDRxUFdnbzlDUUM1bWM2SUVmUDVaalRzVUxxalltRlBHVmRLNWd6VG5QQ0JxREVTRFMtdUFxRllfeDhKejJaMmpPVnNmc0IwY3FMWjNPdmxGNGo3Z2tqdHo2TnZIMXkzTVFtVFdzb05Gam9GR1E?oc=5",
+          "title": "A 99-story skyscraper is struck as Houthis attack symbols of Saudi power",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcEFDcW9uMzVseXJFall2Y1BIbXVrWlloV21aNlR2b0JvMjJXYVczUTdCTGFlTDQ3VlVSRDN0enlvalItYW14dHVUd3FvX2ZaaDNsZDNLR1o2Qk1XMzJoTUFTalIzMXZvTEFPVkljbWhnMkVGdkZaV1FJTzVUVG51YmR6d2dpSjJRQ2lZcDlNOEhxNHRMX1BTdmFmd0Z2YUlUMkE?oc=5",
+          "source": "The Washington Post",
+          "published": "2026-12-09T22:50:34+00:00"
+        }
+      ]
+    },
+    {
+      "market": "macro",
+      "market_name": "總經",
+      "title": "北韓發射彈道導彈 南韓警戒",
+      "summary": "北韓向海面發射多枚彈道導彈，南韓表示關注。",
+      "sources": [
+        {
+          "title": "North Korea fires multiple ballistic missiles towards sea, South Korea says",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTk5HNC1yMGlxRXVhS3FnYS13N0RRQTdid1VLZUozNmxzanl1WmRVNjVzRU5iNE5aV2FrXzBmUmI0TVdjdDhFZVNLNWVOTkFRTmZhbU45RzdqTWhuczI0azNXR2laNG02bjh6Q29MZG5xTDlwcTVDYjh0SjdITldZMEt0R2t2d0l2UWZ6QTE2aUhUQWcyZDdOcU9ZeU9qWHk3ZUx0X29VWEJCNFNIWHlEa25kUVVnSExHWFZoSW1qck1GZ2h3ek1ZTkJNelI?oc=5",
           "source": "Reuters",
-          "published": "2026-12-08T18:00:38+00:00"
+          "published": "2026-12-09T19:01:23+00:00"
         }
       ]
     }
   ],
   "usage": {
-    "prompt_tokens": 2324,
-    "completion_tokens": 2052,
-    "total_tokens": 4376
+    "prompt_tokens": 2315,
+    "completion_tokens": 2500,
+    "total_tokens": 4815
   }
 }

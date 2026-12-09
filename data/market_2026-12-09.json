@@ -238,10 +238,10 @@
         "symbol": "TWD=X"
       },
       "usdhkd": {
-        "value": 7.8279,
+        "value": 7.8277,
         "prev": 7.8345,
-        "chg_abs": -0.00664,
-        "chg_pct": -0.0848,
+        "chg_abs": -0.00684,
+        "chg_pct": -0.0873,
         "date": "2026-12-09",
         "target_date": "2026-12-09",
         "is_stale": false,
@@ -250,10 +250,10 @@
         "symbol": "HKD=X"
       },
       "usdjpy": {
-        "value": 161.015,
+        "value": 160.972,
         "prev": 160.332,
-        "chg_abs": 0.682999,
-        "chg_pct": 0.426,
+        "chg_abs": 0.639999,
+        "chg_pct": 0.3992,
         "date": "2026-12-09",
         "target_date": "2026-12-09",
         "is_stale": false,
@@ -262,10 +262,10 @@
         "symbol": "JPY=X"
       },
       "audusd": {
-        "value": 0.6598,
+        "value": 0.6601,
         "prev": 0.658,
-        "chg_abs": 0.001848,
-        "chg_pct": 0.2809,
+        "chg_abs": 0.002066,
+        "chg_pct": 0.314,
         "date": "2026-12-09",
         "target_date": "2026-12-09",
         "is_stale": false,
@@ -308,8 +308,8 @@
     "quality": {
       "target_date": "2026-12-09",
       "stale_items": [
-        "vxn",
-        "hy_oas"
+        "hy_oas",
+        "vxn"
       ],
       "missing_items": [],
       "has_stale": true,

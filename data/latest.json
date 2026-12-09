@@ -238,10 +238,10 @@
         "symbol": "TWD=X"
       },
       "usdhkd": {
-        "value": 7.8277,
+        "value": 7.8278,
         "prev": 7.8345,
-        "chg_abs": -0.00684,
-        "chg_pct": -0.0873,
+        "chg_abs": -0.00674,
+        "chg_pct": -0.086,
         "date": "2026-12-09",
         "target_date": "2026-12-09",
         "is_stale": false,
@@ -250,10 +250,10 @@
         "symbol": "HKD=X"
       },
       "usdjpy": {
-        "value": 160.972,
+        "value": 161.07,
         "prev": 160.332,
-        "chg_abs": 0.639999,
-        "chg_pct": 0.3992,
+        "chg_abs": 0.738007,
+        "chg_pct": 0.4603,
         "date": "2026-12-09",
         "target_date": "2026-12-09",
         "is_stale": false,
@@ -262,10 +262,10 @@
         "symbol": "JPY=X"
       },
       "audusd": {
-        "value": 0.6601,
+        "value": 0.66,
         "prev": 0.658,
-        "chg_abs": 0.002066,
-        "chg_pct": 0.314,
+        "chg_abs": 0.002023,
+        "chg_pct": 0.3074,
         "date": "2026-12-09",
         "target_date": "2026-12-09",
         "is_stale": false,
@@ -292,15 +292,14 @@
     },
     "volatility": {
       "vxn": {
-        "value": 30.5,
-        "prev": 32.44,
-        "chg_abs": -1.939999,
-        "chg_pct": -5.9803,
-        "date": "2026-12-08",
+        "value": 28.87,
+        "prev": 30.5,
+        "chg_abs": -1.629999,
+        "chg_pct": -5.3443,
+        "date": "2026-12-09",
         "target_date": "2026-12-09",
-        "is_stale": true,
+        "is_stale": false,
         "source": "yahoo_daily:query2.finance.yahoo.com",
-        "fallback_reason": "target_date_unavailable",
         "name": "VXN 那斯達克100波動率",
         "symbol": "^VXN"
       }
@@ -308,8 +307,7 @@
     "quality": {
       "target_date": "2026-12-09",
       "stale_items": [
-        "hy_oas",
-        "vxn"
+        "hy_oas"
       ],
       "missing_items": [],
       "has_stale": true,

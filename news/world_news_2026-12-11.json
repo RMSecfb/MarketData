@@ -1,0 +1,207 @@
+{
+  "generated_at": "2026-12-10T23:17:33.337273+00:00",
+  "date": "2026-12-11",
+  "window_hours": 24,
+  "model": "openai/gpt-oss-120b",
+  "headline_count": 70,
+  "feeds": [
+    {
+      "name": "Google News 商業",
+      "ok": true,
+      "count": 46
+    },
+    {
+      "name": "Google News 國際",
+      "ok": true,
+      "count": 42
+    },
+    {
+      "name": "Google News 市場",
+      "ok": true,
+      "count": 100
+    },
+    {
+      "name": "Google News 亞洲",
+      "ok": true,
+      "count": 30
+    },
+    {
+      "name": "Google News 台灣財經",
+      "ok": true,
+      "count": 38
+    },
+    {
+      "name": "CNBC",
+      "ok": true,
+      "count": 30
+    },
+    {
+      "name": "BBC Business",
+      "ok": true,
+      "count": 15
+    }
+  ],
+  "status": "ok",
+  "note": "",
+  "items": [
+    {
+      "market": "bond",
+      "market_name": "債市",
+      "title": "美聯儲升息決策",
+      "summary": "聯邦儲備局宣布提高基準利率，影響全球債券市場。",
+      "sources": [
+        {
+          "title": "On Your Side: Federal Reserve increases key interest rates; what does that mean for you?",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVjRSNy1xTHQ3eEVDeXV1V083ZHVIUlFlbUh3VGN1elpzdm5ZSmNxNU5jdDJTNHJVaVUzeXlqd2tuZjhVU3dWcFJtcTNjS0FwMk5haGNPUlBEbktoSXNCQ0tHQkxfUkdRaWhObmNXX3JXTlZvRTFNMXFHd0hTeDBxdlhhR0NBcEJjQVk3OXhNQ3A2Sjk5OUNocHdrY1o3YV9vZHp6RlI2R2N1cmU3VDFN0gHDAUFVX3lxTE5Zd0NfdzFycHVITjJoM1djejYtLXVGcUlVUEpHekFDeUlYMWZOVjRkNnhMNmhpQnFlT05EdHRpYTBEUmg1MzE2VkRIbWRucG02cWJWblV3LXJGR1pPVHBCaGNWRDFlbVVPWXdUd0Y5YVJnYTQ2R2ZmWUljN0NxVU54WWhnQ2hweURwa3NzVDl2ZW5QYS1xbDVaeGpHRW5ydnJBd3N5Ukd4NDhKUG1IMTc4c0NYaURvS1ZZbjVaNmY5RnQwNA?oc=5",
+          "source": "KY3",
+          "published": "2026-12-10T23:06:00+00:00"
+        },
+        {
+          "title": "〈美股早盤〉Fed剛升息市場又承壓！CPI難讓投資人安心 主要指數漲跌互現",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1TMnN1TVAydlNnR3FoUkM3YVlYdXhRSFBJMW83UVZDRU53TGJzaGhPNFAzLXZidmgxdUxyTHRWTktvWXp4T1diQU5MM0Z3X28?oc=5",
+          "source": "鉅亨網",
+          "published": "2026-12-10T14:42:34+00:00"
+        },
+        {
+          "title": "Federal Reserve hikes interest rates as Brian Moynihan warns of overshooting",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zcThhQnhPM3ltbkd0d0c3bFgyTmNtOS1PRFBtdmk0S2hQTjBqQnlNS0pBR0VXaDlYcUdTWjNxYXFKc1NTa0k5REJtQ1FTQ1E4dUpiYVNicy1EYTg?oc=5",
+          "source": "Fox Business",
+          "published": "2026-12-10T22:04:44+00:00"
+        }
+      ]
+    },
+    {
+      "market": "bond",
+      "market_name": "債市",
+      "title": "美國11月CPI公布",
+      "summary": "美國11月消費者物價指數年率3.7%，持平預期。",
+      "sources": [
+        {
+          "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+          "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+          "source": "CNBC",
+          "published": "2026-12-10T22:57:36+00:00"
+        },
+        {
+          "title": "US inflation steady at 3.7% - here's what is happening with prices",
+          "url": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "published": "2026-12-10T14:37:50+00:00"
+        },
+        {
+          "title": "Stock Market Today: Stocks Slide After CPI Data Cements Expectations of Fed Hikes",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVUJyRHhaNkN2MERKeEVXTjA4dEVhTEFNazhzNlN0OWs0NVp1YUpxR3A2Y3FZUHNzYVA5RnNkX3UwR3dEWE04ZjMxWm5MWU53NVUweFY4SDFGaXdyQXhLYk9MdlJCTHBPWWlTcEtURmUtVVE1aGlPUXduVE45SEFrakhtWQ?oc=5",
+          "source": "WSJ",
+          "published": "2026-12-10T22:29:00+00:00"
+        }
+      ]
+    },
+    {
+      "market": "macro",
+      "market_name": "總經",
+      "title": "美國財政赤字創新高",
+      "summary": "美國2027財政年度前兩個月赤字達5870億美元。",
+      "sources": [
+        {
+          "title": "US racks up $587 billion deficit for first two months of fiscal 2027",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZURmcHZ1MDZuMHBMVmpZbk5EYUFBaFF0eFBHRllYSzV0djBWM0lraUpPeXFfZUozZS0xZW1wQlEwdjBKSnVseGplTF9FbXI5YlFub0ItMm1UT1VHRWVsYS1kN25tRTZkNHVEdGIxV0o5em12dkhiN2ptX0JYLXFVTGpVUEUzSnNjTGNVSFd0dzFsazZDQm9TTE1LZE1tYTB2ZkhIVnpodGhSbDg?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-10T20:51:39+00:00"
+        }
+      ]
+    },
+    {
+      "market": "bond",
+      "market_name": "債市",
+      "title": "烏克蘭央行行長辭職",
+      "summary": "烏克蘭中央銀行行長因缺乏信任辭職。",
+      "sources": [
+        {
+          "title": "Ukrainian central bank governor resigns, citing lack of trust",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORzByZF9Hd0pyTE9yQnVSa0paTzhvWTcweVhNR3JaOVlEV0tqV3FJVGZVRHU2MEpFelp0T3dwZHpEb3lQcDE4MTZqTzdwWXRaSEpBZEszU05GRGduWnBDOXFXTWl6QkQ3TGVIU283UU55TTFRTFQ3Y0dXOXZUWjAwR2FSSE1CYzFtV0NuZnlUVWFyN19ZRjdyWmhYZHI?oc=5",
+          "source": "Yahoo",
+          "published": "2026-12-10T22:48:35+00:00"
+        },
+        {
+          "title": "Ukraine's central bank governor tenders resignation",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaGtLQzZPLU9hZHI5NlhGTFF2QW9CS2pNYjM5d25MVzFrdlFhSURfMUNTUFdfQ3pSYzFJVElyTWRTU2UwQlBCb3RmU2E5WDAzdnVFSndHMWxaUml0cTg2UnAtOVVQaExDbVBKNEp2NU44MURYUTVwaXd6aUh6eG9qSlJNNHBSNm5VUERLbzlHYmtiS3k0TVJF?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-10T22:19:44+00:00"
+        }
+      ]
+    },
+    {
+      "market": "fx",
+      "market_name": "匯市",
+      "title": "以色列新總理就職",
+      "summary": "加迪·埃森科特宣誓就任以色列總理，取代內塔尼亞胡。",
+      "sources": [
+        {
+          "title": "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUlZKcC1LOEJuUjNHR1FYT3phVHYtNjF6dnlvMXVqTnF5aVVrY3pRNVJqRk9XdlN1YnhoQTRfNTlVak43SGdueTlob2JESzNhM0g2SUtadzBHWWxGMEVLYUViRFFXR2pnOWZOb2JXRWRBWkhTcTFBOWI0V2JKc19Ua0RuckpyQjNJb0w4OFAyZjFLOUs1UTJEcTJhZHNPMVZWNU53SkdCM0JBUTE0?oc=5",
+          "source": "The Guardian",
+          "published": "2026-12-10T21:53:00+00:00"
+        }
+      ]
+    },
+    {
+      "market": "equity",
+      "market_name": "股市",
+      "title": "Nvidia CEO受召問安保",
+      "summary": "Nvidia執行長在國會聽證會上承諾加強晶片安全防走私。",
+      "sources": [
+        {
+          "title": "Nvidia CEO vows tighter chip security as lawmakers blast weaknesses in safeguards",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdkYyQkthYzV0bDdsZFROMzdEQU0xbTlCZWRCWnhwc2NDSDVMaVozMXppZm1YYXlNNEtkWFpTMkpVTi1XRlRSdTA0ZVVHcGFnY0I0ZlBSU18wRXRoV3A4VkxKNjlnNHJrOV85dTlQRGF0R0EyRE1teDNSNVdnTy1XUy1TNkh2ZDNEZjExWXZ2QVJ3MDBaTVgzWVhUOU9lV2JkT3RXalpEck9UUE0?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-10T22:57:24+00:00"
+        },
+        {
+          "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
+          "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+          "source": "CNBC",
+          "published": "2026-12-10T22:53:34+00:00"
+        },
+        {
+          "title": "Jensen Huang Pledges to Remake Nvidia’s Chip Business to Prevent Smuggling",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQN0lMSFRXWHBQNk8tZ0dfM0JCeDM3dXh6bTJGTUFvYldkenc3N19VZ2gxM1VGWXRpMmJLbFdIenY0cFB5N3hSRU9DZzFEUmNVeEdJYmhBb1J0RkpPTVM2dV9IcTZWcENCMHphTlJsN2tZRXZKNDJ0NDVVYVRSUnBCT0h4bXFLR1NVMWc?oc=5",
+          "source": "The New York Times",
+          "published": "2026-12-10T21:53:02+00:00"
+        }
+      ]
+    },
+    {
+      "market": "bond",
+      "market_name": "債市",
+      "title": "秘魯央行暫停升息",
+      "summary": "秘魯中央銀行意外停止加息政策。",
+      "sources": [
+        {
+          "title": "Peru Central Bank Unexpectedly Halts Interest Rate Increases",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUmpvQ2NTQ3ZnQm1GYUduSTBwRmdiWHM3eVpGbmpvZzM1SDVXSnVfRFpuTm41a0NpVnpURXptUmYxS2xXc1NoVkFMNHNxNmFJZkE4TERtM1JzNGtsMEZvOEJqWkdOeHZsTkhHc1d3Y3J4YW1WcDZNMkxQN0xDdDVHTndiX0RkUVhmTzVnUEs2M0Y5cVZ6ZWJlV3JTWnZBaWJUUzdCdzZTbWxuc3IyQ094Qg?oc=5",
+          "source": "Bloomberg",
+          "published": "2026-12-10T23:01:57+00:00"
+        }
+      ]
+    },
+    {
+      "market": "fx",
+      "market_name": "匯市",
+      "title": "美元歐元人民幣連跌",
+      "summary": "美元、歐元與人民幣在BCSE連續第二天下跌。",
+      "sources": [
+        {
+          "title": "Dollar, Euro and Yuan Fall for Second Consecutive Day on BCSE",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYmhfQ2VvQUFUQnNTM0VYam9makFjczBhYkhNel9TSnJMTV9mTEo2UGhpUDVYYTN3N2RHQTJWVHVjUzlHeVpfT2taaWFWelA4THduTE9jYk9TQUNVVU5YVU12RXFEU2RoeE1TSDY4eFZybmRIRzBxZ09FOFNDS1RQVFhyOVE3a09Md2JJX9IBkgFBVV95cUxQUWoyZ2d1a2pvWjNIdkYxdGZMR0ZWRmZHak1KTDVyUFN6SXNSVFd3Ukxna3UxX2NIWTVNYlcxUkRtYzlPNEpDbno5Sk5iRnRFdmp4WWNVQVdKZlJ4b1A3VnNqVW5GMUhTSTBkaFgxempSZHM4LXNaRF9YUi1aNTdpekVwUjBWX0NuVXhSaU9TOVptdw?oc=5",
+          "source": "REFORM.news",
+          "published": "2026-12-10T10:29:36+00:00"
+        }
+      ]
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2336,
+    "completion_tokens": 1891,
+    "total_tokens": 4227
+  }
+}

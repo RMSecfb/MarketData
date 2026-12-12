@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T23:17:25.060405+00:00",
-  "date": "2026-12-12",
+  "generated_at": "2026-12-12T23:17:27.264254+00:00",
+  "date": "2026-12-13",
   "window_hours": 24,
   "model": "openai/gpt-oss-120b",
   "headline_count": 70,
@@ -8,12 +8,12 @@
     {
       "name": "Google News 商業",
       "ok": true,
-      "count": 55
+      "count": 34
     },
     {
       "name": "Google News 國際",
       "ok": true,
-      "count": 39
+      "count": 32
     },
     {
       "name": "Google News 市場",
@@ -23,22 +23,22 @@
     {
       "name": "Google News 亞洲",
       "ok": true,
-      "count": 42
+      "count": 45
     },
     {
       "name": "Google News 台灣財經",
       "ok": true,
-      "count": 34
+      "count": 27
     },
     {
       "name": "CNBC",
       "ok": true,
-      "count": 29
+      "count": 19
     },
     {
       "name": "BBC Business",
       "ok": true,
-      "count": 16
+      "count": 6
     }
   ],
   "status": "ok",
@@ -47,137 +47,125 @@
     {
       "market": "macro",
       "market_name": "總經",
-      "title": "油價大跌 因美伊以政治變化",
-      "summary": "美國、伊朗與以色列政治動向使油價跌至近八月以來最低。",
+      "title": "日本、歐洲與英國同步升息",
+      "summary": "日本央行計畫今年第三次升息，歐洲與英國亦將同步加息。",
       "sources": [
         {
-          "title": "Oil falls on US House vote to curb Iran war, Netanyahu departure",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
-          "source": "Reuters",
-          "published": "2026-12-11T22:01:44+00:00"
-        },
-        {
-          "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
-          "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "published": "2026-12-11T13:53:36+00:00"
-        },
-        {
-          "title": "Oil falls 6% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
-          "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
-          "source": "CNBC",
-          "published": "2026-12-11T19:58:33+00:00"
-        }
-      ]
-    },
-    {
-      "market": "bond",
-      "market_name": "債市",
-      "title": "聯儲官員警示通膨與加息",
-      "summary": "Goolsbee 認為通膨惡化，Waller 主張再加息。",
-      "sources": [
-        {
-          "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
-          "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
-          "source": "CNBC",
-          "published": "2026-12-11T19:52:02+00:00"
-        }
-      ]
-    },
-    {
-      "market": "equity",
-      "market_name": "股市",
-      "title": "新興亞洲股兩週低 因美聯儲緊縮預期",
-      "summary": "市場因美聯儲加息預期與 AI 資金問題，亞洲股市跌至兩週低點。",
-      "sources": [
-        {
-          "title": "Emerging Asia stocks hit two-week low on Fed tightening bets, AI funding woes",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE40UVZKQXV2YmVjc2h3RHlMRlJYX2N2SjN6Y0tKaEFhYVdOSGd3MW8xM0QtV2VWSk1fanktX1lpODE5ME5ad3o1R3dkdEJ3UHlr?oc=5",
-          "source": "The Edge Malaysia",
-          "published": "2026-12-11T18:17:59+00:00"
-        }
-      ]
-    },
-    {
-      "market": "equity",
-      "market_name": "股市",
-      "title": "台股收盤下跌 5.06%",
-      "summary": "台灣加權指數收盤下跌 5.06%，顯示市場走弱。",
-      "sources": [
-        {
-          "title": "Taiwan shares lower at close of trade; Taiwan Weighted down 5.06% By Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSC1SeGd4WHMweVhyaGhoZjFyWVV2TUFfWnZEVV9CUVNicHIzQS1CWFhtNXM1ZTFfTGxzeU1yelpZZGNTQ00tZDgzYkpocllFTUc0bzJGOUhqUGV4LXh5eEtOdHRrM3gyYUcxU0lJWjBqMWdfaU1YUlRjNnpHczFDeldqQ1F6OTY4X3NENzJ6WU84N0liX2RRSFZwOG5DXzdBa2NDbWdJOGR4aW9WVDJIZHFzQ1ZKNkVXelE?oc=5",
-          "source": "Investing.com India",
-          "published": "2026-12-11T11:50:57+00:00"
-        }
-      ]
-    },
-    {
-      "market": "equity",
-      "market_name": "股市",
-      "title": "美股反彈 油價下跌助推",
-      "summary": "油價下跌後，美國股市回升。",
-      "sources": [
-        {
-          "title": "US stocks bounce back as oil prices tumble",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15dE56NEt0ZENsY081YmJuaHhqdUlzQTFXaEg4Wmt6NWZOYzlSNklWWDM0NHVsblpsanp1aDNibDNUdnZDWFhDRmtyeDI0a21tdE9wc1lnZ3d3NTc5X25WckxmSnFxVUs4U1VwZ2dGblktWGZ2cFpyVktoTQ?oc=5",
-          "source": "Reuters",
-          "published": "2026-12-11T16:23:03+00:00"
-        }
-      ]
-    },
-    {
-      "market": "fx",
-      "market_name": "匯市",
-      "title": "美元兌人民幣或走弱",
-      "summary": "UOB 預測人民幣在五月可能走弱。",
-      "sources": [
-        {
-          "title": "Chinese Yuan: UOB sees scope for weakness against US Dollar",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPakhmcWJraDR3T3FEY05mX2ZpMmtiVHFkaE85RS15OFZYR2dsckFrX2NkMU56UjZFY3ZtS0d4dVNmVng3bFNuLU9KdHlKVmdYTHVnSkV0bEZ1UjlRTmFOSDVvV2VIeDlMTEc0S0R2ZUpyazBfd0c3a08zSUZOdzFYQVJUdTkyZ2lyY21FdXZnYlZwUTZaaG9kWUZQSUVqanJxTVJRTnk5cElzVXViaDVlcTFR?oc=5",
-          "source": "www.tmgm.com",
-          "published": "2026-12-11T20:23:41+00:00"
-        },
-        {
-          "title": "Chinese Yuan: May weaken against US Dollar – UOB",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaU1ZU2RpZ1RqS3NVNFkxejI1QXkzcmJUTlE5VmNGMUI0YnhVNDdxckFpa1lSSVVpLXFCTlJmaXRQMEVUS3NqNHdNX3ZwaVJHdU1ETDFQTjVyYkpXRFpDQmptb3pwcElhZVlRQlA3LXJJSWpDSklvSkJqQkYwNGlJcGpIMk8yVkxxN2dXUUZRZnJfdw?oc=5",
-          "source": "FXStreet",
-          "published": "2026-12-11T20:19:00+00:00"
-        }
-      ]
-    },
-    {
-      "market": "fx",
-      "market_name": "匯市",
-      "title": "美元與人民幣同步上漲",
-      "summary": "美元與人民幣在 BCSE 市場同時上漲。",
-      "sources": [
-        {
-          "title": "The US Dollar and Chinese Yuan Resume Rising on the BCSE",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPV0plR2laTjBwSGM5clhvLVZtdFFxbGJwQVhHemlJTFNyYUROd3VyeWhyRFUzMm9MX241d0lvN0syaGZZUjhBTm1NOFUzdGJPRGRBbzJuOU4zNVJibkhDbUt1UGU5RzRxVFUzLXU3ZU5IcnFxelZJYTY5VjdoQzI0SGFqV1FYY1XSAYwBQVVfeXFMT3JSSzZlVE8tVkdheGVaMU9hS2JEbVhiT1lwZS1KSmZZeHlRUnVZNmJrV2JkOTBTR3Jvd3NWSGdvUjQxdExZWWZVOXVvRkk5QzVkaTFEaTZHQmZldThNeVRfNC1vSzZQVkFrQTRnU0trUzMwLXJfVWJTRmk1VFRhVEo4MjllRm9tNGRHTkU?oc=5",
-          "source": "REFORM.news",
-          "published": "2026-12-11T10:41:26+00:00"
+          "title": "Japan, Europe and UK Set for Simultaneous Rate Hikes; Will the Yen Move? Bank of Japan Eyes Third Hike in a Year for First Time in 37 Years",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzYW0xSE4wRXlvdHVuLWV0ZmpXRjlHUTZVTW9oaVJNd3o5V3N5em5qOUNHVWRQNDZVS1JEdG1ZRmZsMmp6TFFmcnhzZTRYVW9fa0l6TkZmN2xETFJVS0FuRkpuSjhJYTIxNG9MVUY3RFlESWs1TWc?oc=5",
+          "source": "BigGo Finance",
+          "published": "2026-12-12T21:25:00+00:00"
         }
       ]
     },
     {
       "market": "macro",
       "market_name": "總經",
-      "title": "三大央行同日決策 受零售銷售影響",
-      "summary": "CME 報導三家央行於同一天公布利率決策，與當月零售銷售數據相關。",
+      "title": "美聯儲計畫加息",
+      "summary": "美聯儲正考慮提高利率。",
       "sources": [
         {
-          "title": "CME : Three central bank rate decisions meet November retail sales.",
-          "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOVEpSWExMeEFXSVdlMjdFUlRJVUdwekVyZ0NMU3gyTzZHNmJDcjQ0eXFuSzlzRlBvWnphTHFUX1ZFZU1kQnBjazlMMXZOZVIya2I1X0g0OWY2eC1UcUJoQVE5N3pVRUEzV0JvYmc4V05FemtON0RXeUJtNjlob293TU5KMkdxaktJc2pnbGdneXppUkg3ZmN0eE9jS1FvVFF5b3JaNXNsZkd5TWY0bjRzZmJTS1dsVjlOanZ4aGZvZHVSQ3JWaG1QcWFzS2RKUzF6emJCdG5SWHJVRVFXZUZDdFdYUm5ROHVTU3o1VjdrSDFyU1Q4a192S2ZVenRZUF9Kdms4QVRDclFqeEJ1RC1zcENsbzYwdDhkbE1vNUNFNndQbzNDOU54Mk1R?oc=5",
-          "source": "www.marketscreener.com",
-          "published": "2026-12-11T22:35:05+00:00"
+          "title": "Federal Reserve looks to raise interest rates",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9aZE5Gdm5KcGtkanY4SFoxU0c5MVUtRUlHSkpsNS1fZm40U3VtbHdDaXJnTEpqNTd1LWFRb1l0eHprZ1BkdnVzRFJBekU3aUoyMnZSazNn?oc=5",
+          "source": "Fox News",
+          "published": "2026-12-12T20:31:10+00:00"
+        }
+      ]
+    },
+    {
+      "market": "macro",
+      "market_name": "總經",
+      "title": "Barkin警示通膨 Goolsbee支持升息",
+      "summary": "聯儲官員Barkin指出通膨，Goolsbee贊同加息。",
+      "sources": [
+        {
+          "title": "Barkin Flags Inflation While Goolsbee Backs Rate Hike | 12 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB0c3lscGtURWZ5VU13R1NZRjhOTEFlQm9NV2tHVXFTYTZvdHlreW5Yc2xQZ0MxUmhWM01ubW5EY3dVNnppU0NYTFVxMmRUWjdXSmVkS0s4LURzWENDM0dXaXBlLU8yX1FIelJFZVIxaE0wMXoyYWNBWkNSaGU?oc=5",
+          "source": "www.tmgm.com",
+          "published": "2026-12-12T14:06:58+00:00"
+        }
+      ]
+    },
+    {
+      "market": "bond",
+      "market_name": "債市",
+      "title": "巴西發行首支熊貓債",
+      "summary": "巴西首次以人民幣發行熊貓債，減少美元依賴。",
+      "sources": [
+        {
+          "title": "Brazil borrows in yuan with its first panda bonds: less dollar, more Beijing",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5nWW1EQ0xZOEtRaUhtWUpQUWxXVk9zRUt2eWZ3cWhtbS1xRGsweUtrSmQwWHpfVUNNb0FXVWRpc3c2dVZNSWNxaUtoMnJLd0hnZ3Q4a0xLU3E1emlULThtbUtNQ0RrTGN4MWh0dkNJSWw?oc=5",
+          "source": "Il Politico Web",
+          "published": "2026-12-12T20:35:03+00:00"
+        }
+      ]
+    },
+    {
+      "market": "fx",
+      "market_name": "匯市",
+      "title": "歐元升破1.0800美元",
+      "summary": "歐元匯率突破1.0800，因美國國債收益率下降。",
+      "sources": [
+        {
+          "title": "Euro rebounds above 1.0800 as falling Treasury yields undermine dollar; bears eye downside options",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNajFYX2ExMXNIM21LZ2hhWTdJYzRoRVJzX3lLTHM4UEdDbUp2TGl4bTJyX0pnRDJOWFV3MjB0dmZQdzlhdERhTmVjMTlzbVBoQy0xTGd0V1VRVkloakxxcGNaWUJrWXB3VHpqSDZ3ZnB0RFBXaGlmd1Vmd2d1aGJEaGFLUDdXOXhyMklaeVdDX2RBdTZPN05OaHFuQklnWkJtREZua1ZtamFiNEpjVWIwYmlUS3RPd2Z0dXlNTUFnMEs5VmVsNVhQeDNuam91bm5PZ19xRkhzOW0ya2M?oc=5",
+          "source": "VT Markets",
+          "published": "2026-12-12T13:38:05+00:00"
+        }
+      ]
+    },
+    {
+      "market": "macro",
+      "market_name": "總經",
+      "title": "國際油價因美伊停火跌6%",
+      "summary": "美伊停火與以色列政局變動致國際油價下跌6%。",
+      "sources": [
+        {
+          "title": "美伊不戰了？國際油價狂殺6％ 中油「下周最新油價」出爐",
+          "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxPc2dpWTNzNmpkR2NyYkROdktqM3FUd19lNGx1M2FWWEMtWnE2VzdBWXFoZEZRMmIxNGNnaU9yTlhMYlA1VjNLaGJORkM1dFE2by1kNHM5SndpWUVwc1dmRVJWOVdjdmtBMjI3bDNNd3RNbWhmSFBJTlhiN3Z5eWh5am9sT21QTW1UZU00eXFJTUJIY2JIQ0xzc3o1MmNKWDROSHVSbnJfNW1XTDA4TnhIRlJqWXB5T3BnbXdoYVZzSzJkaWl3dGxHRnlSQnRCeTMxTDR5NVFlSmdSSWhrdFA3RFBlWVBMMW5zamRzUFBZR1pLX3BuekZUN21QbEREb0tPdWdSQnl2bHRBLUFBYldlcGJOS3Q2VnpWR0p0eXg0WmU1NXZTeGJQdkNNM0duTU1hdm10RlZzU0YwTFFodEdsemhEUjFKcHdjWFh3ZDNzWFRsZ1pFSTJibWtnOElQUQ?oc=5",
+          "source": "Yahoo股市",
+          "published": "2026-12-12T09:25:41+00:00"
+        },
+        {
+          "title": "國際油價大跌了！納坦雅胡下台、美伊停戰有進展 專家：股市2大利空被迅速消化",
+          "url": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxQX1ZJd0JFRTh1RlpUaFRpNmxGdmt0c1ZnYW5xUU9leFpITFNOZElDeFcweFdzUDZwUEJuc3NORGdjcEFUeDJrajZrWlk4RkdEUXNweXNzNjZBQ0hwbG9GaWhUUnEzMVRkYzUyUThEYkNmcDhFZlQ0SDdFeE5rZ3ZYOUU0MWZMLUpiSGxkQ1NBekNDUk9yUUJhUldxRjlnQ3h6MnRFdkpwOGVmemgtUGE2bGc5bWtrZzZHWUxZenlwRExpcFJ1UjA4NGQyclI1SzhqTTlqVzkwZFZrdElQbVR6REQ2WGF4WUlacWpyNUxSSUF0enVUMWhMNVNoaC1qa1FTaUd2a3VESGs0eGs5dmdvV3o2VXIxcVN1dDBmU1MxTzZWRExjdDFZSGJQM2J4bmZmZ0xQN0JJM2dFOWFLTXlCUjRLNHpJdHRpNDRXc0lZTEpDT0NrRFhtdndpeVlobW5IYjgzeEZSMkpvRkRRRzI2VlZCMGlzb3U0bllSelNFOWJHaXhpVjh6a1d3UjBia01lMUVlNzJaTy1PMkpNX2RRZ0dUcE9UQW9RYUlBSll1SmhEQzYxVjRaMm8yQjBCVFkyRDIzUHhybER1blB3TmpFNXVNNUp4SHlrSlE?oc=5",
+          "source": "Yahoo新聞",
+          "published": "2026-12-12T07:50:04+00:00"
+        }
+      ]
+    },
+    {
+      "market": "macro",
+      "market_name": "總經",
+      "title": "特朗普簽署預算法案防關門",
+      "summary": "美國總統特朗普簽署資金法案，以避免政府關門。",
+      "sources": [
+        {
+          "title": "Trump signs funding bill to avoid government shutdown",
+          "url": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
+          "source": "CNBC",
+          "published": "2026-12-12T22:01:53+00:00"
+        }
+      ]
+    },
+    {
+      "market": "fx",
+      "market_name": "匯市",
+      "title": "美元因鷹派美聯儲上漲",
+      "summary": "美元走強，因美聯儲鷹派立場與核心通膨升溫。",
+      "sources": [
+        {
+          "title": "Dollar gains as hawkish Fed and core inflation unsettle equities, driving safe-haven Treasury demand",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMk5NMmo2V1VObFBJUC16c3lCcDFqems2elJpRGRaS0k1QjZqZFhUOWN0THlGaGpNZUR1RDg1U01ENk1STDdsT2pSSTZhV2ZNLThCV1RsNEJyRlNCSHBLRFNHRWhoNjFqOVlDbUdFenNTaWg2bDZ2RlhTWGo5LVp3c0pKQzlrZE05M3lVUlAzLUpWWGpycFJ5SGd4dEVEc1gwb21kM0pQMWNlSHg3TUUtY3dBQmk3UmdORjI2bjBCQkxiR2hKS2g5MjdaOUR4WW1hMkFXSmoxanU4MDJ2cXc?oc=5",
+          "source": "VT Markets",
+          "published": "2026-12-12T18:15:07+00:00"
         }
       ]
     }
   ],
   "usage": {
-    "prompt_tokens": 2254,
-    "completion_tokens": 1763,
-    "total_tokens": 4017
+    "prompt_tokens": 2402,
+    "completion_tokens": 1964,
+    "total_tokens": 4366
   }
 }

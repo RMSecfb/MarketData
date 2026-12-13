@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T23:17:27.264254+00:00",
-  "date": "2026-12-13",
+  "generated_at": "2026-12-13T23:17:22.966368+00:00",
+  "date": "2026-12-14",
   "window_hours": 24,
   "model": "openai/gpt-oss-120b",
   "headline_count": 70,
@@ -8,12 +8,12 @@
     {
       "name": "Google News 商業",
       "ok": true,
-      "count": 34
+      "count": 41
     },
     {
       "name": "Google News 國際",
       "ok": true,
-      "count": 32
+      "count": 39
     },
     {
       "name": "Google News 市場",
@@ -23,22 +23,22 @@
     {
       "name": "Google News 亞洲",
       "ok": true,
-      "count": 45
+      "count": 41
     },
     {
       "name": "Google News 台灣財經",
       "ok": true,
-      "count": 27
+      "count": 40
     },
     {
       "name": "CNBC",
       "ok": true,
-      "count": 19
+      "count": 14
     },
     {
       "name": "BBC Business",
       "ok": true,
-      "count": 6
+      "count": 7
     }
   ],
   "status": "ok",
@@ -47,125 +47,119 @@
     {
       "market": "macro",
       "market_name": "總經",
-      "title": "日本、歐洲與英國同步升息",
-      "summary": "日本央行計畫今年第三次升息，歐洲與英國亦將同步加息。",
+      "title": "日本央行將於12月18日升息至1.5%",
+      "summary": "日本央行預定於12月18日會議將政策利率提升至1.5%。",
       "sources": [
         {
-          "title": "Japan, Europe and UK Set for Simultaneous Rate Hikes; Will the Yen Move? Bank of Japan Eyes Third Hike in a Year for First Time in 37 Years",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzYW0xSE4wRXlvdHVuLWV0ZmpXRjlHUTZVTW9oaVJNd3o5V3N5em5qOUNHVWRQNDZVS1JEdG1ZRmZsMmp6TFFmcnhzZTRYVW9fa0l6TkZmN2xETFJVS0FuRkpuSjhJYTIxNG9MVUY3RFlESWs1TWc?oc=5",
-          "source": "BigGo Finance",
-          "published": "2026-12-12T21:25:00+00:00"
+          "title": "Bank of Japan Scheduled to Raise Rates to 1.5% at Dec. 18 Policy Meeting",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdzZpdmRGdzhiRjNMSTBtNEgwcjZvOW5VUTlTVXVwVDB3UHBaYTh2SmgwZy0yYVdmcjBkTXg2c2VnaFlyZ3Zoa3ZJLUJuckRZejBrUUdZeDdTWjRDM3VvRUE5V0x3UmRlWThPS3c1SlpJWUMwZmJ4eVN6LTJzTmJOUkxiZDh5Z2swQnZj?oc=5",
+          "source": "Wisevoter",
+          "published": "2026-12-13T22:20:00+00:00"
+        }
+      ]
+    },
+    {
+      "market": "fx",
+      "market_name": "匯市",
+      "title": "美元兌人民幣突破先前上限",
+      "summary": "美元兌離岸人民幣升至6.6945，突破先前上限，支撐在6.6660。",
+      "sources": [
+        {
+          "title": "USD/CNH Breaks Above Prior Cap as Yuan Softness Targets 6.6945, Support Seen at 6.6660",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYVlldVdCbExsY0dSd2VNaU1odVlJaDF6NGRnai1ETmIyMTYyT3FaVXlreU5WMWVvZEtmNTVMNV9ZYncyVjJJc1Rwdi1BUEk2VmM1R2NTNUk4c3N3M2FnRHhUVGZLWmZIXzJtYmNEanZ0SWh6SWQxY013dngxTk0yOWxVN1FtaXFhSkFIWVIzUGlxMld2RnZjSml6eVAzZFluMVN6YXNkVDZCenc4eHVlTTVmWHNSZGlKOG5aVDlfQlczZ0VXb04xSjZlTQ?oc=5",
+          "source": "VT Markets",
+          "published": "2026-12-13T18:13:21+00:00"
         }
       ]
     },
     {
       "market": "macro",
       "market_name": "總經",
-      "title": "美聯儲計畫加息",
-      "summary": "美聯儲正考慮提高利率。",
+      "title": "加拿大與印度達成全面減稅貿易協議",
+      "summary": "加拿大與印度簽署協議，將取消大部分關稅。",
       "sources": [
         {
-          "title": "Federal Reserve looks to raise interest rates",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9aZE5Gdm5KcGtkanY4SFoxU0c5MVUtRUlHSkpsNS1fZm40U3VtbHdDaXJnTEpqNTd1LWFRb1l0eHprZ1BkdnVzRFJBekU3aUoyMnZSazNn?oc=5",
-          "source": "Fox News",
-          "published": "2026-12-12T20:31:10+00:00"
+          "title": "Canada and India reach trade deal to eliminate almost all tariffs",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdGtnQUFnaGhPel9UZTY2TG1fMlMyUHlqZnpPakpGYUhVNEsxTUtaaEsxeGtDU0Rrb2pfUnFNYy1UMzZmYUhWaHFuLW01ekc3SlhEWGRNQXZBR3RCb1RFYmlNVWcxYTl0RmpjaWMtQ21wTjR0ZWdhcXVSbUlDT1BiV3M2UUVBN0poZDVLOG96S1ppUHR5NmNuM242LUdNNDd1?oc=5",
+          "source": "The Washington Post",
+          "published": "2026-12-13T22:32:31+00:00"
         }
       ]
     },
     {
       "market": "macro",
       "market_name": "總經",
-      "title": "Barkin警示通膨 Goolsbee支持升息",
-      "summary": "聯儲官員Barkin指出通膨，Goolsbee贊同加息。",
+      "title": "中國高層經濟會議暨央行警示AI投資風險",
+      "summary": "中國舉行最高經濟會議，央行提醒AI投資風險。",
       "sources": [
         {
-          "title": "Barkin Flags Inflation While Goolsbee Backs Rate Hike | 12 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB0c3lscGtURWZ5VU13R1NZRjhOTEFlQm9NV2tHVXFTYTZvdHlreW5Yc2xQZ0MxUmhWM01ubW5EY3dVNnppU0NYTFVxMmRUWjdXSmVkS0s4LURzWENDM0dXaXBlLU8yX1FIelJFZVIxaE0wMXoyYWNBWkNSaGU?oc=5",
-          "source": "www.tmgm.com",
-          "published": "2026-12-12T14:06:58+00:00"
+          "title": "China's top economic meeting and central bank flag AI investment risks",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOb05Td003d25XYmdNVVIwaDV1UW03M2ZTQldCNmN2MFNQVFhsdzBPX2NyaG93ZjBKVUZIWXFSeVF6VUtpbU9JRkdWLTg0V3pLY19kaTV2a01PdTRJZHNLUUNRN1J5TnMwWlAwdXh2YjZYQWZ3SkpnMkJ4b2t1UHRfWnp0dWx3RnNSbFBuMTU1c2lsaHNN?oc=5",
+          "source": "MLQ.ai",
+          "published": "2026-12-13T20:26:15+00:00"
+        }
+      ]
+    },
+    {
+      "market": "equity",
+      "market_name": "股市",
+      "title": "韓國投資人因貸款成本上升股市下跌",
+      "summary": "韓國投資者面臨貸款成本上升，導致股市大幅下挫。",
+      "sources": [
+        {
+          "title": "Korean investors face mounting loan costs and losses amid stock market slump",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQklGczBXUmllNzA3V3o4VTlDaENpZFduZnpwa3BxaTZJVEZjRUlOZDFqNTBlVVlsXzJLNlF2REkzUUY4bkRtR1o0aVdGU0czMUgxRmdxSGZkRWtNeGx4aEtsZUdpUzlIQ0M2MllEdUgwWFMyeG1IM2lPc1MxTGJ4ddIBlAFBVV95cUxNUnU0Z1BfZi1DdEI3WTdkU19NSXh6UEg2RWpRMWVWbHhjWTNRRVZYUXc1RzUzeUVJWGtfNHNPNE5IajJuWjZrRG5sOFJZbjI5bkxlUEEyeHJFenlWTTdPNnJWNXpjWngwNGM0b0lCSGJOamd1ZGRoM3dHVWRadmZycmwzVGhPdkY2VlZUOElIU1lwVVdE?oc=5",
+          "source": "Chosunbiz",
+          "published": "2026-12-13T21:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "market": "equity",
+      "market_name": "股市",
+      "title": "欣興營收創高卻跌停 股價腰斬57%",
+      "summary": "欣興營收創新高，但股價跌停，跌幅達57%。",
+      "sources": [
+        {
+          "title": "欣興營收創高照樣跌停！股價腰斬57% 專家揭「這關鍵」",
+          "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPaGN1dHQ1WkFSVTVWdjZtSDZaRnFxbkhuQ2xIWDZId3dZUkFZaFQzVnJ2UG4xNTdkMnRxS09qZG91WFF3ZS1iQWplMFNLd2ZXanhyTW5GczhJRENhVHhRODh0Um9ZejJFdWFKMmxkZV9NUVFlczd3cktsNndXZjhvU2FpZ01yd0ZMemh5WFBIVDB0UEFNV3lzb3dtUXRfVEZYXzJyQ2tmNXNYeDdMX1lkdk1kcTRqaHVLemZ6bFktbm5ySzFndHRSTjlTRmx4bEhaUml6LUo5eEVtdmdROVVPeTNZLUFobkFPaFp3OHRBUUpLeU1CVDVjOFZQQ1NxYVpTT21kWDM0NFRURm5FdktVTVQyU1BPSjlPc1lod2F0dzM1OGRWWThTWmdsMVVaYTFFelFBeEduek1GQmRrUjhhMy1PVDVpRUkwRXc?oc=5",
+          "source": "Yahoo新聞",
+          "published": "2026-12-13T19:23:00+00:00"
+        }
+      ]
+    },
+    {
+      "market": "macro",
+      "market_name": "總經",
+      "title": "美國駁斥伊朗油輪遭雷擊說法",
+      "summary": "美國否認伊朗稱五艘油輪在霍爾木茲海峽觸雷並起火的說法。",
+      "sources": [
+        {
+          "title": "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
+          "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
+          "source": "CNBC",
+          "published": "2026-12-13T21:13:06+00:00"
         }
       ]
     },
     {
       "market": "bond",
       "market_name": "債市",
-      "title": "巴西發行首支熊貓債",
-      "summary": "巴西首次以人民幣發行熊貓債，減少美元依賴。",
+      "title": "日本吸引新外國債券買家 同時失去部分避險需求",
+      "summary": "日本獲得新外國投資者購買其債券，但部分避險需求減少。",
       "sources": [
         {
-          "title": "Brazil borrows in yuan with its first panda bonds: less dollar, more Beijing",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5nWW1EQ0xZOEtRaUhtWUpQUWxXVk9zRUt2eWZ3cWhtbS1xRGsweUtrSmQwWHpfVUNNb0FXVWRpc3c2dVZNSWNxaUtoMnJLd0hnZ3Q4a0xLU3E1emlULThtbUtNQ0RrTGN4MWh0dkNJSWw?oc=5",
-          "source": "Il Politico Web",
-          "published": "2026-12-12T20:35:03+00:00"
-        }
-      ]
-    },
-    {
-      "market": "fx",
-      "market_name": "匯市",
-      "title": "歐元升破1.0800美元",
-      "summary": "歐元匯率突破1.0800，因美國國債收益率下降。",
-      "sources": [
-        {
-          "title": "Euro rebounds above 1.0800 as falling Treasury yields undermine dollar; bears eye downside options",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNajFYX2ExMXNIM21LZ2hhWTdJYzRoRVJzX3lLTHM4UEdDbUp2TGl4bTJyX0pnRDJOWFV3MjB0dmZQdzlhdERhTmVjMTlzbVBoQy0xTGd0V1VRVkloakxxcGNaWUJrWXB3VHpqSDZ3ZnB0RFBXaGlmd1Vmd2d1aGJEaGFLUDdXOXhyMklaeVdDX2RBdTZPN05OaHFuQklnWkJtREZua1ZtamFiNEpjVWIwYmlUS3RPd2Z0dXlNTUFnMEs5VmVsNVhQeDNuam91bm5PZ19xRkhzOW0ya2M?oc=5",
-          "source": "VT Markets",
-          "published": "2026-12-12T13:38:05+00:00"
-        }
-      ]
-    },
-    {
-      "market": "macro",
-      "market_name": "總經",
-      "title": "國際油價因美伊停火跌6%",
-      "summary": "美伊停火與以色列政局變動致國際油價下跌6%。",
-      "sources": [
-        {
-          "title": "美伊不戰了？國際油價狂殺6％ 中油「下周最新油價」出爐",
-          "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxPc2dpWTNzNmpkR2NyYkROdktqM3FUd19lNGx1M2FWWEMtWnE2VzdBWXFoZEZRMmIxNGNnaU9yTlhMYlA1VjNLaGJORkM1dFE2by1kNHM5SndpWUVwc1dmRVJWOVdjdmtBMjI3bDNNd3RNbWhmSFBJTlhiN3Z5eWh5am9sT21QTW1UZU00eXFJTUJIY2JIQ0xzc3o1MmNKWDROSHVSbnJfNW1XTDA4TnhIRlJqWXB5T3BnbXdoYVZzSzJkaWl3dGxHRnlSQnRCeTMxTDR5NVFlSmdSSWhrdFA3RFBlWVBMMW5zamRzUFBZR1pLX3BuekZUN21QbEREb0tPdWdSQnl2bHRBLUFBYldlcGJOS3Q2VnpWR0p0eXg0WmU1NXZTeGJQdkNNM0duTU1hdm10RlZzU0YwTFFodEdsemhEUjFKcHdjWFh3ZDNzWFRsZ1pFSTJibWtnOElQUQ?oc=5",
-          "source": "Yahoo股市",
-          "published": "2026-12-12T09:25:41+00:00"
-        },
-        {
-          "title": "國際油價大跌了！納坦雅胡下台、美伊停戰有進展 專家：股市2大利空被迅速消化",
-          "url": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxQX1ZJd0JFRTh1RlpUaFRpNmxGdmt0c1ZnYW5xUU9leFpITFNOZElDeFcweFdzUDZwUEJuc3NORGdjcEFUeDJrajZrWlk4RkdEUXNweXNzNjZBQ0hwbG9GaWhUUnEzMVRkYzUyUThEYkNmcDhFZlQ0SDdFeE5rZ3ZYOUU0MWZMLUpiSGxkQ1NBekNDUk9yUUJhUldxRjlnQ3h6MnRFdkpwOGVmemgtUGE2bGc5bWtrZzZHWUxZenlwRExpcFJ1UjA4NGQyclI1SzhqTTlqVzkwZFZrdElQbVR6REQ2WGF4WUlacWpyNUxSSUF0enVUMWhMNVNoaC1qa1FTaUd2a3VESGs0eGs5dmdvV3o2VXIxcVN1dDBmU1MxTzZWRExjdDFZSGJQM2J4bmZmZ0xQN0JJM2dFOWFLTXlCUjRLNHpJdHRpNDRXc0lZTEpDT0NrRFhtdndpeVlobW5IYjgzeEZSMkpvRkRRRzI2VlZCMGlzb3U0bllSelNFOWJHaXhpVjh6a1d3UjBia01lMUVlNzJaTy1PMkpNX2RRZ0dUcE9UQW9RYUlBSll1SmhEQzYxVjRaMm8yQjBCVFkyRDIzUHhybER1blB3TmpFNXVNNUp4SHlrSlE?oc=5",
-          "source": "Yahoo新聞",
-          "published": "2026-12-12T07:50:04+00:00"
-        }
-      ]
-    },
-    {
-      "market": "macro",
-      "market_name": "總經",
-      "title": "特朗普簽署預算法案防關門",
-      "summary": "美國總統特朗普簽署資金法案，以避免政府關門。",
-      "sources": [
-        {
-          "title": "Trump signs funding bill to avoid government shutdown",
-          "url": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
-          "source": "CNBC",
-          "published": "2026-12-12T22:01:53+00:00"
-        }
-      ]
-    },
-    {
-      "market": "fx",
-      "market_name": "匯市",
-      "title": "美元因鷹派美聯儲上漲",
-      "summary": "美元走強，因美聯儲鷹派立場與核心通膨升溫。",
-      "sources": [
-        {
-          "title": "Dollar gains as hawkish Fed and core inflation unsettle equities, driving safe-haven Treasury demand",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMk5NMmo2V1VObFBJUC16c3lCcDFqems2elJpRGRaS0k1QjZqZFhUOWN0THlGaGpNZUR1RDg1U01ENk1STDdsT2pSSTZhV2ZNLThCV1RsNEJyRlNCSHBLRFNHRWhoNjFqOVlDbUdFenNTaWg2bDZ2RlhTWGo5LVp3c0pKQzlrZE05M3lVUlAzLUpWWGpycFJ5SGd4dEVEc1gwb21kM0pQMWNlSHg3TUUtY3dBQmk3UmdORjI2bjBCQkxiR2hKS2g5MjdaOUR4WW1hMkFXSmoxanU4MDJ2cXc?oc=5",
-          "source": "VT Markets",
-          "published": "2026-12-12T18:15:07+00:00"
+          "title": "Japan wins new foreign bond buyers, but loses some shelter from global shocks",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbm1nT19Ka0Ztd3JaWlp5Q0ZQNlFZZlA2S3JWRVFnUGhmWm9OSl9LODJNRGcxYm1BNnB6VVhEV3lEckJzZnhHS0gwUk1ieWhOQzEwM3VzWDNzdmxGOWt4SVM3Ykk3S3Z0Ykl4dTlZMzF1dGVha2NGSWNIMWdOQm9XbVA2X3p3UEZMWTdOekhtQ1ZRcWRWS2FFQVFlV2ctOS1kOWdJX05XWTJ3VFNaY0RIWkFZNXltcncwVmMzNzlQa09WdHlvX2RfQzc4LW11c3ZfVXRkd0hMa296dVFY0gHoAUFVX3lxTE1vd3VabzIzeVhRck9xNjFPTmFmcFZ4cFAzSUpXSWs5MHNVSW5tNHM0VEZwSjdUTURBUWFKN3ZRR05qQXU1MF94T1hERnR3ZFEtTVQ1VlZFZDN1WUJ3WHp5Q3lSamtlYkpUZmpSckZtVlhqYkFUbzh5cC15WEpFNzFDVlhDVEVaa0xPekVweEFXZEo5MkZ1WGF4REVmMDE5Tmd6MDNvd1J6ZXJxblhXdVZucjVBcVV4Vk9fOGxuSGJrcWltVjNoRzg0ZnpYWXo1U1BFa0x4Z3BlOUp4d0NRSVpsTmtpYU5aVXc?oc=5",
+          "source": "The Financial Express",
+          "published": "2026-12-13T20:36:10+00:00"
         }
       ]
     }
   ],
   "usage": {
-    "prompt_tokens": 2402,
-    "completion_tokens": 1964,
-    "total_tokens": 4366
+    "prompt_tokens": 2341,
+    "completion_tokens": 1883,
+    "total_tokens": 4224
   }
 }

@@ -1,0 +1,165 @@
+{
+  "generated_at": "2026-12-13T23:17:22.966368+00:00",
+  "date": "2026-12-14",
+  "window_hours": 24,
+  "model": "openai/gpt-oss-120b",
+  "headline_count": 70,
+  "feeds": [
+    {
+      "name": "Google News 商業",
+      "ok": true,
+      "count": 41
+    },
+    {
+      "name": "Google News 國際",
+      "ok": true,
+      "count": 39
+    },
+    {
+      "name": "Google News 市場",
+      "ok": true,
+      "count": 100
+    },
+    {
+      "name": "Google News 亞洲",
+      "ok": true,
+      "count": 41
+    },
+    {
+      "name": "Google News 台灣財經",
+      "ok": true,
+      "count": 40
+    },
+    {
+      "name": "CNBC",
+      "ok": true,
+      "count": 14
+    },
+    {
+      "name": "BBC Business",
+      "ok": true,
+      "count": 7
+    }
+  ],
+  "status": "ok",
+  "note": "",
+  "items": [
+    {
+      "market": "macro",
+      "market_name": "總經",
+      "title": "日本央行將於12月18日升息至1.5%",
+      "summary": "日本央行預定於12月18日會議將政策利率提升至1.5%。",
+      "sources": [
+        {
+          "title": "Bank of Japan Scheduled to Raise Rates to 1.5% at Dec. 18 Policy Meeting",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdzZpdmRGdzhiRjNMSTBtNEgwcjZvOW5VUTlTVXVwVDB3UHBaYTh2SmgwZy0yYVdmcjBkTXg2c2VnaFlyZ3Zoa3ZJLUJuckRZejBrUUdZeDdTWjRDM3VvRUE5V0x3UmRlWThPS3c1SlpJWUMwZmJ4eVN6LTJzTmJOUkxiZDh5Z2swQnZj?oc=5",
+          "source": "Wisevoter",
+          "published": "2026-12-13T22:20:00+00:00"
+        }
+      ]
+    },
+    {
+      "market": "fx",
+      "market_name": "匯市",
+      "title": "美元兌人民幣突破先前上限",
+      "summary": "美元兌離岸人民幣升至6.6945，突破先前上限，支撐在6.6660。",
+      "sources": [
+        {
+          "title": "USD/CNH Breaks Above Prior Cap as Yuan Softness Targets 6.6945, Support Seen at 6.6660",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYVlldVdCbExsY0dSd2VNaU1odVlJaDF6NGRnai1ETmIyMTYyT3FaVXlreU5WMWVvZEtmNTVMNV9ZYncyVjJJc1Rwdi1BUEk2VmM1R2NTNUk4c3N3M2FnRHhUVGZLWmZIXzJtYmNEanZ0SWh6SWQxY013dngxTk0yOWxVN1FtaXFhSkFIWVIzUGlxMld2RnZjSml6eVAzZFluMVN6YXNkVDZCenc4eHVlTTVmWHNSZGlKOG5aVDlfQlczZ0VXb04xSjZlTQ?oc=5",
+          "source": "VT Markets",
+          "published": "2026-12-13T18:13:21+00:00"
+        }
+      ]
+    },
+    {
+      "market": "macro",
+      "market_name": "總經",
+      "title": "加拿大與印度達成全面減稅貿易協議",
+      "summary": "加拿大與印度簽署協議，將取消大部分關稅。",
+      "sources": [
+        {
+          "title": "Canada and India reach trade deal to eliminate almost all tariffs",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdGtnQUFnaGhPel9UZTY2TG1fMlMyUHlqZnpPakpGYUhVNEsxTUtaaEsxeGtDU0Rrb2pfUnFNYy1UMzZmYUhWaHFuLW01ekc3SlhEWGRNQXZBR3RCb1RFYmlNVWcxYTl0RmpjaWMtQ21wTjR0ZWdhcXVSbUlDT1BiV3M2UUVBN0poZDVLOG96S1ppUHR5NmNuM242LUdNNDd1?oc=5",
+          "source": "The Washington Post",
+          "published": "2026-12-13T22:32:31+00:00"
+        }
+      ]
+    },
+    {
+      "market": "macro",
+      "market_name": "總經",
+      "title": "中國高層經濟會議暨央行警示AI投資風險",
+      "summary": "中國舉行最高經濟會議，央行提醒AI投資風險。",
+      "sources": [
+        {
+          "title": "China's top economic meeting and central bank flag AI investment risks",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOb05Td003d25XYmdNVVIwaDV1UW03M2ZTQldCNmN2MFNQVFhsdzBPX2NyaG93ZjBKVUZIWXFSeVF6VUtpbU9JRkdWLTg0V3pLY19kaTV2a01PdTRJZHNLUUNRN1J5TnMwWlAwdXh2YjZYQWZ3SkpnMkJ4b2t1UHRfWnp0dWx3RnNSbFBuMTU1c2lsaHNN?oc=5",
+          "source": "MLQ.ai",
+          "published": "2026-12-13T20:26:15+00:00"
+        }
+      ]
+    },
+    {
+      "market": "equity",
+      "market_name": "股市",
+      "title": "韓國投資人因貸款成本上升股市下跌",
+      "summary": "韓國投資者面臨貸款成本上升，導致股市大幅下挫。",
+      "sources": [
+        {
+          "title": "Korean investors face mounting loan costs and losses amid stock market slump",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQklGczBXUmllNzA3V3o4VTlDaENpZFduZnpwa3BxaTZJVEZjRUlOZDFqNTBlVVlsXzJLNlF2REkzUUY4bkRtR1o0aVdGU0czMUgxRmdxSGZkRWtNeGx4aEtsZUdpUzlIQ0M2MllEdUgwWFMyeG1IM2lPc1MxTGJ4ddIBlAFBVV95cUxNUnU0Z1BfZi1DdEI3WTdkU19NSXh6UEg2RWpRMWVWbHhjWTNRRVZYUXc1RzUzeUVJWGtfNHNPNE5IajJuWjZrRG5sOFJZbjI5bkxlUEEyeHJFenlWTTdPNnJWNXpjWngwNGM0b0lCSGJOamd1ZGRoM3dHVWRadmZycmwzVGhPdkY2VlZUOElIU1lwVVdE?oc=5",
+          "source": "Chosunbiz",
+          "published": "2026-12-13T21:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "market": "equity",
+      "market_name": "股市",
+      "title": "欣興營收創高卻跌停 股價腰斬57%",
+      "summary": "欣興營收創新高，但股價跌停，跌幅達57%。",
+      "sources": [
+        {
+          "title": "欣興營收創高照樣跌停！股價腰斬57% 專家揭「這關鍵」",
+          "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPaGN1dHQ1WkFSVTVWdjZtSDZaRnFxbkhuQ2xIWDZId3dZUkFZaFQzVnJ2UG4xNTdkMnRxS09qZG91WFF3ZS1iQWplMFNLd2ZXanhyTW5GczhJRENhVHhRODh0Um9ZejJFdWFKMmxkZV9NUVFlczd3cktsNndXZjhvU2FpZ01yd0ZMemh5WFBIVDB0UEFNV3lzb3dtUXRfVEZYXzJyQ2tmNXNYeDdMX1lkdk1kcTRqaHVLemZ6bFktbm5ySzFndHRSTjlTRmx4bEhaUml6LUo5eEVtdmdROVVPeTNZLUFobkFPaFp3OHRBUUpLeU1CVDVjOFZQQ1NxYVpTT21kWDM0NFRURm5FdktVTVQyU1BPSjlPc1lod2F0dzM1OGRWWThTWmdsMVVaYTFFelFBeEduek1GQmRrUjhhMy1PVDVpRUkwRXc?oc=5",
+          "source": "Yahoo新聞",
+          "published": "2026-12-13T19:23:00+00:00"
+        }
+      ]
+    },
+    {
+      "market": "macro",
+      "market_name": "總經",
+      "title": "美國駁斥伊朗油輪遭雷擊說法",
+      "summary": "美國否認伊朗稱五艘油輪在霍爾木茲海峽觸雷並起火的說法。",
+      "sources": [
+        {
+          "title": "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
+          "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
+          "source": "CNBC",
+          "published": "2026-12-13T21:13:06+00:00"
+        }
+      ]
+    },
+    {
+      "market": "bond",
+      "market_name": "債市",
+      "title": "日本吸引新外國債券買家 同時失去部分避險需求",
+      "summary": "日本獲得新外國投資者購買其債券，但部分避險需求減少。",
+      "sources": [
+        {
+          "title": "Japan wins new foreign bond buyers, but loses some shelter from global shocks",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbm1nT19Ka0Ztd3JaWlp5Q0ZQNlFZZlA2S3JWRVFnUGhmWm9OSl9LODJNRGcxYm1BNnB6VVhEV3lEckJzZnhHS0gwUk1ieWhOQzEwM3VzWDNzdmxGOWt4SVM3Ykk3S3Z0Ykl4dTlZMzF1dGVha2NGSWNIMWdOQm9XbVA2X3p3UEZMWTdOekhtQ1ZRcWRWS2FFQVFlV2ctOS1kOWdJX05XWTJ3VFNaY0RIWkFZNXltcncwVmMzNzlQa09WdHlvX2RfQzc4LW11c3ZfVXRkd0hMa296dVFY0gHoAUFVX3lxTE1vd3VabzIzeVhRck9xNjFPTmFmcFZ4cFAzSUpXSWs5MHNVSW5tNHM0VEZwSjdUTURBUWFKN3ZRR05qQXU1MF94T1hERnR3ZFEtTVQ1VlZFZDN1WUJ3WHp5Q3lSamtlYkpUZmpSckZtVlhqYkFUbzh5cC15WEpFNzFDVlhDVEVaa0xPekVweEFXZEo5MkZ1WGF4REVmMDE5Tmd6MDNvd1J6ZXJxblhXdVZucjVBcVV4Vk9fOGxuSGJrcWltVjNoRzg0ZnpYWXo1U1BFa0x4Z3BlOUp4d0NRSVpsTmtpYU5aVXc?oc=5",
+          "source": "The Financial Express",
+          "published": "2026-12-13T20:36:10+00:00"
+        }
+      ]
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2341,
+    "completion_tokens": 1883,
+    "total_tokens": 4224
+  }
+}

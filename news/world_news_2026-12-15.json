@@ -1,0 +1,172 @@
+{
+  "generated_at": "2026-12-14T23:17:24.250016+00:00",
+  "date": "2026-12-15",
+  "window_hours": 24,
+  "model": "openai/gpt-oss-120b",
+  "headline_count": 70,
+  "feeds": [
+    {
+      "name": "Google News 商業",
+      "ok": true,
+      "count": 58
+    },
+    {
+      "name": "Google News 國際",
+      "ok": true,
+      "count": 50
+    },
+    {
+      "name": "Google News 市場",
+      "ok": true,
+      "count": 100
+    },
+    {
+      "name": "Google News 亞洲",
+      "ok": true,
+      "count": 52
+    },
+    {
+      "name": "Google News 台灣財經",
+      "ok": true,
+      "count": 48
+    },
+    {
+      "name": "CNBC",
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError"
+    },
+    {
+      "name": "BBC Business",
+      "ok": true,
+      "count": 15
+    }
+  ],
+  "status": "ok",
+  "note": "",
+  "items": [
+    {
+      "market": "equity",
+      "market_name": "股市",
+      "title": "美股大跌 道瓊跌近500點 台積ADR下跌",
+      "summary": "美股盤後道瓊下跌近500點，費半跌逾3%，台積ADR跌超2%。",
+      "sources": [
+        {
+          "title": "〈美股盤後〉科技股、銀行股雙殺！道瓊挫近500點 費半摔逾3% 台積ADR跌超2%",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9UTTk4Tk0wU3ZFVnM1djVkcUpqdTdjRVZGeHQ3bERSNFI3cGcyTzh3U01yWGg2dW91SEhkT1hERjJuSUI1QVJybzdmaw?oc=5",
+          "source": "鉅亨網",
+          "published": "2026-12-14T21:44:45+00:00"
+        }
+      ]
+    },
+    {
+      "market": "bond",
+      "market_name": "債市",
+      "title": "美國10年與2年公債殖利率下跌",
+      "summary": "美國基準10年與2年公債殖利率下降，市場關注後市走向。",
+      "sources": [
+        {
+          "title": "US bond market today: Yield on benchmark 10-year note, 2-year note down. What does this mean for investors",
+          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPQzBIaGFLOXUyNXdMRjVqcWw3SmlBMnRsYXBkVnFCZlo2UldVTmlmTHhSOGhxQUFXTkRXcWpIQ1dhTTd2aTBwTEtET0xZaWtzSkRVQTZTQU9EWVF6bnJmbDJoTUltYW1XUE1ITFFwd29Lc2MxeUwtSTFidmRfeDZTdnpZTlBDLVlnSzFSWWt5T19STkdwMDZEN09UR09nLUgzUThlYkhXa1NKcFZjN3ZwZlRMbjFpejNFbkhPMmhGdG5DV0VQeXFYT0hBOGI0RVpzMU9Ed0N5Mjg5Q2xTNndlYlR1bEhFZWJ6bC1vNTJtMW1FMG1wak16cVVnSG4tRTFnNTNiM2VRd9IBjAJBVV95cUxPNjRza2ZhLUJ2ODE0amNEcXVLSUpaejZWMjVFQXdmREVmNmZ3OTFBa0YwVGxObEZTVXh2aXdHQ1J3RjA0M2czZUFlUU9KWGNzdF9ZV0VFUWo5dGVEWjhpdE1FSlFDd1M5WUd2VnViSkR4em9hMGdiVFV2NWJmQnpjUkwwREJLN19jemZQZUw5d0VQV0pvbENubWFnRGZXS2FMSE1TcnY5bnI5U2lyWTdJZ3dJdWM2cWVkQVlFMHNqZWJtZ3l4aGJlRWhTNXcxLS04TjVXemF2WjFMSXgyQk1SWFFuMlNSWWRBeVpzc0h6anZiaGd0OS15cUtRNDhzSzVpcDJtcnJPSmZxbUh4?oc=5",
+          "source": "The Economic Times",
+          "published": "2026-12-14T22:32:59+00:00"
+        }
+      ]
+    },
+    {
+      "market": "fx",
+      "market_name": "匯市",
+      "title": "人民幣匯率創新低 美元走強",
+      "summary": "人民幣兌美元跌至自11月以來最低，離岸人民幣亦創三週低點。",
+      "sources": [
+        {
+          "title": "Yuan Hits Weakest Since Nov 19 on Dollar Rally",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeVZERTdXcUpkSTVNaE1MZmxDZmpQTEZocGhnRmM0cWJ0OHY2blV3bDFKRU1pd0JPdnlQRmstdGh3MHNETTYxZElCY0xJMm1tdXhHQUJMSndyekxRQVlnaVUwNkN4MndzM1c2Qk5aenpPSnUxU3lLc2QtZUp4SEFNUUQ4elE0bmJnMlREczR2Q0l6QQ?oc=5",
+          "source": "Briefs Finance",
+          "published": "2026-12-14T22:39:00+00:00"
+        },
+        {
+          "title": "Chinese Offshore Yuan Falls to Three-Week Low Amid Dollar Rally",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWDl4QVhMcVBuMXZHQkdaN01VLWVJQlVLY0hob1Z6TVZ0ZFdNT1ZJU2tKZmtvMDJJTWdmMDJzVjNHV1RwMGx3S1RiLWs1WWJad2xYbkpYT3NEWDVVVFdGT1V6alVpdFRMRU9MOU92Ui1wUVpLWHM4RjV6WHpGTEVmUnNpeGRISHpjV0lWUW5aTFBVS3k3MGNnVGcxOGlyVTNZU2RYcENlU3FzRDFxcWJ5U3NzMkY?oc=5",
+          "source": "Bloomberg.com",
+          "published": "2026-12-14T16:31:07+00:00"
+        }
+      ]
+    },
+    {
+      "market": "fx",
+      "market_name": "匯市",
+      "title": "港交所規劃港元兌人民幣期貨",
+      "summary": "港交所計畫於2027年3月推出港元對人民幣期貨合約。",
+      "sources": [
+        {
+          "title": "HKEX plans Hong Kong dollar–yuan futures for March 2027, Caixin reports",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93d0M3TmRvYmRTTW01aTdLc3F4VklDY3JHdGd1eDFobmxQd1hzRmFHc2Vna1F0ZGZjdTZ4UVJwRTRBQllDR2FDcUNFN1UxSkFSUUE?oc=5",
+          "source": "Digg",
+          "published": "2026-12-14T21:56:42+00:00"
+        }
+      ]
+    },
+    {
+      "market": "fx",
+      "market_name": "匯市",
+      "title": "台幣測試與美元長期掛鉤",
+      "summary": "台幣兌美元測試十年來的固定匯率連結。",
+      "sources": [
+        {
+          "title": "NT dollar tests decade-long link to the greenback",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45Wm1tN3RvcnNRUWN3U3BYQ3FMdGNVSW1nOW5MLXBjZlRiOVBnSWVWbUhqa1BPaW0xVy1YNk5GWTZZZWgxbDUtWWVuNURIazBvQnBsZmR5S20tYmtaUDhWZzZJTzVUNmlDaFZGTFpyV3JydDBETGc?oc=5",
+          "source": "Taipei Times",
+          "published": "2026-12-14T16:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "market": "fx",
+      "market_name": "匯市",
+      "title": "美元升值 受歐洲與日本央行決策影響",
+      "summary": "美元在歐洲央行、英國央行與日本央行決策前上揚。",
+      "sources": [
+        {
+          "title": "Dollar rises before ECB, BoE and BoJ decisions",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA5TTFicTRwdTNGbzBGZ1JuelJrRVNmN1hxVl9VWHlDTlhpR2lJM0EwdUZSZW44ZTRaeXZDN0ZSekliQlZoYUdlNk9teGR3REJib2tDNnB5WFN2bDNDYzU4TDgxbmdIRkNvY3FB?oc=5",
+          "source": "CEO Magazyn",
+          "published": "2026-12-14T13:38:35+00:00"
+        }
+      ]
+    },
+    {
+      "market": "equity",
+      "market_name": "股市",
+      "title": "日經指數受美股拋售影響回落",
+      "summary": "受美國股市拋售及期貨走弱影響，日經指數接近半段回撤。",
+      "sources": [
+        {
+          "title": "Nikkei Set to Retreat Just Shy of Halfway Recovery as Broad U.S. Stock Selloff, Futures Weakness Weigh",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBVOGtwRFRwVUlxRDhPVk1Qb0NHbFMzX012WWpQaWtmUUVGd0xlb0lQWW0tYXgxOHJzWjFyeU1qekpPTVROVGJEUm1neF9GREtnSTJSU3puTEtZLUw1d19zdENDOVVjMVNzTGhYTjdfdW03eUs4VkE?oc=5",
+          "source": "BigGo Finance",
+          "published": "2026-12-14T22:35:00+00:00"
+        }
+      ]
+    },
+    {
+      "market": "equity",
+      "market_name": "股市",
+      "title": "台股收盤上漲 加權指數升0.38%",
+      "summary": "台灣加權指數收盤上漲0.38%，收盤表現走高。",
+      "sources": [
+        {
+          "title": "Taiwan shares higher at close of trade; Taiwan Weighted up 0.38%",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaWpFUzVsbDR3NVdyc1g2Z1pEVk1OdHQ4MElZVVlXVTBfNkNPaTB3eS0xYnY3UzdXa2djVGstS0hvOHljWkk2cEtMbTdtdDBQc0ljR0ZZVENkemdnV1NVVFZzSjE1WWt1MTFOa19HOWNLaWdidXJwTVU2NnFzOUpGNlkwNFdyemZRdmFIbk9vQVVLNGg5T2djYzlXYlpRMXZxWVVkYzlnSm1uNjM5Y2NrQ0tPUWRtOHRa?oc=5",
+          "source": "Investing.com India",
+          "published": "2026-12-14T11:59:53+00:00"
+        }
+      ]
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2320,
+    "completion_tokens": 1651,
+    "total_tokens": 3971
+  }
+}

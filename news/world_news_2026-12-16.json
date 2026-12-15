@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T16:51:24.453302+00:00",
+  "generated_at": "2026-12-15T23:17:23.114330+00:00",
   "date": "2026-12-16",
   "window_hours": 24,
   "model": "openai/gpt-oss-120b",
@@ -8,12 +8,12 @@
     {
       "name": "Google News 商業",
       "ok": true,
-      "count": 48
+      "count": 44
     },
     {
       "name": "Google News 國際",
       "ok": true,
-      "count": 48
+      "count": 51
     },
     {
       "name": "Google News 市場",
@@ -23,12 +23,12 @@
     {
       "name": "Google News 亞洲",
       "ok": true,
-      "count": 49
+      "count": 48
     },
     {
       "name": "Google News 台灣財經",
       "ok": true,
-      "count": 41
+      "count": 40
     },
     {
       "name": "CNBC",
@@ -38,11 +38,158 @@
     {
       "name": "BBC Business",
       "ok": true,
-      "count": 20
+      "count": 18
     }
   ],
-  "status": "llm_error",
-  "note": "模型呼叫失敗，今日不產生摘要",
-  "items": [],
-  "error": "RuntimeError: Groq HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}}\n"
+  "status": "ok",
+  "note": "",
+  "items": [
+    {
+      "market": "macro",
+      "market_name": "總經",
+      "title": "美聯儲副主席警示未來加息",
+      "summary": "聯儲副主席Williams表示明年可能再加息，暗示利率持續上升。",
+      "sources": [
+        {
+          "title": "Federal Reserve Vice Chair Williams stated that further interest rate hikes may be necessary next year, while JPMorgan lowered its S&P 500 target to 7,700 points.",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOem54TUFGb1lkZTBfdm5MTzZfb3N4Z2xNbm1Wb0d1Uk8yM2E2QmpkTkVEQnhNUlhGaFNldjlMSnJBNG9oTFA5dDVQa0pvWDlnREZSN1NORzExV3Q4NmZmM01zSmFjQ3NLN1RHcENDcFZtZTdfbG1ZMmhxRzBGSWpJWjRiOTZsclNWTDBwYmFPM2h4WVNOeEptS2hURDJzN3Bmak5ZZHc5WTJkQ1doZFlBd2xhbw?oc=5",
+          "source": "Moomoo",
+          "published": "2026-12-15T22:35:05+00:00"
+        },
+        {
+          "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+          "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+          "source": "CNBC",
+          "published": "2026-12-15T20:34:26+00:00"
+        }
+      ]
+    },
+    {
+      "market": "equity",
+      "market_name": "股市",
+      "title": "美股因Nvidia下跌道瓊狂跌800點",
+      "summary": "Nvidia股價大跌引發道瓊指數跌超800點，市場大幅回檔。",
+      "sources": [
+        {
+          "title": "〈美股盤後〉道瓊重挫超780點、那指雙雙吐光今年漲幅！輝達跌破120美元 創逾一年半新低",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBXSDdrb0FvLVNGZV9CaVlZZW9ZeEhucURzSlBpWFBmZkk2QVdUY3hMMGIyUDBMQXFiLW1KbEhCbncxTzgxek5EcEpMdUxuQ3c?oc=5",
+          "source": "鉅亨網",
+          "published": "2026-12-15T22:01:08+00:00"
+        },
+        {
+          "title": "Dow tumbles nearly 800 points and wipes out 2026 gains as Nvidia shares drop: Live updates",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5YdEpCT1U1YzFIa01CNkcyNXROQkVkV21tb2lxMTBOUkM0a3JBUWlzMHhxazZaYjRpREhWSnJKdWtzcEVEcFVyZ2VNckI5NEhxXzVwU2JGY09tVWtuMEZKZ0k2UTg5cVVJQ0szeEFoc3dkZzhBVmVz0gF8QVVfeXFMTkp5emMyQmpXaHdqemxBY1FRNjFnNmlsT0JVaDUyWWVQWWRySE5jTTJWb1E1RkI4WmZxX2h0VWVtYm4zRmxsemtKTWFzbkhXbTQzMTNxZ3AzT0NHZ3hldXl3azB5RTZ5bmVNaGg1LXg3NTNCd3hyTHNFYy1sZQ?oc=5",
+          "source": "CNBC",
+          "published": "2026-12-15T21:21:00+00:00"
+        },
+        {
+          "title": "Dow turns red for 2026 as AI anxieties hammer stock market",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONWhPWVU3STVnVkpRRzg5TWlvaG1FdERKekduc0Vmb2ZidTlCNndaVXJRRS1KNFZRV3NkZngyN3BkRzUzaXRTTnNHME50NUM1ZVBGVzY5YjRCWmJPSFhpX3RQNUEtRUVIVUI4clRnOVR0ZW93RVJFYWYzMmY4TUNHLXE0WU9BR0xVWmpnNkpKczlKdHlKZThnX3NxbzFVdTg?oc=5",
+          "source": "New York Post",
+          "published": "2026-12-15T22:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "market": "fx",
+      "market_name": "匯市",
+      "title": "韓元升值逾10% 超台幣與日圓",
+      "summary": "韓國央行政策使韓元相較台幣、日圓升值逾10%，領先其他主要貨幣。",
+      "sources": [
+        {
+          "title": "AI Windfall Flows to the Same Places, but the South Korean Won Has Outpaced the Taiwan Dollar and Japanese Yen by More Than 10% This Year — the Key Is South Korean Chipmakers Converting Dollars Back Into Local Currency",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSY2taQ3F4cFRpbGRuaVo3M01sWm9od0NpRWM5ZURyb3lZc0l4WWlYS21hNzl1b3hUdU9XTEttN0F4ZWxZQmRtUzRTSEQ3ZkxOc3I0aHBEb005Umxqb01UNnVaM3dKTDJFSjFOLXV0WERXZk53LXc?oc=5",
+          "source": "BigGo Finance",
+          "published": "2026-12-15T16:55:00+00:00"
+        },
+        {
+          "title": "Won’s gains over peers NT dollar, yen seen holding into 2027",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15VU5qa092aHhMNXFyU01KMU5BRjluSmNmNndGVTIzVC16cWVSbndZaENZcTdYSS04MWhvWE5TMElPcFhLQ19hR0tRSzd0cE5tbTZBTERodjFzY251aXd4aHlLMVptVVMzUzBVNGlaZ3p5VkxjVVE?oc=5",
+          "source": "Taipei Times",
+          "published": "2026-12-15T16:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "market": "bond",
+      "market_name": "債市",
+      "title": "智利意外升息至2022以來最高",
+      "summary": "智利央行意外上調基準利率，為自2022以來首次加息。",
+      "sources": [
+        {
+          "title": "Chile Unexpectedly Raises Key Rate in First Hike Since 2022",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZ1lveWJ2VnhwMTBNYkRPVW9PSUdIX215WUxhRy1takIwUElYUnBQTEo1UVdkcUdqZ1hmMU9OdURMOXFObzhLTTBNbllBX2pHdTBSU2VhZmFoSl9YZzdqMnQzUTdvRTRhT05qbGdOYUh0c2NxY05KbjF5MWZqbDBKRVZvQl96Y2JtYURoTzNEbzhaZWk1bGFpWEx6YkJETDBvbmFUNVRfeVZIS19jU0VZ?oc=5",
+          "source": "Bloomberg.com",
+          "published": "2026-12-15T22:14:23+00:00"
+        }
+      ]
+    },
+    {
+      "market": "fx",
+      "market_name": "匯市",
+      "title": "伊朗油輪遭襲擊 海灣緊張升級",
+      "summary": "多艘油輪在霍爾木茲海峽遭襲，提升中東地緣風險。",
+      "sources": [
+        {
+          "title": "Iran live updates: Several tankers attacked in Strait of Hormuz, UKMTO says",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVUhhLUhMVHFrRjdMTGp1b1NOS1RJd3lxanl0RDRqeElEd3JweElQbnFWV1BFN3BXbzJKcWQ0R2RnZFMycGtzSEY0RDB1MV9NQmFKVUZIQWdMZG9LZl9zOHdSRkRuc0lwZjltOXhwcTRMUjZUVU4wS1hpTzk1N0Nic29kVTlHdWc4b01Dc2Q4MzYwSHJQdjlHbXQzSkFVT0xpdHFLbTU3UTdUNlg3SUgyc9IBtgFBVV95cUxOOE9YSS16akNNT0txOWVxY0FyN0ZNTHlLQnpLTm9tSnZuanFvTDlQWFNoRWhmX0xxT2ZYSjBVSG83TTFoZmgzMUNwM0xVRjRtSnZQeWhQT1k3OUgyZVd5R0haVmkwdHItcFBLLURmeDUzZldKY1RTUVBSUnJJZjB0TExNT01wV29YNjBNU0l0QXpPMzVpYlRjMVY2YUgxZ3VWNjhsRDZwT0VQNDRWSV9wVmNTTGdQQQ?oc=5",
+          "source": "ABC News - Breaking News, Latest News and Videos",
+          "published": "2026-12-15T21:39:00+00:00"
+        }
+      ]
+    },
+    {
+      "market": "equity",
+      "market_name": "股市",
+      "title": "Nvidia暫停部分中國AI出貨",
+      "summary": "Nvidia宣布暫停向中國部分客戶供應AI晶片，影響相關股價。",
+      "sources": [
+        {
+          "title": "Nvidia halts some China AI shipments",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QZnVzUDN4eFU0X0FJbks1ZUVyNENrY2hJR084eExOMF9JRXB0UVh2aV9JbWlUX1pmc3FqbHhVODdGbkpDUjRvOWlyb2VJY0pNU0pybXVWRFU5a1RkU2VaM1lsZWtaeEt5S1c2V3NBdXV6cE9iV0E?oc=5",
+          "source": "Taipei Times",
+          "published": "2026-12-15T16:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "market": "equity",
+      "market_name": "股市",
+      "title": "國泰提升台灣GDP預測至13.1%",
+      "summary": "國泰金控將台灣2024年GDP成長預估上調至13.1%，提振本地股市。",
+      "sources": [
+        {
+          "title": "Cathay raises Taiwan’s GDP forecast to 13.1%",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1UYkxSeUdaM1htYUhxUVhNRVpOZFhiNGZqUGlUVDVFcDFSZDJ1SEdxWDZZODhvQ3hGbVFETWpJeVAweXdZU19jN3AtdUNkNUxFQnc5aWo3dVNSRHpiU0MwNmw3TDB0Nm9KYVRheEhwTTlsODF6cmc?oc=5",
+          "source": "Taipei Times",
+          "published": "2026-12-15T16:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "market": "fx",
+      "market_name": "匯市",
+      "title": "外銀預測人民幣將進一步貶值",
+      "summary": "德意志銀行與FXStreet指出人民幣對美元可能持續走弱。",
+      "sources": [
+        {
+          "title": "Chinese Yuan May Weaken Further Against US Dollar: Commerzbank",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQck8ycDFzTmN1UFU5M2FwZWlkRndLSXBLMWlKSFl2VmFuc3pFWlkxcTJuOW9PMktUVEZVZW9rVl9WcFVuSHpYU09KNGxaOVR2eWg4VzNPcFZ6QzJxZC1VS1VTRnZSandVbnFvcFk2TVhpT0ZSX0xTQVo4QlBndXhwbWRNQzlEWG1QdjZmdUlheGlFOEQtZ2xTaFJRQWtSNmRmc2JfdXZUbi1nVjA4WFo5dnJNemZxd2o2MXpOSWFfa3JZLTNtTU53M3BR?oc=5",
+          "source": "www.tmgm.com",
+          "published": "2026-12-15T19:29:27+00:00"
+        },
+        {
+          "title": "Chinese Yuan: More losses possible against US Dollar - Commerzbank",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQR21RMDltVXNoMFdqUkd2ejN1Y2NzUHo5d3B6OFRnWEpmTmd3OU96WkkyNnpPeklEUjE2eGFJc18wQ1hKWVdnMWNnWFdaTmJsckx1ZF91TkdDdmN1aGtITGtXejhaODB6ZVRnZjU0T0RlRXhXWWNpNUVrb3FjMFFaRktTc2FPNWo4ZWdPNUNhUVNvdE15OXZSRWYwRG5qWGZ2a2hNcnJCNlhMUQ?oc=5",
+          "source": "FXStreet",
+          "published": "2026-12-15T19:07:46+00:00"
+        }
+      ]
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2390,
+    "completion_tokens": 2110,
+    "total_tokens": 4500
+  }
 }

@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-15T16:12:31.532943+00:00",
+  "generated_at": "2026-12-15T16:42:38.357670+00:00",
   "target_date": "2026-12-15",
   "vix": {
-    "value": 25.32,
+    "value": 24.52,
     "prev": 24.61,
-    "chg_abs": 0.709999,
-    "chg_pct": 2.885,
+    "chg_abs": -0.09,
+    "chg_pct": -0.3657,
     "date": "2026-12-15",
     "target_date": "2026-12-15",
     "is_stale": false,
     "source": "yahoo_daily:query2.finance.yahoo.com"
   },
   "move": {
-    "value": 92.1636,
+    "value": 92.1214,
     "prev": 92.36,
-    "chg_abs": -0.196404,
-    "chg_pct": -0.2126,
+    "chg_abs": -0.238602,
+    "chg_pct": -0.2583,
     "date": "2026-12-15",
     "target_date": "2026-12-15",
     "is_stale": false,
@@ -56,10 +56,10 @@
   },
   "spread": 14.0,
   "sox": {
-    "value": 9019.0869,
+    "value": 8956.626,
     "prev": 8886.0801,
-    "chg_abs": 133.006836,
-    "chg_pct": 1.4968,
+    "chg_abs": 70.545898,
+    "chg_pct": 0.7939,
     "date": "2026-12-15",
     "target_date": "2026-12-15",
     "is_stale": false,
@@ -67,10 +67,10 @@
   },
   "stocks": {
     "NVDA": {
-      "value": 122.005,
+      "value": 121.11,
       "prev": 123.62,
-      "chg_abs": -1.615005,
-      "chg_pct": -1.3064,
+      "chg_abs": -2.510002,
+      "chg_pct": -2.0304,
       "date": "2026-12-15",
       "target_date": "2026-12-15",
       "is_stale": false,
@@ -80,10 +80,10 @@
       "grade": "IG1"
     },
     "TSM": {
-      "value": 320.67,
+      "value": 320.475,
       "prev": 323.2,
-      "chg_abs": -2.529999,
-      "chg_pct": -0.7828,
+      "chg_abs": -2.725006,
+      "chg_pct": -0.8431,
       "date": "2026-12-15",
       "target_date": "2026-12-15",
       "is_stale": false,
@@ -93,10 +93,10 @@
       "grade": "IG1"
     },
     "SMCI": {
-      "value": 21.48,
+      "value": 21.2099,
       "prev": 21.2,
-      "chg_abs": 0.279999,
-      "chg_pct": 1.3207,
+      "chg_abs": 0.009899,
+      "chg_pct": 0.0467,
       "date": "2026-12-15",
       "target_date": "2026-12-15",
       "is_stale": false,
@@ -106,10 +106,10 @@
       "grade": "HY1"
     },
     "ARM": {
-      "value": 162.02,
+      "value": 160.52,
       "prev": 151.9,
-      "chg_abs": 10.12001,
-      "chg_pct": 6.6623,
+      "chg_abs": 8.62001,
+      "chg_pct": 5.6748,
       "date": "2026-12-15",
       "target_date": "2026-12-15",
       "is_stale": false,
@@ -119,10 +119,10 @@
       "grade": "IG1"
     },
     "TSLA": {
-      "value": 369.56,
+      "value": 367.71,
       "prev": 362.57,
-      "chg_abs": 6.98999,
-      "chg_pct": 1.9279,
+      "chg_abs": 5.139984,
+      "chg_pct": 1.4177,
       "date": "2026-12-15",
       "target_date": "2026-12-15",
       "is_stale": false,
@@ -207,10 +207,10 @@
         "symbol": "000001.SS"
       },
       "spx": {
-        "value": 6968.3999,
+        "value": 6947.1802,
         "prev": 6984.5801,
-        "chg_abs": -16.180176,
-        "chg_pct": -0.2317,
+        "chg_abs": -37.399902,
+        "chg_pct": -0.5355,
         "date": "2026-12-15",
         "target_date": "2026-12-15",
         "is_stale": false,
@@ -219,10 +219,10 @@
         "symbol": "^GSPC"
       },
       "ixic": {
-        "value": 23393.1797,
+        "value": 23325.2617,
         "prev": 23308.75,
-        "chg_abs": 84.429688,
-        "chg_pct": 0.3622,
+        "chg_abs": 16.511719,
+        "chg_pct": 0.0708,
         "date": "2026-12-15",
         "target_date": "2026-12-15",
         "is_stale": false,
@@ -233,10 +233,10 @@
     },
     "fx": {
       "usdtwd": {
-        "value": 33.093,
+        "value": 33.094,
         "prev": 33.0444,
-        "chg_abs": 0.048599,
-        "chg_pct": 0.1471,
+        "chg_abs": 0.049603,
+        "chg_pct": 0.1501,
         "date": "2026-12-15",
         "target_date": "2026-12-15",
         "is_stale": false,
@@ -245,10 +245,10 @@
         "symbol": "TWD=X"
       },
       "usdhkd": {
-        "value": 7.8333,
+        "value": 7.8338,
         "prev": 7.8303,
-        "chg_abs": 0.00293,
-        "chg_pct": 0.0374,
+        "chg_abs": 0.00353,
+        "chg_pct": 0.0451,
         "date": "2026-12-15",
         "target_date": "2026-12-15",
         "is_stale": false,
@@ -257,10 +257,10 @@
         "symbol": "HKD=X"
       },
       "usdjpy": {
-        "value": 161.94,
+        "value": 161.946,
         "prev": 161.41,
-        "chg_abs": 0.529999,
-        "chg_pct": 0.3284,
+        "chg_abs": 0.535995,
+        "chg_pct": 0.3321,
         "date": "2026-12-15",
         "target_date": "2026-12-15",
         "is_stale": false,
@@ -269,10 +269,10 @@
         "symbol": "JPY=X"
       },
       "audusd": {
-        "value": 0.6445,
+        "value": 0.6442,
         "prev": 0.6523,
-        "chg_abs": -0.007837,
-        "chg_pct": -1.2013,
+        "chg_abs": -0.008086,
+        "chg_pct": -1.2395,
         "date": "2026-12-15",
         "target_date": "2026-12-15",
         "is_stale": false,
@@ -299,10 +299,10 @@
     },
     "volatility": {
       "vxn": {
-        "value": 32.17,
+        "value": 31.53,
         "prev": 31.72,
-        "chg_abs": 0.449999,
-        "chg_pct": 1.4187,
+        "chg_abs": -0.189999,
+        "chg_pct": -0.599,
         "date": "2026-12-15",
         "target_date": "2026-12-15",
         "is_stale": false,

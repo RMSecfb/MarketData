@@ -1,0 +1,169 @@
+{
+  "generated_at": "2026-12-16T23:17:36.086091+00:00",
+  "date": "2026-12-17",
+  "window_hours": 24,
+  "model": "openai/gpt-oss-120b",
+  "headline_count": 70,
+  "feeds": [
+    {
+      "name": "Google News 商業",
+      "ok": true,
+      "count": 53
+    },
+    {
+      "name": "Google News 國際",
+      "ok": true,
+      "count": 40
+    },
+    {
+      "name": "Google News 市場",
+      "ok": true,
+      "count": 100
+    },
+    {
+      "name": "Google News 亞洲",
+      "ok": true,
+      "count": 52
+    },
+    {
+      "name": "Google News 台灣財經",
+      "ok": true,
+      "count": 38
+    },
+    {
+      "name": "CNBC",
+      "ok": true,
+      "count": 30
+    },
+    {
+      "name": "BBC Business",
+      "ok": true,
+      "count": 17
+    }
+  ],
+  "status": "ok",
+  "note": "",
+  "items": [
+    {
+      "market": "fx",
+      "market_name": "匯市",
+      "title": "美聯儲鷹派預測推升美元創新高",
+      "summary": "美聯儲官員預測未來加息，美元因鷹派指引創新高，伴隨最新美國數據。",
+      "sources": [
+        {
+          "title": "Dollar scales new highs on hawkish Fed projections, fresh US data",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOc0QtWUEzQjI4WHdwRTVKTjliQjVQTktKeTdCbEZmeFlOY3JuVHZGcm56X2ptaThqX08tb2VRRVpjUlVHSEJuSnM4dlV5Q1Brc3ExRUFBRVZ4NGVEQ1JZM2dKNnpQUjdHYWVzWVhSaWxpaGFJNmZUMkhLQjhBTFF6cTlpY0xxNU14OGgxRHVSdDg3alN2a1o3N1ZyZU85ZWJvWlRr?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-16T20:36:57+00:00"
+        },
+        {
+          "title": "Top Fed official sees more tightening in 2027",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tT1ZlUmpGSE5ESEhZTG9VMGdSYkNMOEM4YWZmQWdTeU9GdjhxNEYxV1Q0aF9UdktOUHI0eXl0a25HblpWR2hmck1mUER4eGt2bGtJSk1XRWtJYjhCdXNOQm1RdTBxakZXQlJXYVM3RGZVWmdkVFE?oc=5",
+          "source": "Taipei Times",
+          "published": "2026-12-16T16:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "market": "fx",
+      "market_name": "匯市",
+      "title": "人民幣持續面臨美元兌換下行風險",
+      "summary": "OCBC分析指出，人民幣在短期內對美元仍有下行風險。",
+      "sources": [
+        {
+          "title": "Chinese Yuan faces continued near-term downside risks against US Dollar - OCBC",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxON1Y2MDhfaHhqYXVaZUV2QXhhd1BmQlZwMjc5eU5GaTlWeEtQMnNjVWpYdTB5aXNVc1VUaFFVdWpucEgtdUcxVUNMNk9VektLS1Z4Z0FXZFRJUldVaHJQa3lLTXU2SVNzdUFYUFJCVVZ4a2JsTmF3THZwQ25vQkkweUVuUmtsQUo0aU92c2V6QldKU2ZPZDJKYnlSeVVTQmJ1Tmg3MkdxYUVsbFVHcDBwRTJhV1FFdV90Y3p2NW94MnRYOXh3VFVFeXoxQVYxVHpi?oc=5",
+          "source": "www.tmgm.com",
+          "published": "2026-12-16T17:01:08+00:00"
+        },
+        {
+          "title": "Chinese Yuan: Near-term downside risks persist against US Dollar - OCBC",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNREVPQk16T0RFdW1HUTZ3ZE4wMjN0SHdCYmI2UFFqY3hPRm1WOFJVRGxiYktad0ZmTF9IblZ1dll6aTU0Q2pvRGQzTDVfcnNJaVdvQUhRSG5DVm1feTVleVE4ZjlkYUdzcGhHQVVoUlpLR0IwT21RRXpTQUdsX3ZRd050VVBhYTU4WURNX2lZOXoyUzdqM18xcjVMcTRKTHVnWFBkOTJrYlRoaWZHM29sXw?oc=5",
+          "source": "FXStreet",
+          "published": "2026-12-16T16:52:19+00:00"
+        }
+      ]
+    },
+    {
+      "market": "fx",
+      "market_name": "匯市",
+      "title": "台央行升息與否將於明日揭曉",
+      "summary": "專家指出，台灣央行是否升息將於明日公布，關鍵在兩大指標拉鋸。",
+      "sources": [
+        {
+          "title": "央行是否升息明揭曉 專家點出2關鍵拉鋸",
+          "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOTmo5STlTZi16THBGTUN2aVA2MGtCWjZtMERqdndaNE9ITjlsMy1xcEc5NEJSeVlwbGkxN2VUZ0FmQ3F4M2NsVENrSFU2SzZOLURGZGNWZFRGenZYaTRHUzVzQWpOdVNDanVnaDI5YXYtTHpkUW5LbE9hWnlQenN2QTZYVjExdHc0RlFkUnFoQmwzbDRJdENlX1dfVmpQNUxHTzBrNTItOUd2dnFMNG83TnhSXzBhUjhjWER0RXNEVS1iTUI0TDJQT3hNUDJjRGdMN2l4aC0wR3Y5WmNpejh2TnpVOFptUDJPb1Axd3c2TVpVSXpaUEltdGpMbHlKVlRmbUktbWpkUGI2dDBVWkJoTWZmNTcwRUhQRWpDVktzSWswQQ?oc=5",
+          "source": "Yahoo新聞",
+          "published": "2026-12-16T13:47:42+00:00"
+        }
+      ]
+    },
+    {
+      "market": "equity",
+      "market_name": "股市",
+      "title": "美銀與摩根協助美國晶圓廠融資",
+      "summary": "摩根大通與美國銀行將為美國晶圓廠提供融資，助推半導體投資。",
+      "sources": [
+        {
+          "title": "JPMorgan, Bank of America to help finance US chip plants, Nikkei reports",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcE1WZFZaeUgyZ2JqcE1qX0lzTWdRalFQbVNfdVVNNkxhdk90eWtIdXgxWkZ3akpOZ1ZFa0g1TlRfbjJxTzlvVzBzb1FjeW4xUjlwQ01OM19IQ0RlZjRjN0ZHalB4RzJQTTA5QUVYMllMa29NUGdHN1ZIWWlxS1doTjdGVThMel9RdUgyaHZWbnN0WVRWbFIyQWZQc19CVWhv?oc=5",
+          "source": "The Mighty 790 KFGO",
+          "published": "2026-12-16T18:25:38+00:00"
+        }
+      ]
+    },
+    {
+      "market": "equity",
+      "market_name": "股市",
+      "title": "北京擴大Nvidia晶片出口推升相關股價",
+      "summary": "北京公布擴大對Nvidia晶片出口，同時披露軍方曾尋求禁售晶片，提升相關股市表現。",
+      "sources": [
+        {
+          "title": "Stock Market Today, Dec. 16: Nvidia Rises After Beijing Readout on Expanded Chip Exports",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRlB5ejVkRE5SZE1NQVlTRmlBb1ZvUkJrMTFHNmdBdTJtb3lVTGt5MkZaa2w4LTZmMVNwRGNLenpua0VFX24zRFVhTlhtU2JMMjV3QXJ0VVY1ZmJVeGxLNDA0RHhmTmtpS1FGVDlJUDNzYzE1Q1RvWUdnaEhYR2hRMHFWMWZDSEhDNWxsek1KbkF3WV8zNjkxd2N6d3JaX3pTN1VrVzBUZThqc2I4M2dhMWZ4NldPcmNyemp3T0ZYRlpFelVzMnB0dU16S1UxTXlRR1F2XzRsVk0xNktuZkV3?oc=5",
+          "source": "The Motley Fool",
+          "published": "2026-12-16T22:10:26+00:00"
+        },
+        {
+          "title": "China’s military sought banned Nvidia chips for shadowy air base, records show",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWnNoVnlTQ3ZMU1VNTV9aQXBreG9NRVdSNlhMd1hWOFowaDZKUXdWM3BjX09NSEZSMlg2ZEtqUW9WODExYW1nbjEzQUVMcEw5MF9CN0N0QV9jTlhkb1BjbGNYamlLOVpzN1p6X2lYTUtlODVBaDJsTGxWOGdkaWt6NkRwb2pIcGN3cDhTajdxcVZNQm81bUlGSTVHQXlPb2dadXpMcFFsb3AxU2duVko3cHBnZGZvZzVKZG1QWDl3?oc=5",
+          "source": "The Washington Post",
+          "published": "2026-12-16T21:41:45+00:00"
+        }
+      ]
+    },
+    {
+      "market": "equity",
+      "market_name": "股市",
+      "title": "聯電追加近1400億資本支出擴產",
+      "summary": "聯電宣布追加約1400億新台幣資本支出，用於擴大先進製程產能。",
+      "sources": [
+        {
+          "title": "聯電大手筆擴產！追加近1400億元資本支出預算",
+          "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNa0ZicUFONk9acTNqVzhXVEJmYVdMMG5HaHdkTm9FR1RtcHNyNVA3TjdwdDRwSlNoMFhVUlJSVnRRVXVJZ05raVFtSXhwai1ZVEc5Zlg2TnVIYk84d1QzN2EwU0JQVFpCcVltMkZRTDRxdERVLUV1bE9MZUp0RDBiWVNiU1lHODVYZlYwbDd2M3lXaEFZbnc5SEVqWWp5U3lRbF84aDBtT01yaW00VndsR2JGM0ZNejdmMnFJQkV1U09FYXUyNVVkcXU0NGdLZElZUXFfcFVOMVNBN1daUEszX2dfN19RcUJaQ1kyRmUzSTUtRGFwTExPMlpUUG9KcjRaemxZRXhDRXBvTWFCM1Vad3F2S1pJS0lnZGZJbTB5Rm8wYlh5Vk0zYmtDZFdFNEtBaDMzb2ZhUi1jcTV1TWw4SzZiSWE?oc=5",
+          "source": "Yahoo股市",
+          "published": "2026-12-16T11:14:51+00:00"
+        }
+      ]
+    },
+    {
+      "market": "equity",
+      "market_name": "股市",
+      "title": "CTBC以311億全現金收購安泰銀",
+      "summary": "中國信託以約311億新台幣全現金收購安泰銀，提升金融版圖。",
+      "sources": [
+        {
+          "title": "CTBC to acquire EnTie in NT$31bn all-cash deal",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1zdVpNYzZ4eFNRMmxyZGJQNVN6OTgwRXJGTjdIQTBVWTVraC13ZFBHcGhhZ0kxV2xBbkpJUExRYmcyd2VDU1dMZ1ljdTd5MTdqMGZVM1Jsd1lBVkU2QU10bHZlMFVOYmpZR2c3WVAxeXkxY3BCcFE?oc=5",
+          "source": "Taipei Times",
+          "published": "2026-12-16T16:00:00+00:00"
+        }
+      ]
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2312,
+    "completion_tokens": 1703,
+    "total_tokens": 4015
+  }
+}

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T23:17:36.086091+00:00",
-  "date": "2026-12-17",
+  "generated_at": "2026-12-17T23:17:31.659775+00:00",
+  "date": "2026-12-18",
   "window_hours": 24,
   "model": "openai/gpt-oss-120b",
   "headline_count": 70,
@@ -13,7 +13,7 @@
     {
       "name": "Google News 國際",
       "ok": true,
-      "count": 40
+      "count": 41
     },
     {
       "name": "Google News 市場",
@@ -23,12 +23,12 @@
     {
       "name": "Google News 亞洲",
       "ok": true,
-      "count": 52
+      "count": 50
     },
     {
       "name": "Google News 台灣財經",
       "ok": true,
-      "count": 38
+      "count": 36
     },
     {
       "name": "CNBC",
@@ -38,132 +38,146 @@
     {
       "name": "BBC Business",
       "ok": true,
-      "count": 17
+      "count": 22
     }
   ],
   "status": "ok",
   "note": "",
   "items": [
     {
-      "market": "fx",
-      "market_name": "匯市",
-      "title": "美聯儲鷹派預測推升美元創新高",
-      "summary": "美聯儲官員預測未來加息，美元因鷹派指引創新高，伴隨最新美國數據。",
+      "market": "bond",
+      "market_name": "債市",
+      "title": "歐洲央行再度升息",
+      "summary": "歐洲央行本次將利率上調至新高，為今年第三次加息。",
       "sources": [
         {
-          "title": "Dollar scales new highs on hawkish Fed projections, fresh US data",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOc0QtWUEzQjI4WHdwRTVKTjliQjVQTktKeTdCbEZmeFlOY3JuVHZGcm56X2ptaThqX08tb2VRRVpjUlVHSEJuSnM4dlV5Q1Brc3ExRUFBRVZ4NGVEQ1JZM2dKNnpQUjdHYWVzWVhSaWxpaGFJNmZUMkhLQjhBTFF6cTlpY0xxNU14OGgxRHVSdDg3alN2a1o3N1ZyZU85ZWJvWlRr?oc=5",
+          "title": "European Central Bank Raises Rates for Third Time This Year",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMzNUbTJmMUtaVzJZdHlUS2tZUDQzUnByLVVJUm1lWUt1UnJMTWRWODgxTDJMc0syeEZJMmJHeTF1dnNCZTN0UG0tVF9CQloyakV6UE55elV3VDJEQlhJU3NxUXJzY1F0LVBxSnNudndSbXQyaVZPX0RiQUR5bEJTWG5GN2hKOExIenNPODZn?oc=5",
+          "source": "The New York Times",
+          "published": "2026-12-17T19:06:37+00:00"
+        }
+      ]
+    },
+    {
+      "market": "macro",
+      "market_name": "總經",
+      "title": "美國眾議院通過中國汽車禁令",
+      "summary": "美國眾議院投票通過限制中國汽車銷售的法案，將送交總統審核。",
+      "sources": [
+        {
+          "title": "US House votes to approve Chinese car ban, sends to Trump",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZFQ1X0lVM0hhQ196Y2xWVHlVbHNOdFByTTJ1YzY3Z0dUYUluaDlnLUxRcnZ1MmpYQmkxOWR5bVoxbmxsRHo5UEJibDJIS1ZGd2lxMkprVnNBek1SOTNPWEZQY1JKUU9TNjNQcGVtd09HZzcySEdrUlM4VFUtRnVnSWNoUGFSVkpKQW1zZUhCMzZQVVRNZGJGZ2NpTQ?oc=5",
           "source": "Reuters",
-          "published": "2026-12-16T20:36:57+00:00"
+          "published": "2026-12-17T21:45:31+00:00"
         },
         {
-          "title": "Top Fed official sees more tightening in 2027",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tT1ZlUmpGSE5ESEhZTG9VMGdSYkNMOEM4YWZmQWdTeU9GdjhxNEYxV1Q0aF9UdktOUHI0eXl0a25HblpWR2hmck1mUER4eGt2bGtJSk1XRWtJYjhCdXNOQm1RdTBxakZXQlJXYVM3RGZVWmdkVFE?oc=5",
-          "source": "Taipei Times",
-          "published": "2026-12-16T16:00:00+00:00"
+          "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
+          "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "published": "2026-12-17T16:30:26+00:00"
         }
       ]
     },
     {
       "market": "fx",
       "market_name": "匯市",
-      "title": "人民幣持續面臨美元兌換下行風險",
-      "summary": "OCBC分析指出，人民幣在短期內對美元仍有下行風險。",
+      "title": "日圓急升 市場預期央行干預",
+      "summary": "日圓在交易中大幅上漲，投資人預期日本央行可能介入以支撐匯率。",
       "sources": [
         {
-          "title": "Chinese Yuan faces continued near-term downside risks against US Dollar - OCBC",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxON1Y2MDhfaHhqYXVaZUV2QXhhd1BmQlZwMjc5eU5GaTlWeEtQMnNjVWpYdTB5aXNVc1VUaFFVdWpucEgtdUcxVUNMNk9VektLS1Z4Z0FXZFRJUldVaHJQa3lLTXU2SVNzdUFYUFJCVVZ4a2JsTmF3THZwQ25vQkkweUVuUmtsQUo0aU92c2V6QldKU2ZPZDJKYnlSeVVTQmJ1Tmg3MkdxYUVsbFVHcDBwRTJhV1FFdV90Y3p2NW94MnRYOXh3VFVFeXoxQVYxVHpi?oc=5",
-          "source": "www.tmgm.com",
-          "published": "2026-12-16T17:01:08+00:00"
-        },
-        {
-          "title": "Chinese Yuan: Near-term downside risks persist against US Dollar - OCBC",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNREVPQk16T0RFdW1HUTZ3ZE4wMjN0SHdCYmI2UFFqY3hPRm1WOFJVRGxiYktad0ZmTF9IblZ1dll6aTU0Q2pvRGQzTDVfcnNJaVdvQUhRSG5DVm1feTVleVE4ZjlkYUdzcGhHQVVoUlpLR0IwT21RRXpTQUdsX3ZRd050VVBhYTU4WURNX2lZOXoyUzdqM18xcjVMcTRKTHVnWFBkOTJrYlRoaWZHM29sXw?oc=5",
-          "source": "FXStreet",
-          "published": "2026-12-16T16:52:19+00:00"
+          "title": "Yen Jumps Ahead of BOJ as Traders Mull Intervention Risk",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVUhhWEM5RHpoNm5mSTVNMndUMFBnODlDQlh5MllRVmdoUmIwRHFvWkpkYjY1LTJkTENtN1BBcHRTRHVzLTN2bGNqMjB1ckVQYUo5M2J2eDhFN21mNmlXajJOTTBXWVFYTUQxV01LZjdpcWkwY0puWVdfazMtRXFHemlYYUVEcWI1cHRTdVREcmR4eTZLWGpocTI5Tm4zTUpBc1ZtLVI2OTFaUlk?oc=5",
+          "source": "Bloomberg.com",
+          "published": "2026-12-17T20:31:44+00:00"
         }
       ]
     },
     {
       "market": "fx",
       "market_name": "匯市",
-      "title": "台央行升息與否將於明日揭曉",
-      "summary": "專家指出，台灣央行是否升息將於明日公布，關鍵在兩大指標拉鋸。",
+      "title": "中國推動全球使用人民幣新措施",
+      "summary": "中國公布新措施，旨在促進人民幣在全球貿易與金融中的使用。",
       "sources": [
         {
-          "title": "央行是否升息明揭曉 專家點出2關鍵拉鋸",
-          "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOTmo5STlTZi16THBGTUN2aVA2MGtCWjZtMERqdndaNE9ITjlsMy1xcEc5NEJSeVlwbGkxN2VUZ0FmQ3F4M2NsVENrSFU2SzZOLURGZGNWZFRGenZYaTRHUzVzQWpOdVNDanVnaDI5YXYtTHpkUW5LbE9hWnlQenN2QTZYVjExdHc0RlFkUnFoQmwzbDRJdENlX1dfVmpQNUxHTzBrNTItOUd2dnFMNG83TnhSXzBhUjhjWER0RXNEVS1iTUI0TDJQT3hNUDJjRGdMN2l4aC0wR3Y5WmNpejh2TnpVOFptUDJPb1Axd3c2TVpVSXpaUEltdGpMbHlKVlRmbUktbWpkUGI2dDBVWkJoTWZmNTcwRUhQRWpDVktzSWswQQ?oc=5",
-          "source": "Yahoo新聞",
-          "published": "2026-12-16T13:47:42+00:00"
-        }
-      ]
-    },
-    {
-      "market": "equity",
-      "market_name": "股市",
-      "title": "美銀與摩根協助美國晶圓廠融資",
-      "summary": "摩根大通與美國銀行將為美國晶圓廠提供融資，助推半導體投資。",
-      "sources": [
-        {
-          "title": "JPMorgan, Bank of America to help finance US chip plants, Nikkei reports",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcE1WZFZaeUgyZ2JqcE1qX0lzTWdRalFQbVNfdVVNNkxhdk90eWtIdXgxWkZ3akpOZ1ZFa0g1TlRfbjJxTzlvVzBzb1FjeW4xUjlwQ01OM19IQ0RlZjRjN0ZHalB4RzJQTTA5QUVYMllMa29NUGdHN1ZIWWlxS1doTjdGVThMel9RdUgyaHZWbnN0WVRWbFIyQWZQc19CVWhv?oc=5",
-          "source": "The Mighty 790 KFGO",
-          "published": "2026-12-16T18:25:38+00:00"
-        }
-      ]
-    },
-    {
-      "market": "equity",
-      "market_name": "股市",
-      "title": "北京擴大Nvidia晶片出口推升相關股價",
-      "summary": "北京公布擴大對Nvidia晶片出口，同時披露軍方曾尋求禁售晶片，提升相關股市表現。",
-      "sources": [
-        {
-          "title": "Stock Market Today, Dec. 16: Nvidia Rises After Beijing Readout on Expanded Chip Exports",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRlB5ejVkRE5SZE1NQVlTRmlBb1ZvUkJrMTFHNmdBdTJtb3lVTGt5MkZaa2w4LTZmMVNwRGNLenpua0VFX24zRFVhTlhtU2JMMjV3QXJ0VVY1ZmJVeGxLNDA0RHhmTmtpS1FGVDlJUDNzYzE1Q1RvWUdnaEhYR2hRMHFWMWZDSEhDNWxsek1KbkF3WV8zNjkxd2N6d3JaX3pTN1VrVzBUZThqc2I4M2dhMWZ4NldPcmNyemp3T0ZYRlpFelVzMnB0dU16S1UxTXlRR1F2XzRsVk0xNktuZkV3?oc=5",
-          "source": "The Motley Fool",
-          "published": "2026-12-16T22:10:26+00:00"
+          "title": "Insight: Behind China's renewed push to turn geopolitical turmoil into yuan gains",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeGp4STNKSkVmNWU4M05ob1NPVmN0eW52U3JXSDhOZWNGRzh6VFBKX0VxMHRYVThaZnpMN0NKdkRKTTJMcmZpWDJsZTA5ZjRHTVA0Um5qNEZiRURVMUdkVUdNdDk5Z0F4ZUFKRkI0b0JXbWVHcGZ3cmtPaHp0ZTBaOFlvS0dfZHA3bEpZWmRYakZhWVQ3aFJTY25xMG5ZTC1CUlhpUzF5U3EyRTUxbXduQmdEak1QdDVhZHlRNmdB?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-17T23:13:08+00:00"
         },
         {
-          "title": "China’s military sought banned Nvidia chips for shadowy air base, records show",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWnNoVnlTQ3ZMU1VNTV9aQXBreG9NRVdSNlhMd1hWOFowaDZKUXdWM3BjX09NSEZSMlg2ZEtqUW9WODExYW1nbjEzQUVMcEw5MF9CN0N0QV9jTlhkb1BjbGNYamlLOVpzN1p6X2lYTUtlODVBaDJsTGxWOGdkaWt6NkRwb2pIcGN3cDhTajdxcVZNQm81bUlGSTVHQXlPb2dadXpMcFFsb3AxU2duVko3cHBnZGZvZzVKZG1QWDl3?oc=5",
-          "source": "The Washington Post",
-          "published": "2026-12-16T21:41:45+00:00"
+          "title": "Behind China’s renewed push to turn geopolitical turmoil into yuan gains",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTTR4WmhJSEoxUGhHemtPaXFuQ1gzQ2hCbDFfM3I0VXJaUnBtQklxSEg3R3hoSzIybmdkY0tlQmphMm45VTU3SThxRkhZbzlHWVRidzBwRVNBbHlMVlZPZ1hNMm1vZmVVSWNIOXYxMFV5NkVWWWpYSEZGdl9JWXJpMHBUbC0tRG5XQnRoMDA3NFd2ZkxxUUFmWnM1dElUb2Q1SGR5cG50R2FES25wa291RjBmTG1jczdnTlhFbTJHc0QwMFd4b0JXTUNHNk5RZU96N1E?oc=5",
+          "source": "Internazionale",
+          "published": "2026-12-17T23:04:50+00:00"
+        },
+        {
+          "title": "China's new measures to promote global yuan use",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVEpkcDA3UVB3LTdmSjhUZ0YyRkRRQmNzS2kxbG9MN294VEsxRkVHeDZXcGZsRVo5TjdrajZMd0VwWTlEM1VobU5SRzUwbEQxVjEwR3VhMTFUT2xrX2hmQ1JNUzRKbnZ3V0pKVGNTQ3dhYVpYUkItTTNhbFdKZFc1T2k1bDlGZ0JBS0RQMGxfRVN0ankxV0NXZDk5ekwyOU1zSkh3M0ViYTc2bUFManZ4TEpwenpkQlFhWFJR?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-17T23:04:45+00:00"
         }
       ]
     },
     {
-      "market": "equity",
-      "market_name": "股市",
-      "title": "聯電追加近1400億資本支出擴產",
-      "summary": "聯電宣布追加約1400億新台幣資本支出，用於擴大先進製程產能。",
+      "market": "macro",
+      "market_name": "總經",
+      "title": "伊朗襲擊多艘油輪 創單日最高",
+      "summary": "伊朗在單日內襲擊多艘油輪，為自戰爭開始以來最大規模。",
       "sources": [
         {
-          "title": "聯電大手筆擴產！追加近1400億元資本支出預算",
-          "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNa0ZicUFONk9acTNqVzhXVEJmYVdMMG5HaHdkTm9FR1RtcHNyNVA3TjdwdDRwSlNoMFhVUlJSVnRRVXVJZ05raVFtSXhwai1ZVEc5Zlg2TnVIYk84d1QzN2EwU0JQVFpCcVltMkZRTDRxdERVLUV1bE9MZUp0RDBiWVNiU1lHODVYZlYwbDd2M3lXaEFZbnc5SEVqWWp5U3lRbF84aDBtT01yaW00VndsR2JGM0ZNejdmMnFJQkV1U09FYXUyNVVkcXU0NGdLZElZUXFfcFVOMVNBN1daUEszX2dfN19RcUJaQ1kyRmUzSTUtRGFwTExPMlpUUG9KcjRaemxZRXhDRXBvTWFCM1Vad3F2S1pJS0lnZGZJbTB5Rm8wYlh5Vk0zYmtDZFdFNEtBaDMzb2ZhUi1jcTV1TWw4SzZiSWE?oc=5",
+          "title": "Iran attacks most tankers in single day since start of war",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa0hVd0YzNm91WW93Y3FrNFp5RFZ0LWdZQWkzazBxTFVoOHh6eWRnanAwSGRFanI4NlFpQkRQQzd4NTR6UjdqWjA1TGJSSXIwTHFyWlFPT2dVWExSc0ItblF5MUJTYjFKTHZsZHA4a0x1YUp1RnFJRjBMa3k2MzZGVUVKZ2NERUFvSnlVWlpaeDJBcWpHVzRCaGg5czJDMkU1WkHSAacBQVVfeXFMTi1GVktTS3NJY0hER1lLZm9SMXdqMGtGOFRPQnQ1MkpYeTF5RUZEUEFNeE9EMW85YjFKcEctVmRaZkxneTRpQ3REWkhUNFdNdnJwSWo0eUFXZzk3STdIN24tMlVHcVBrdzFmN2h4TU11MWp2TkZiRXdDcWZJMnlVaFVQZ29jTG84TGNMalFlMmlxdDFkMzhISHV3VFFGdjJkQi1sRXFSTkE?oc=5",
+          "source": "Al Jazeera",
+          "published": "2026-12-17T19:48:29+00:00"
+        }
+      ]
+    },
+    {
+      "market": "macro",
+      "market_name": "總經",
+      "title": "歐盟實施新俄羅斯制裁方案",
+      "summary": "歐盟通過新一輪針對俄羅斯的制裁，涵蓋運動員與加密貨幣領域。",
+      "sources": [
+        {
+          "title": "EU adopts new Russia sanctions package targeting athletes and crypto",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ0JrbDVzdkFma3N3Q3JrbE1aZlpYOEk1b3JMal9PVU5lTU9zYlRTMzZzR0pkV1lrNl9uVG82LTh3QTh0Q3VoV0Y1UXo4T19UOGJNYy12bS1pM09fUmdfTS1rM3R3WlU0dzBFV3Z6WWpfX1JpWlBJTERLZVB3TzZTdWFmUkUyNzVGM29oVWdTaFdXcHc?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-17T18:15:56+00:00"
+        }
+      ]
+    },
+    {
+      "market": "macro",
+      "market_name": "總經",
+      "title": "利率維持4% 投票僅差一票",
+      "summary": "利率維持在4%，投票結果僅以微弱差距通過，未排除二月再升的可能。",
+      "sources": [
+        {
+          "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
+          "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "published": "2026-12-17T15:34:08+00:00"
+        }
+      ]
+    },
+    {
+      "market": "macro",
+      "market_name": "總經",
+      "title": "台央行升息半碼 同步房市鬆綁",
+      "summary": "台灣央行宣布升息半碼，同時放寬房市相關限制。",
+      "sources": [
+        {
+          "title": "結束利率連10凍\"升息半碼\" 央行同步宣布房市鬆綁",
+          "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOSlFSLURPWmpxNVQzYzQycU82V1FmSHBNR0FONDJDQ3FBeDA0Um10NVN5ZXVvSHF4emNHM1phNkQ3U0R2aU5JX1dzbmY2N1NJbmZETW8tQ3A3U2ZuX0JZa1dnc0xLZTBCZUhKS0JibW5sQndhR0RwZ1FmRHd4TGgwR0dpRkpYQnlsSUdIRXBhVEx1el83N2dwQl9NZ1FxZURoeDdrOTNDNENXLXVJMGZiSzFhTWdhdGlvdzlDTGZBOEU2NURsVG02Tnl6dTkwckVSTGlNOTEza3Vlb0hhRzFDX2xSdHJnbkJzUXhZSllNNXVyd05rcjVJV3FEdmh0bVp1U0FvVEtSb19nMnBxRTB3TzV2cGJHMTFwdEpfUUpoaF9oZU9iZmNWNjMtUVVwbVdqVl9Iem94a2F5NVJfaVB5QVpMY2VlaWRjdk83YXhQRXI?oc=5",
           "source": "Yahoo股市",
-          "published": "2026-12-16T11:14:51+00:00"
-        }
-      ]
-    },
-    {
-      "market": "equity",
-      "market_name": "股市",
-      "title": "CTBC以311億全現金收購安泰銀",
-      "summary": "中國信託以約311億新台幣全現金收購安泰銀，提升金融版圖。",
-      "sources": [
-        {
-          "title": "CTBC to acquire EnTie in NT$31bn all-cash deal",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1zdVpNYzZ4eFNRMmxyZGJQNVN6OTgwRXJGTjdIQTBVWTVraC13ZFBHcGhhZ0kxV2xBbkpJUExRYmcyd2VDU1dMZ1ljdTd5MTdqMGZVM1Jsd1lBVkU2QU10bHZlMFVOYmpZR2c3WVAxeXkxY3BCcFE?oc=5",
-          "source": "Taipei Times",
-          "published": "2026-12-16T16:00:00+00:00"
+          "published": "2026-12-17T15:19:44+00:00"
         }
       ]
     }
   ],
   "usage": {
-    "prompt_tokens": 2312,
-    "completion_tokens": 1703,
-    "total_tokens": 4015
+    "prompt_tokens": 2331,
+    "completion_tokens": 2268,
+    "total_tokens": 4599
   }
 }

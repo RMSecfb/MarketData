@@ -1,0 +1,183 @@
+{
+  "generated_at": "2026-12-17T23:17:31.659775+00:00",
+  "date": "2026-12-18",
+  "window_hours": 24,
+  "model": "openai/gpt-oss-120b",
+  "headline_count": 70,
+  "feeds": [
+    {
+      "name": "Google News 商業",
+      "ok": true,
+      "count": 53
+    },
+    {
+      "name": "Google News 國際",
+      "ok": true,
+      "count": 41
+    },
+    {
+      "name": "Google News 市場",
+      "ok": true,
+      "count": 100
+    },
+    {
+      "name": "Google News 亞洲",
+      "ok": true,
+      "count": 50
+    },
+    {
+      "name": "Google News 台灣財經",
+      "ok": true,
+      "count": 36
+    },
+    {
+      "name": "CNBC",
+      "ok": true,
+      "count": 30
+    },
+    {
+      "name": "BBC Business",
+      "ok": true,
+      "count": 22
+    }
+  ],
+  "status": "ok",
+  "note": "",
+  "items": [
+    {
+      "market": "bond",
+      "market_name": "債市",
+      "title": "歐洲央行再度升息",
+      "summary": "歐洲央行本次將利率上調至新高，為今年第三次加息。",
+      "sources": [
+        {
+          "title": "European Central Bank Raises Rates for Third Time This Year",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMzNUbTJmMUtaVzJZdHlUS2tZUDQzUnByLVVJUm1lWUt1UnJMTWRWODgxTDJMc0syeEZJMmJHeTF1dnNCZTN0UG0tVF9CQloyakV6UE55elV3VDJEQlhJU3NxUXJzY1F0LVBxSnNudndSbXQyaVZPX0RiQUR5bEJTWG5GN2hKOExIenNPODZn?oc=5",
+          "source": "The New York Times",
+          "published": "2026-12-17T19:06:37+00:00"
+        }
+      ]
+    },
+    {
+      "market": "macro",
+      "market_name": "總經",
+      "title": "美國眾議院通過中國汽車禁令",
+      "summary": "美國眾議院投票通過限制中國汽車銷售的法案，將送交總統審核。",
+      "sources": [
+        {
+          "title": "US House votes to approve Chinese car ban, sends to Trump",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZFQ1X0lVM0hhQ196Y2xWVHlVbHNOdFByTTJ1YzY3Z0dUYUluaDlnLUxRcnZ1MmpYQmkxOWR5bVoxbmxsRHo5UEJibDJIS1ZGd2lxMkprVnNBek1SOTNPWEZQY1JKUU9TNjNQcGVtd09HZzcySEdrUlM4VFUtRnVnSWNoUGFSVkpKQW1zZUhCMzZQVVRNZGJGZ2NpTQ?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-17T21:45:31+00:00"
+        },
+        {
+          "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
+          "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "published": "2026-12-17T16:30:26+00:00"
+        }
+      ]
+    },
+    {
+      "market": "fx",
+      "market_name": "匯市",
+      "title": "日圓急升 市場預期央行干預",
+      "summary": "日圓在交易中大幅上漲，投資人預期日本央行可能介入以支撐匯率。",
+      "sources": [
+        {
+          "title": "Yen Jumps Ahead of BOJ as Traders Mull Intervention Risk",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVUhhWEM5RHpoNm5mSTVNMndUMFBnODlDQlh5MllRVmdoUmIwRHFvWkpkYjY1LTJkTENtN1BBcHRTRHVzLTN2bGNqMjB1ckVQYUo5M2J2eDhFN21mNmlXajJOTTBXWVFYTUQxV01LZjdpcWkwY0puWVdfazMtRXFHemlYYUVEcWI1cHRTdVREcmR4eTZLWGpocTI5Tm4zTUpBc1ZtLVI2OTFaUlk?oc=5",
+          "source": "Bloomberg.com",
+          "published": "2026-12-17T20:31:44+00:00"
+        }
+      ]
+    },
+    {
+      "market": "fx",
+      "market_name": "匯市",
+      "title": "中國推動全球使用人民幣新措施",
+      "summary": "中國公布新措施，旨在促進人民幣在全球貿易與金融中的使用。",
+      "sources": [
+        {
+          "title": "Insight: Behind China's renewed push to turn geopolitical turmoil into yuan gains",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeGp4STNKSkVmNWU4M05ob1NPVmN0eW52U3JXSDhOZWNGRzh6VFBKX0VxMHRYVThaZnpMN0NKdkRKTTJMcmZpWDJsZTA5ZjRHTVA0Um5qNEZiRURVMUdkVUdNdDk5Z0F4ZUFKRkI0b0JXbWVHcGZ3cmtPaHp0ZTBaOFlvS0dfZHA3bEpZWmRYakZhWVQ3aFJTY25xMG5ZTC1CUlhpUzF5U3EyRTUxbXduQmdEak1QdDVhZHlRNmdB?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-17T23:13:08+00:00"
+        },
+        {
+          "title": "Behind China’s renewed push to turn geopolitical turmoil into yuan gains",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTTR4WmhJSEoxUGhHemtPaXFuQ1gzQ2hCbDFfM3I0VXJaUnBtQklxSEg3R3hoSzIybmdkY0tlQmphMm45VTU3SThxRkhZbzlHWVRidzBwRVNBbHlMVlZPZ1hNMm1vZmVVSWNIOXYxMFV5NkVWWWpYSEZGdl9JWXJpMHBUbC0tRG5XQnRoMDA3NFd2ZkxxUUFmWnM1dElUb2Q1SGR5cG50R2FES25wa291RjBmTG1jczdnTlhFbTJHc0QwMFd4b0JXTUNHNk5RZU96N1E?oc=5",
+          "source": "Internazionale",
+          "published": "2026-12-17T23:04:50+00:00"
+        },
+        {
+          "title": "China's new measures to promote global yuan use",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVEpkcDA3UVB3LTdmSjhUZ0YyRkRRQmNzS2kxbG9MN294VEsxRkVHeDZXcGZsRVo5TjdrajZMd0VwWTlEM1VobU5SRzUwbEQxVjEwR3VhMTFUT2xrX2hmQ1JNUzRKbnZ3V0pKVGNTQ3dhYVpYUkItTTNhbFdKZFc1T2k1bDlGZ0JBS0RQMGxfRVN0ankxV0NXZDk5ekwyOU1zSkh3M0ViYTc2bUFManZ4TEpwenpkQlFhWFJR?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-17T23:04:45+00:00"
+        }
+      ]
+    },
+    {
+      "market": "macro",
+      "market_name": "總經",
+      "title": "伊朗襲擊多艘油輪 創單日最高",
+      "summary": "伊朗在單日內襲擊多艘油輪，為自戰爭開始以來最大規模。",
+      "sources": [
+        {
+          "title": "Iran attacks most tankers in single day since start of war",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa0hVd0YzNm91WW93Y3FrNFp5RFZ0LWdZQWkzazBxTFVoOHh6eWRnanAwSGRFanI4NlFpQkRQQzd4NTR6UjdqWjA1TGJSSXIwTHFyWlFPT2dVWExSc0ItblF5MUJTYjFKTHZsZHA4a0x1YUp1RnFJRjBMa3k2MzZGVUVKZ2NERUFvSnlVWlpaeDJBcWpHVzRCaGg5czJDMkU1WkHSAacBQVVfeXFMTi1GVktTS3NJY0hER1lLZm9SMXdqMGtGOFRPQnQ1MkpYeTF5RUZEUEFNeE9EMW85YjFKcEctVmRaZkxneTRpQ3REWkhUNFdNdnJwSWo0eUFXZzk3STdIN24tMlVHcVBrdzFmN2h4TU11MWp2TkZiRXdDcWZJMnlVaFVQZ29jTG84TGNMalFlMmlxdDFkMzhISHV3VFFGdjJkQi1sRXFSTkE?oc=5",
+          "source": "Al Jazeera",
+          "published": "2026-12-17T19:48:29+00:00"
+        }
+      ]
+    },
+    {
+      "market": "macro",
+      "market_name": "總經",
+      "title": "歐盟實施新俄羅斯制裁方案",
+      "summary": "歐盟通過新一輪針對俄羅斯的制裁，涵蓋運動員與加密貨幣領域。",
+      "sources": [
+        {
+          "title": "EU adopts new Russia sanctions package targeting athletes and crypto",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ0JrbDVzdkFma3N3Q3JrbE1aZlpYOEk1b3JMal9PVU5lTU9zYlRTMzZzR0pkV1lrNl9uVG82LTh3QTh0Q3VoV0Y1UXo4T19UOGJNYy12bS1pM09fUmdfTS1rM3R3WlU0dzBFV3Z6WWpfX1JpWlBJTERLZVB3TzZTdWFmUkUyNzVGM29oVWdTaFdXcHc?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-17T18:15:56+00:00"
+        }
+      ]
+    },
+    {
+      "market": "macro",
+      "market_name": "總經",
+      "title": "利率維持4% 投票僅差一票",
+      "summary": "利率維持在4%，投票結果僅以微弱差距通過，未排除二月再升的可能。",
+      "sources": [
+        {
+          "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
+          "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "published": "2026-12-17T15:34:08+00:00"
+        }
+      ]
+    },
+    {
+      "market": "macro",
+      "market_name": "總經",
+      "title": "台央行升息半碼 同步房市鬆綁",
+      "summary": "台灣央行宣布升息半碼，同時放寬房市相關限制。",
+      "sources": [
+        {
+          "title": "結束利率連10凍\"升息半碼\" 央行同步宣布房市鬆綁",
+          "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOSlFSLURPWmpxNVQzYzQycU82V1FmSHBNR0FONDJDQ3FBeDA0Um10NVN5ZXVvSHF4emNHM1phNkQ3U0R2aU5JX1dzbmY2N1NJbmZETW8tQ3A3U2ZuX0JZa1dnc0xLZTBCZUhKS0JibW5sQndhR0RwZ1FmRHd4TGgwR0dpRkpYQnlsSUdIRXBhVEx1el83N2dwQl9NZ1FxZURoeDdrOTNDNENXLXVJMGZiSzFhTWdhdGlvdzlDTGZBOEU2NURsVG02Tnl6dTkwckVSTGlNOTEza3Vlb0hhRzFDX2xSdHJnbkJzUXhZSllNNXVyd05rcjVJV3FEdmh0bVp1U0FvVEtSb19nMnBxRTB3TzV2cGJHMTFwdEpfUUpoaF9oZU9iZmNWNjMtUVVwbVdqVl9Iem94a2F5NVJfaVB5QVpMY2VlaWRjdk83YXhQRXI?oc=5",
+          "source": "Yahoo股市",
+          "published": "2026-12-17T15:19:44+00:00"
+        }
+      ]
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2331,
+    "completion_tokens": 2268,
+    "total_tokens": 4599
+  }
+}

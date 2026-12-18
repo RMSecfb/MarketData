@@ -1,0 +1,189 @@
+{
+  "generated_at": "2026-12-18T23:17:25.554963+00:00",
+  "date": "2026-12-19",
+  "window_hours": 24,
+  "model": "openai/gpt-oss-120b",
+  "headline_count": 70,
+  "feeds": [
+    {
+      "name": "Google News 商業",
+      "ok": true,
+      "count": 52
+    },
+    {
+      "name": "Google News 國際",
+      "ok": true,
+      "count": 43
+    },
+    {
+      "name": "Google News 市場",
+      "ok": true,
+      "count": 100
+    },
+    {
+      "name": "Google News 亞洲",
+      "ok": true,
+      "count": 29
+    },
+    {
+      "name": "Google News 台灣財經",
+      "ok": true,
+      "count": 41
+    },
+    {
+      "name": "CNBC",
+      "ok": true,
+      "count": 29
+    },
+    {
+      "name": "BBC Business",
+      "ok": true,
+      "count": 15
+    }
+  ],
+  "status": "ok",
+  "note": "",
+  "items": [
+    {
+      "market": "macro",
+      "market_name": "總經",
+      "title": "台灣升息0.5% 首度加息",
+      "summary": "台灣央行自2023以來首次加息0.5%，提升存款利率。",
+      "sources": [
+        {
+          "title": "Taiwan hikes rates for the first time since 2023",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVUpTLXZjUFlDV2ZpNjVSeUh5Nms1Wkp3b3YyRDhBUHBZVkhQVVJYM1UxM3dZNzhXeVRLSnEyYUpVRzZ3b19HQjdNbnI2RlgxZ2tGMDNJdEtBWVBmd0trZGp4VFNwaGdXUzR5LVFXbUltc3AybzE5UF90eDN5ZkhlZG5TMA?oc=5",
+          "source": "ing think",
+          "published": "2026-12-18T21:39:37+00:00"
+        },
+        {
+          "title": "Taiwan's Central Bank Raises Rates by Half a Point; Bank of Taiwan, First Bank, Taiwan Cooperative Bank and Land Bank of Taiwan to Raise Deposit Rates on Dec. 21",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PbFBPaTA1blFUMV9sbDUtUnM5eUFWcTFpdGdhUl9lbEprVnQ2QVd6Tm9QYWhvMy1fMmVzWi0wVlVNZWxhRWJVRmtZREhGV1dNXzNiMGlDc3cyZUQ0alp4YXJzQ2phSGpvSHgyYVM5dXVqY3VzSFE?oc=5",
+          "source": "BigGo Finance",
+          "published": "2026-12-18T16:35:00+00:00"
+        },
+        {
+          "title": "定存族有福了！公股銀跟進央行升息12／21起存款利率全面調升- 金融",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE80SUlDcnpiOS1WcVRqcXhKTEVVOUwycEFGSkJsc0xxV2l4emE5eFVVOE5tcC13czBvSllHOVVpNGc1dGN3UmtBcnYxRmMxSkJBRXhUeEFqdnY2ejAxa1VV?oc=5",
+          "source": "工商時報",
+          "published": "2026-12-18T12:04:00+00:00"
+        }
+      ]
+    },
+    {
+      "market": "macro",
+      "market_name": "總經",
+      "title": "日本再度升息結束多年加息",
+      "summary": "日本央行再次升息，結束自1989以來最頻繁的加息週期。",
+      "sources": [
+        {
+          "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+          "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "published": "2026-12-18T08:12:12+00:00"
+        },
+        {
+          "title": "Yen Pares Gains After BOJ Raises Rates With Two Dissents",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVExPdTlEU0FvUC1Iby1MMF9zVkk5NjhWMzZXOGdvTVhCV0NRa2tqSXI2R2p6ZS02WkUzVlczUGNlNEVGUlVKWnlqX1B5akt0Qy1lM0syeUwxRG1oNFJoQ1hFRmt5SWQ3VW1zY1dDZGlMaF9ZUnZrSTJUSFJaX0huWUJ5WVpyZWk2Sy10cjJyQ3ZkVkNXWnVQdWVNM0JaREFGQ21JYnBvUzlqSmM?oc=5",
+          "source": "Bloomberg.com",
+          "published": "2026-12-18T14:26:35+00:00"
+        }
+      ]
+    },
+    {
+      "market": "macro",
+      "market_name": "總經",
+      "title": "紐約聯儲Williams警示AI通膨",
+      "summary": "紐約聯儲行長Williams表示AI驅動的通膨可能需更高利率。",
+      "sources": [
+        {
+          "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+          "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+          "source": "CNBC",
+          "published": "2026-12-18T19:54:20+00:00"
+        }
+      ]
+    },
+    {
+      "market": "macro",
+      "market_name": "總經",
+      "title": "美商務部將多家公司列入黑名單",
+      "summary": "美國商務部新增數十家外國企業至黑名單，影響貿易與投資。",
+      "sources": [
+        {
+          "title": "Commerce Department adds dozens of foreign companies to blacklist",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTHlVY1NWSDFzelBjd3RtTmFJLWZkakdRUDJodXVxM2hpZlJDTi1DN0ZNaHlLRUdWZWN4dFhBUThydFJ6VmI0YTNBOUhBLVlaYnkyQk9XU2dBd2NnZ3RmT21uNmE2bnBwdmZmM0ZQN2tSeU1TWmhaVXFjd3hjaGVmaGNTRndFakRVSHJ0ajktbw?oc=5",
+          "source": "Axios",
+          "published": "2026-12-18T19:39:42+00:00"
+        },
+        {
+          "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+          "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
+          "source": "CNBC",
+          "published": "2026-12-18T21:38:05+00:00"
+        }
+      ]
+    },
+    {
+      "market": "macro",
+      "market_name": "總經",
+      "title": "伊朗油輪攻擊推油價上漲5%",
+      "summary": "伊朗油輪在霍爾木茲海峽外攻擊，致油價本週上漲逾5%。",
+      "sources": [
+        {
+          "title": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
+          "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+          "source": "CNBC",
+          "published": "2026-12-18T20:06:55+00:00"
+        }
+      ]
+    },
+    {
+      "market": "macro",
+      "market_name": "總經",
+      "title": "北約防長稱俄籌備攻擊北約",
+      "summary": "北約國防部長指出俄羅斯已開始籌備可能對北約的攻擊。",
+      "sources": [
+        {
+          "title": "A NATO Country's Defense Minister Says Moscow Has 'Begun Preparations For a Possible Attack Against NATO'",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZ3ZKSHhEY1NqU3JXOHVjUVJuVHFNel92Ymk2SHl4bDY0ZFZ5OE95ak9KRF9GVjlGV2xsRlBIX3B0SjFFZXZaR091V0RzMXBaU2wzOWd3Ny1CWEdpS3NuWG50a1Rmc0tLWkZFZy0xc2NJeGc2SXdsOXFBZkpxVUFMM3cyYmRJRkFXemhaUDVn?oc=5",
+          "source": "International Business Times",
+          "published": "2026-12-18T20:08:33+00:00"
+        }
+      ]
+    },
+    {
+      "market": "equity",
+      "market_name": "股市",
+      "title": "道瓊上漲600點創三日連紅",
+      "summary": "道瓊指數上漲600點，連續三天收盤上漲。",
+      "sources": [
+        {
+          "title": "Dow gains 600 points, Nasdaq rises almost 2% to cap three-day rebound: Live updates",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB4SmlPYVdCTWJ5WHN3RWdPcFNlOTdUTVlCNUp4RnQzc3M3eF9LbVJSWEYwYk94Und2SlZnSHdVMFlwVXVMWkVUeDViYmx0LXdTTDgwMjNBOXctOGtOYjl1eWRXUkx2TXltRUNpVDlZT3BsbVpYRzhZ?oc=5",
+          "source": "CNBC",
+          "published": "2026-12-18T21:27:00+00:00"
+        }
+      ]
+    },
+    {
+      "market": "equity",
+      "market_name": "股市",
+      "title": "美股創兩月最佳三日漲幅",
+      "summary": "美國股市連續三天上漲，創兩個月以來最佳表現。",
+      "sources": [
+        {
+          "title": "U.S. stocks rally to the finish of their best 3-day stretch since two Aprils ago",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQS1mSHhRS3lESmNHQWZiVGRnZ2JGT18yN1JTTkFoOWEzcHhzYUdnS2tDUjJCbEYzVklpb3lwUldzTkNuQXdRRnlwTDN1QVFIRG5scVJpRXVqSEoyUWZha3ROR3pHS0JkMV9hbEtDQXI0RDQ5QjBudVRYbkpOSGlOSkdmTWFFeEU0SjdTMXBFQWlOanF4WFpLQ3JxTlZhMlgzT1lTa0E1Um9JMWhaR3lWbFlva0s4Y2dYLTZVdlZvOWNGRXFkeHFBaDhBVnZwV05pUDUtYVhjQXBmaUU?oc=5",
+          "source": "Toledo Blade",
+          "published": "2026-12-18T22:45:45+00:00"
+        }
+      ]
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2298,
+    "completion_tokens": 2258,
+    "total_tokens": 4556
+  }
+}

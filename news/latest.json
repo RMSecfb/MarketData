@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T23:17:25.554963+00:00",
-  "date": "2026-12-19",
+  "generated_at": "2026-12-19T23:17:28.190526+00:00",
+  "date": "2026-12-20",
   "window_hours": 24,
   "model": "openai/gpt-oss-120b",
   "headline_count": 70,
@@ -8,37 +8,37 @@
     {
       "name": "Google News 商業",
       "ok": true,
-      "count": 52
+      "count": 34
     },
     {
       "name": "Google News 國際",
       "ok": true,
-      "count": 43
+      "count": 38
     },
     {
       "name": "Google News 市場",
       "ok": true,
-      "count": 100
+      "count": 99
     },
     {
       "name": "Google News 亞洲",
       "ok": true,
-      "count": 29
+      "count": 39
     },
     {
       "name": "Google News 台灣財經",
       "ok": true,
-      "count": 41
+      "count": 26
     },
     {
       "name": "CNBC",
       "ok": true,
-      "count": 29
+      "count": 10
     },
     {
       "name": "BBC Business",
       "ok": true,
-      "count": 15
+      "count": 5
     }
   ],
   "status": "ok",
@@ -47,143 +47,125 @@
     {
       "market": "macro",
       "market_name": "總經",
-      "title": "台灣升息0.5% 首度加息",
-      "summary": "台灣央行自2023以來首次加息0.5%，提升存款利率。",
+      "title": "日本央行升息至1.5%",
+      "summary": "日本銀行將政策利率上調至1.5%，影響債券與匯率。",
       "sources": [
         {
-          "title": "Taiwan hikes rates for the first time since 2023",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVUpTLXZjUFlDV2ZpNjVSeUh5Nms1Wkp3b3YyRDhBUHBZVkhQVVJYM1UxM3dZNzhXeVRLSnEyYUpVRzZ3b19HQjdNbnI2RlgxZ2tGMDNJdEtBWVBmd0trZGp4VFNwaGdXUzR5LVFXbUltc3AybzE5UF90eDN5ZkhlZG5TMA?oc=5",
-          "source": "ing think",
-          "published": "2026-12-18T21:39:37+00:00"
+          "title": "Bank of Japan rate hike: What $100 bought in yen on December 18 + Video",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONEFwZFpwTUxwSnlzVHVqRm9LU09hNEdIRHd3T29aMm1jcF9hODdkUmtqN0E4b0c3NktDdGkyMnJid2I4M3dmWEZ1dkk3VkNzS04yMUJPZTNYX25ZNlV4R2hUcnJGNWNBQ280ck8xQV9pNmdsRDVjWjZnamViOWRqQ01Mc1ZSdUpCQXZMYzI3VlViUktUa3dnek5tQ18xeW5qRVE?oc=5",
+          "source": "آسیانیوز ایران",
+          "published": "2026-12-19T18:44:25+00:00"
         },
         {
-          "title": "Taiwan's Central Bank Raises Rates by Half a Point; Bank of Taiwan, First Bank, Taiwan Cooperative Bank and Land Bank of Taiwan to Raise Deposit Rates on Dec. 21",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PbFBPaTA1blFUMV9sbDUtUnM5eUFWcTFpdGdhUl9lbEprVnQ2QVd6Tm9QYWhvMy1fMmVzWi0wVlVNZWxhRWJVRmtZREhGV1dNXzNiMGlDc3cyZUQ0alp4YXJzQ2phSGpvSHgyYVM5dXVqY3VzSFE?oc=5",
-          "source": "BigGo Finance",
-          "published": "2026-12-18T16:35:00+00:00"
-        },
+          "title": "BoJ Raises Rate to 1.50% | 19 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1lVUlkU3pSYzlaSFBmSWVTcjNldm9hMFhXMXRDd0hkTXliVHlqMGNrQzlGb1J3ZUVhQ3BvSXdVeFNHeDljdl8wMzMxYTNqWHdVM2V4S3YwSU0yc1Q1czdRYXNmWjF2cHZMV1NmSnR1TUtPQXI1MU8zcGZwRV8?oc=5",
+          "source": "www.tmgm.com",
+          "published": "2026-12-19T13:51:56+00:00"
+        }
+      ]
+    },
+    {
+      "market": "bond",
+      "market_name": "債市",
+      "title": "日企發行創紀錄1600億美元外幣債",
+      "summary": "日本企業發行創新高的1600億美元外幣債券，推高全球債市供給。",
+      "sources": [
         {
-          "title": "定存族有福了！公股銀跟進央行升息12／21起存款利率全面調升- 金融",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE80SUlDcnpiOS1WcVRqcXhKTEVVOUwycEFGSkJsc0xxV2l4emE5eFVVOE5tcC13czBvSllHOVVpNGc1dGN3UmtBcnYxRmMxSkJBRXhUeEFqdnY2ejAxa1VV?oc=5",
-          "source": "工商時報",
-          "published": "2026-12-18T12:04:00+00:00"
+          "title": "Japanese companies issue record $160bn in foreign-currency bonds",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNWVqSTdBNE9vNzBpcXJJVHBQcFA0aXJxR1JWLTM5Nng4c2t5dHJ1YzI5NDRzQ0FweGFJWHF1WmpNdk9oaEd6MVE0blFYbTRCMFM0TklyTzF3a2toOEFqbTc0dEktYUxYc0laajFkaEtORHpCRWZwTmZYQ0dZSlRKTjFBUVlRV2JnTkNhSk1HWmV2VG02TTV2d1dJNE5DYWRjbHpJZWs2NA?oc=5",
+          "source": "Nikkei Asia",
+          "published": "2026-12-19T15:09:00+00:00"
         }
       ]
     },
     {
       "market": "macro",
       "market_name": "總經",
-      "title": "日本再度升息結束多年加息",
-      "summary": "日本央行再次升息，結束自1989以來最頻繁的加息週期。",
+      "title": "菲律賓央行再度升息",
+      "summary": "菲律賓央行本年第五次加息，提振本幣並影響新興市場資金流。",
       "sources": [
         {
-          "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-          "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "published": "2026-12-18T08:12:12+00:00"
-        },
-        {
-          "title": "Yen Pares Gains After BOJ Raises Rates With Two Dissents",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVExPdTlEU0FvUC1Iby1MMF9zVkk5NjhWMzZXOGdvTVhCV0NRa2tqSXI2R2p6ZS02WkUzVlczUGNlNEVGUlVKWnlqX1B5akt0Qy1lM0syeUwxRG1oNFJoQ1hFRmt5SWQ3VW1zY1dDZGlMaF9ZUnZrSTJUSFJaX0huWUJ5WVpyZWk2Sy10cjJyQ3ZkVkNXWnVQdWVNM0JaREFGQ21JYnBvUzlqSmM?oc=5",
-          "source": "Bloomberg.com",
-          "published": "2026-12-18T14:26:35+00:00"
+          "title": "Philippine Central Bank Raises Rates for Fifth Time This Year",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNmZzc3RxLV8tVVk1OFZQcFNPcWhnbXNmcFVQZ1JKaVVxbEZMSFEyWTlfWTBSTHhsQmJ3ZXZQanFtbWxOaUZoZFp1REM3OWh6Znhka0hYYVlIdzNHeWROYm1rWHRnaHVpd29CRjNPS2tzQk10V3ZSbVk0d045TjlqMElWTTRVU1ZaNXlMV09UUDF4RWxSX25oQlZkOWhKSjdsWnRDdkNZSmFROFo2S3IyVlctZXBENUU?oc=5",
+          "source": "WSJ",
+          "published": "2026-12-19T19:58:03+00:00"
         }
       ]
     },
     {
       "market": "macro",
       "market_name": "總經",
-      "title": "紐約聯儲Williams警示AI通膨",
-      "summary": "紐約聯儲行長Williams表示AI驅動的通膨可能需更高利率。",
+      "title": "伊朗擴大霍爾木茲海戰",
+      "summary": "伊朗將海上衝突擴及霍爾木茲海峽，可能推高油價與相關貨幣波動。",
       "sources": [
         {
-          "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-          "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-          "source": "CNBC",
-          "published": "2026-12-18T19:54:20+00:00"
+          "title": "Iran widens maritime war beyond Strait of Hormuz, targeting ships at anchor",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQVVjUzNMajJNVk82NDdoVXRYNWlvRDJORGNHMzhMXzNjYnJ0VHF3dmlCWE5yekM3MjFLaTRzUm0zNkpkOWFyNnNxVllHZGNkallzem40NmNIMTgxYXlYcG1GN2F6aUtid01UT055akg1ajJCcUVLRUdobC16LW9yekxFSXFPRUVkQkxDRG9vNk1tc3c2aUUxeUl4VmxqcVhwNXc?oc=5",
+          "source": "New York Post",
+          "published": "2026-12-19T16:56:00+00:00"
         }
       ]
     },
     {
       "market": "macro",
       "market_name": "總經",
-      "title": "美商務部將多家公司列入黑名單",
-      "summary": "美國商務部新增數十家外國企業至黑名單，影響貿易與投資。",
+      "title": "法國聖誕節抗議升級",
+      "summary": "法國聖誕期間大規模反政府抗議，提升歐洲政治風險。",
       "sources": [
         {
-          "title": "Commerce Department adds dozens of foreign companies to blacklist",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTHlVY1NWSDFzelBjd3RtTmFJLWZkakdRUDJodXVxM2hpZlJDTi1DN0ZNaHlLRUdWZWN4dFhBUThydFJ6VmI0YTNBOUhBLVlaYnkyQk9XU2dBd2NnZ3RmT21uNmE2bnBwdmZmM0ZQN2tSeU1TWmhaVXFjd3hjaGVmaGNTRndFakRVSHJ0ajktbw?oc=5",
-          "source": "Axios",
-          "published": "2026-12-18T19:39:42+00:00"
-        },
-        {
-          "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
-          "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
-          "source": "CNBC",
-          "published": "2026-12-18T21:38:05+00:00"
+          "title": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ01Rd05qV2Z0b2hmd2ZzMUdTX284STJVTzBGRmhkTFhSMmR1ekJELUozS1VhdC1pZzFvQmJxR2JNY2ZiWGczVTE5a2lpM0cxWlJaOTc2LUFrd0YzNnpZUmdydVlmY2Y5b0xHMkNHeHJUUEprSm52SE9WZ1ZYU180TlJjYnVlcEpDN0ZPemZ0U1dGOFBOTnpLOW01azBIVkhxLXhsRjN2R0N4Z0dkSE9rb2RXMEVRSWVSN1lLaGlHYw?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-19T19:26:20+00:00"
         }
       ]
     },
     {
-      "market": "macro",
-      "market_name": "總經",
-      "title": "伊朗油輪攻擊推油價上漲5%",
-      "summary": "伊朗油輪在霍爾木茲海峽外攻擊，致油價本週上漲逾5%。",
+      "market": "bond",
+      "market_name": "債市",
+      "title": "債務減免申請創2014以來新高",
+      "summary": "受股市下跌影響，杠桿投資者債務減免申請達最高水平。",
       "sources": [
         {
-          "title": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
-          "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
-          "source": "CNBC",
-          "published": "2026-12-18T20:06:55+00:00"
-        }
-      ]
-    },
-    {
-      "market": "macro",
-      "market_name": "總經",
-      "title": "北約防長稱俄籌備攻擊北約",
-      "summary": "北約國防部長指出俄羅斯已開始籌備可能對北約的攻擊。",
-      "sources": [
-        {
-          "title": "A NATO Country's Defense Minister Says Moscow Has 'Begun Preparations For a Possible Attack Against NATO'",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZ3ZKSHhEY1NqU3JXOHVjUVJuVHFNel92Ymk2SHl4bDY0ZFZ5OE95ak9KRF9GVjlGV2xsRlBIX3B0SjFFZXZaR091V0RzMXBaU2wzOWd3Ny1CWEdpS3NuWG50a1Rmc0tLWkZFZy0xc2NJeGc2SXdsOXFBZkpxVUFMM3cyYmRJRkFXemhaUDVn?oc=5",
-          "source": "International Business Times",
-          "published": "2026-12-18T20:08:33+00:00"
+          "title": "Debt relief filings hit highest level since 2014 as leveraged investors get burned by fading stock market",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVk1aMVdERk41ZkZPb3g5NjVlZFVremZ1ODVPWVZIRW5UWHlXdThHNTBZQW1aSVZrbkhnek9GeWtqRHRya2oyUVkwbmd0czRFeE52OGJQNTNFYXFHc3A5NE80V1RKQVRsbVg5UGJjQUt0MDRxdFVWUTRuQmhOdVZVUTJNblAtd0otVGxxLXVHOVpBSFc2WkY4OWg0UjJJcXhtSzkzSm1pb1FCTm0wUW5fdXFWYTUwMjkycHI5YXdWcEt3WGZhZEY3N2tETWhTQV9pSklDdmpCX0pXdFZnLU1MYlhTZjN4OGlIODlCaDFnYw?oc=5",
+          "source": "Korea JoongAng Daily",
+          "published": "2026-12-19T22:01:21+00:00"
         }
       ]
     },
     {
       "market": "equity",
       "market_name": "股市",
-      "title": "道瓊上漲600點創三日連紅",
-      "summary": "道瓊指數上漲600點，連續三天收盤上漲。",
+      "title": "Nvidia董事會諮詢美國安全官員",
+      "summary": "Nvidia在黃仁勳回國前與美國國安官員會面，影響美股科技股情緒。",
       "sources": [
         {
-          "title": "Dow gains 600 points, Nasdaq rises almost 2% to cap three-day rebound: Live updates",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB4SmlPYVdCTWJ5WHN3RWdPcFNlOTdUTVlCNUp4RnQzc3M3eF9LbVJSWEYwYk94Und2SlZnSHdVMFlwVXVMWkVUeDViYmx0LXdTTDgwMjNBOXctOGtOYjl1eWRXUkx2TXltRUNpVDlZT3BsbVpYRzhZ?oc=5",
-          "source": "CNBC",
-          "published": "2026-12-18T21:27:00+00:00"
+          "title": "Nvidia board consulted US national security officials before Huang's return",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ2J2X3lSUzFUUGRYT1d5U1ZuTGx1YjJEMWJvV3VqNThaYzloZ0pEbUVUV2dndDdodUVqQnlRZXJhTzB1TWZuTnU0bTg3ZWlKZVBmTzRlUzE5c1l4dXFLWHJ2cmh4ZDdDSktWR0dFMVFCeHpVN3NHMmM4TVluVzA4QnMtSC1MUjJhUVFJdEo3WWM3bnZGY1NGUDNrTUUwWll3WjF5WWJab0w2bWJDX2VRYzVWQXg5VU84VDdqUFJpNA?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-19T15:58:27+00:00"
         }
       ]
     },
     {
       "market": "equity",
       "market_name": "股市",
-      "title": "美股創兩月最佳三日漲幅",
-      "summary": "美國股市連續三天上漲，創兩個月以來最佳表現。",
+      "title": "日本公布4100億美元防衛計畫",
+      "summary": "日本宣布4100億美元防衛預算，提升相關產業股價與政府支出預期。",
       "sources": [
         {
-          "title": "U.S. stocks rally to the finish of their best 3-day stretch since two Aprils ago",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQS1mSHhRS3lESmNHQWZiVGRnZ2JGT18yN1JTTkFoOWEzcHhzYUdnS2tDUjJCbEYzVklpb3lwUldzTkNuQXdRRnlwTDN1QVFIRG5scVJpRXVqSEoyUWZha3ROR3pHS0JkMV9hbEtDQXI0RDQ5QjBudVRYbkpOSGlOSkdmTWFFeEU0SjdTMXBFQWlOanF4WFpLQ3JxTlZhMlgzT1lTa0E1Um9JMWhaR3lWbFlva0s4Y2dYLTZVdlZvOWNGRXFkeHFBaDhBVnZwV05pUDUtYVhjQXBmaUU?oc=5",
-          "source": "Toledo Blade",
-          "published": "2026-12-18T22:45:45+00:00"
+          "title": "Japan unveils 410 billion dollar defense plan and 80000 drones for long war",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcVdmeElXNk1mN1l6RU1EY19xREZoaXNNeVNWSjBYZzFKT2JVdmp2STNKa0hnTG1mWnM0VUdfRmRfc1djdHFsbEMzZjc1VE5VbFpGdUxkTGZIZjFLWU5ST2lpMkk4U2dqcnFDbVlyOHNLX2FOSnJFaEloUG1FeHoxaWlWUHdwbHNkZDlzX2NEYXdUSFUwckhweU1hM2IzbDV0MERlR0dQNEYxTmZvYjhQY2Z1ZkpCV1NEOVVN0gHAAUFVX3lxTE1sSnRyRWt4YnNsT29Dam1TdU9zVk9zaEdVbVdSTVpTYVhkZzM5ang5OVdiVWRxSzI2YXVMcmp4N3FWWmNqZW1wUkctcjZ1ZDNYSENtMlNBVU05SEMwdWw3dFpUZTJWVjU2R2x1U0hZWDUtdnhtSFZlWkdTajlkdGhWN0NaMEFmUXA1dGlfWTNoeDd3SzN0Mm5ic0VNUG5xSDRuUnNFajNUb2hlZ2pSTDFOY1BVSjJNOFk4WnoyRHpDdg?oc=5",
+          "source": "Zoom News",
+          "published": "2026-12-19T12:40:17+00:00"
         }
       ]
     }
   ],
   "usage": {
-    "prompt_tokens": 2298,
-    "completion_tokens": 2258,
-    "total_tokens": 4556
+    "prompt_tokens": 2393,
+    "completion_tokens": 2022,
+    "total_tokens": 4415
   }
 }

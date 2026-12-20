@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T23:17:28.190526+00:00",
-  "date": "2026-12-20",
+  "generated_at": "2026-12-20T23:17:27.024386+00:00",
+  "date": "2026-12-21",
   "window_hours": 24,
   "model": "openai/gpt-oss-120b",
   "headline_count": 70,
@@ -8,12 +8,12 @@
     {
       "name": "Google News 商業",
       "ok": true,
-      "count": 34
+      "count": 45
     },
     {
       "name": "Google News 國際",
       "ok": true,
-      "count": 38
+      "count": 48
     },
     {
       "name": "Google News 市場",
@@ -23,149 +23,185 @@
     {
       "name": "Google News 亞洲",
       "ok": true,
-      "count": 39
+      "count": 49
     },
     {
       "name": "Google News 台灣財經",
       "ok": true,
-      "count": 26
+      "count": 48
     },
     {
       "name": "CNBC",
       "ok": true,
-      "count": 10
+      "count": 15
     },
     {
       "name": "BBC Business",
       "ok": true,
-      "count": 5
+      "count": 4
     }
   ],
   "status": "ok",
   "note": "",
   "items": [
     {
-      "market": "macro",
-      "market_name": "總經",
-      "title": "日本央行升息至1.5%",
-      "summary": "日本銀行將政策利率上調至1.5%，影響債券與匯率。",
+      "market": "fx",
+      "market_name": "匯市",
+      "title": "日本央行升息後日圓未升，介入未持續",
+      "summary": "日本央行升息後，日圓未見明顯升值，且出現干預訊號，美元兌日圓可能測試162。",
       "sources": [
         {
-          "title": "Bank of Japan rate hike: What $100 bought in yen on December 18 + Video",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONEFwZFpwTUxwSnlzVHVqRm9LU09hNEdIRHd3T29aMm1jcF9hODdkUmtqN0E4b0c3NktDdGkyMnJid2I4M3dmWEZ1dkk3VkNzS04yMUJPZTNYX25ZNlV4R2hUcnJGNWNBQ280ck8xQV9pNmdsRDVjWjZnamViOWRqQ01Mc1ZSdUpCQXZMYzI3VlViUktUa3dnek5tQ18xeW5qRVE?oc=5",
-          "source": "آسیانیوز ایران",
-          "published": "2026-12-19T18:44:25+00:00"
+          "title": "Even After BOJ Rate Hike, Yen Buying Fails to Sustain; Dollar-Yen Poised to Retest 162, With U.S. Monetary Policy and Intervention Watch in Focus",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBjQmVJZEViSnd2cjc4aktfNzN0UkthbXZ0SmdySmNvMGFGeGhmRkgzb3JQZXZJUktjbUFXZ1lTZUlvMVlzZ1AtWXhWdnpxNmRoTUdEVlo2UFlpMkNvbWVpZ3hXRDB2TXR2eXc5RU1WYkFETFUzd0E?oc=5",
+          "source": "BigGo Finance",
+          "published": "2026-12-20T23:05:00+00:00"
         },
         {
-          "title": "BoJ Raises Rate to 1.50% | 19 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1lVUlkU3pSYzlaSFBmSWVTcjNldm9hMFhXMXRDd0hkTXliVHlqMGNrQzlGb1J3ZUVhQ3BvSXdVeFNHeDljdl8wMzMxYTNqWHdVM2V4S3YwSU0yc1Q1czdRYXNmWjF2cHZMV1NmSnR1TUtPQXI1MU8zcGZwRV8?oc=5",
-          "source": "www.tmgm.com",
-          "published": "2026-12-19T13:51:56+00:00"
-        }
-      ]
-    },
-    {
-      "market": "bond",
-      "market_name": "債市",
-      "title": "日企發行創紀錄1600億美元外幣債",
-      "summary": "日本企業發行創新高的1600億美元外幣債券，推高全球債市供給。",
-      "sources": [
+          "title": "Nikkei 225 Surges to 59,765.96 as SoftBank Jumps 11% and Chip Stocks Rally Ahead of the Bank of Japan Decision",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWEVhQ3lxZFF6OHhSZVJCRmx3ZVlJY2xfY1daRXRUWVNybU84MHZ6RkVvSlRfX2lhSUhZSWpyS2piYldJZjRQZF9BVDFaZkMyRkNsQXRpbldQRHU3dGpmM1lqTXFNVGdXdVEwX3ZDSnliNUpkaHpXZmNDc0FlSWd3SEhMR1RLYlVqVGlablU1QU1EZURrcVN4RDEtdVRPeEFRR3JJRjdFcGRianR5Sk9DQzZwSTVuZGZQRl9MSUk2MFd1X2pZNlROMFU1OGhFZlAzVjZ2cXd2NHlkRVl0b0N0R19aTQ?oc=5",
+          "source": "BBN Times",
+          "published": "2026-12-20T20:50:53+00:00"
+        },
         {
-          "title": "Japanese companies issue record $160bn in foreign-currency bonds",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNWVqSTdBNE9vNzBpcXJJVHBQcFA0aXJxR1JWLTM5Nng4c2t5dHJ1YzI5NDRzQ0FweGFJWHF1WmpNdk9oaEd6MVE0blFYbTRCMFM0TklyTzF3a2toOEFqbTc0dEktYUxYc0laajFkaEtORHpCRWZwTmZYQ0dZSlRKTjFBUVlRV2JnTkNhSk1HWmV2VG02TTV2d1dJNE5DYWRjbHpJZWs2NA?oc=5",
+          "title": "Japan's yen intervention makes 'Mrs. Watanabe' an unlikely winner",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNlk5YklzTFFSODRxU3FGZ1lia3pNMlF6emFscjAyUkhTR1p4eW8yVDFvSE83aUZLRlJ2WWxRUk5yUTd0cnp6ZXNFZS1wU21GWExLS29WY2F1cmVPQUpkckZLbHNGemtpNktHVEdvamdsbjFKYkIzcngzZWRUSURYVXdSMHpROFpXODhWRDJTUHh5RnZKUXFRSWV1aHQycmE1S05HZ0F0eTM3Wi1oNU5aOVllcmhsOWRv?oc=5",
           "source": "Nikkei Asia",
-          "published": "2026-12-19T15:09:00+00:00"
+          "published": "2026-12-20T21:00:00+00:00"
         }
       ]
     },
     {
       "market": "macro",
       "market_name": "總經",
-      "title": "菲律賓央行再度升息",
-      "summary": "菲律賓央行本年第五次加息，提振本幣並影響新興市場資金流。",
+      "title": "美聯儲加息與PCE通膨測試",
+      "summary": "美國、歐洲與日本同步升息，市場關注下週PCE通膨數據以判斷利率走向。",
       "sources": [
         {
-          "title": "Philippine Central Bank Raises Rates for Fifth Time This Year",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNmZzc3RxLV8tVVk1OFZQcFNPcWhnbXNmcFVQZ1JKaVVxbEZMSFEyWTlfWTBSTHhsQmJ3ZXZQanFtbWxOaUZoZFp1REM3OWh6Znhka0hYYVlIdzNHeWROYm1rWHRnaHVpd29CRjNPS2tzQk10V3ZSbVk0d045TjlqMElWTTRVU1ZaNXlMV09UUDF4RWxSX25oQlZkOWhKSjdsWnRDdkNZSmFROFo2S3IyVlctZXBENUU?oc=5",
-          "source": "WSJ",
-          "published": "2026-12-19T19:58:03+00:00"
+          "title": "U.S., Japan and Europe Hike Rates, Testing Global Stocks Early Next Year",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKVGIzcFBldkFkYlZlVlUzVnd6Zy1ZamRSTW8wYWl6bmZLb2lvLVgtcE5aeGRwZGw1dVh1eEl3Z21XX3JYc01pMUZIMUpMMVUzY2lQZzlzNHI?oc=5",
+          "source": "파이낸셜뉴스",
+          "published": "2026-12-20T21:38:23+00:00"
+        },
+        {
+          "title": "AI Funding Jitters and a Tightening Fed: Is Wall Street's 2027 Stock Market Optimism Overheated?",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kbDFkdjNkdnU2UnczdmxYSUtwb2JtSDMwSUJReFhBb1dzTFRVODZ2djNMSy1JM2g4WTdLcG1Rby1rNHlYUmdSWXJmWF85RkJhRUZySy1vMWRDV0did0N4SDdZbzVvb05ITklEX05SbVB1alZyTWc?oc=5",
+          "source": "BigGo Finance",
+          "published": "2026-12-20T22:05:00+00:00"
+        },
+        {
+          "title": "The Week Ahead: PCE Inflation Test Follows Stock Market Rebound",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbkg2QmdSdkxOR3N3Tm5FLTRsT1FpdUd2dlgtQU85U3BQSXdLMXpLOVlPSUdvTVdsWGF2aFBFRUg4T19jWmtEZ3g3SXllYk5hNGhIREVaY2VGb1phdlU2Qm9hU3l3MnNKdi1seVVzSnQ0Y1psWDdsTW4xRlpKTk5sVUVwNkl5d1hwSHBDYVBpcVFnanJRQkxsSzBCOE9SWmVkbVluMlFnV3JZZks3Q3NCSGpVSQ?oc=5",
+          "source": "FXEmpire",
+          "published": "2026-12-20T22:24:29+00:00"
         }
       ]
     },
     {
       "market": "macro",
       "market_name": "總經",
-      "title": "伊朗擴大霍爾木茲海戰",
-      "summary": "伊朗將海上衝突擴及霍爾木茲海峽，可能推高油價與相關貨幣波動。",
+      "title": "歐洲央行升息後歐元回落",
+      "summary": "歐洲央行升息未能持續推升歐元，EUR/USD跌回1.0691，美元因美債收益上升受惠。",
       "sources": [
         {
-          "title": "Iran widens maritime war beyond Strait of Hormuz, targeting ships at anchor",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQVVjUzNMajJNVk82NDdoVXRYNWlvRDJORGNHMzhMXzNjYnJ0VHF3dmlCWE5yekM3MjFLaTRzUm0zNkpkOWFyNnNxVllHZGNkallzem40NmNIMTgxYXlYcG1GN2F6aUtid01UT055akg1ajJCcUVLRUdobC16LW9yekxFSXFPRUVkQkxDRG9vNk1tc3c2aUUxeUl4VmxqcVhwNXc?oc=5",
-          "source": "New York Post",
-          "published": "2026-12-19T16:56:00+00:00"
+          "title": "ECB Rate Hike Fails to Sustain Euro Buying; EUR/USD Falls Back to 1.0691 as Rising US Yields Weigh",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uOXhvQXRuREFGQmhrbTFJYlkxMlBZcTNGVzZOam9uQWJsS1k3TGE1am1Dc01lRjBpS1J1Q3Jfc1lSUGpPSTlXa1l5bm1iTTRCWHJvb3hLWnc5NUk3R3l0cG82OGdLV19iNVZ3VmtYMHRMQ2FBOFE?oc=5",
+          "source": "BigGo Finance",
+          "published": "2026-12-20T20:39:46+00:00"
+        },
+        {
+          "title": "Dollar slips from 21-month high as tech rally steadies markets before ECB, BoE decisions",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8wSktkUWlZTXpzQjhEeDV3ZDNudVdiTElmMkRuTU9kN0trQmNGTXJYeEhVclZIUXRRT0NSLXpjX2hvQll5UEx4WjBIVFRhWnFQV1pVUk5YOGVVSkRpdGJPUmxySTFwdFBMOEQ4c0tyMXl2Mm9zVFE?oc=5",
+          "source": "BigGo Finance",
+          "published": "2026-12-20T18:08:17+00:00"
         }
       ]
     },
     {
       "market": "macro",
       "market_name": "總經",
-      "title": "法國聖誕節抗議升級",
-      "summary": "法國聖誕期間大規模反政府抗議，提升歐洲政治風險。",
+      "title": "中國加大財政刺激，人民幣企穩",
+      "summary": "中國示意2027年加大財政支出，同時人民幣保持穩定，面臨近六個月最差週表現。",
       "sources": [
         {
-          "title": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ01Rd05qV2Z0b2hmd2ZzMUdTX284STJVTzBGRmhkTFhSMmR1ekJELUozS1VhdC1pZzFvQmJxR2JNY2ZiWGczVTE5a2lpM0cxWlJaOTc2LUFrd0YzNnpZUmdydVlmY2Y5b0xHMkNHeHJUUEprSm52SE9WZ1ZYU180TlJjYnVlcEpDN0ZPemZ0U1dGOFBOTnpLOW01azBIVkhxLXhsRjN2R0N4Z0dkSE9rb2RXMEVRSWVSN1lLaGlHYw?oc=5",
-          "source": "Reuters",
-          "published": "2026-12-19T19:26:20+00:00"
+          "title": "China signals bigger fiscal push for 2027 and gives a nod to a gradually stronger yuan",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZEt6eC1CVExLcldKZkE1eWtIeEZkRlZFb21ocUtFcUtncVJ6T0c5N2VCYi1BemNBMzFLSXZCcUVnM3k5WkdtNF8yaUFIY1NmV2JLanVFSzBpRVdHc1dHZUwxSGx0UG9RUUtaQXFvNmF1TVdCTE5idHVZV0ZJVFd5VkZSNWNnOGxCWVhmZDQyYUx5QdIBlgFBVV95cUxNU01SSTkyalBmWXdITGpXWXN1S3dpTmhBczJGeGpPZkdsNUk4b3Zfc0dJbmFMN1JQbVNsMExPazBNV0lyc0pWMFFBcTYxSzB6SktGUG9mQUJYQ1NBSDZISFFEVU9BMkxtNEJhNU04OEVwQ0hjMUU0M1BXV1UyT296ZVRRaXV4TzAwZkRZUGFNZkhiTjJPZ0E?oc=5",
+          "source": "Forex Factory",
+          "published": "2026-12-20T23:00:33+00:00"
+        },
+        {
+          "title": "Yuan holds steady, heads for worst week in nearly six months",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1sUDRCNFBvYmpnb1NXVFJMbTduUUtXTW1rSFlFTHRUZmFRQXRYZEV3NWI0dHRYQjQxdUNfQTUyYVZ2VHVwam82blF6OS1RTGd50gFWQVVfeXFMTW4wLUpsNUVhN3Y3OGlFQ1phR3I4TzJvajg5cHhCN0tFalZRTnd0TlA0VHllSkZHcGstSFBqQWh6TUc1TWgzWGpPc1c3N1VrNU5fazNzN0E?oc=5",
+          "source": "Business Recorder",
+          "published": "2026-12-20T22:12:09+00:00"
         }
       ]
     },
     {
-      "market": "bond",
-      "market_name": "債市",
-      "title": "債務減免申請創2014以來新高",
-      "summary": "受股市下跌影響，杠桿投資者債務減免申請達最高水平。",
+      "market": "macro",
+      "market_name": "總經",
+      "title": "美國晶片出口管制衝擊亞洲股市",
+      "summary": "美國參議院通過AI晶片出口管制法案，預期將抑制亞洲科技股表現。",
       "sources": [
         {
-          "title": "Debt relief filings hit highest level since 2014 as leveraged investors get burned by fading stock market",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVk1aMVdERk41ZkZPb3g5NjVlZFVremZ1ODVPWVZIRW5UWHlXdThHNTBZQW1aSVZrbkhnek9GeWtqRHRya2oyUVkwbmd0czRFeE52OGJQNTNFYXFHc3A5NE80V1RKQVRsbVg5UGJjQUt0MDRxdFVWUTRuQmhOdVZVUTJNblAtd0otVGxxLXVHOVpBSFc2WkY4OWg0UjJJcXhtSzkzSm1pb1FCTm0wUW5fdXFWYTUwMjkycHI5YXdWcEt3WGZhZEY3N2tETWhTQV9pSklDdmpCX0pXdFZnLU1MYlhTZjN4OGlIODlCaDFnYw?oc=5",
-          "source": "Korea JoongAng Daily",
-          "published": "2026-12-19T22:01:21+00:00"
+          "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+          "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+          "source": "CNBC",
+          "published": "2026-12-20T20:06:14+00:00"
+        },
+        {
+          "title": "Stocks in Asia May Slip on US Chip Export Curbs: Markets Wrap",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPME9BaXJFUk9ISWRtWXQ4cTdIVllybTZDVk90S2t6eEEtOGU2bUFzRXB2T3ZCYWtvM3BoVzdnbDZ6UFZjeUJ2bTBKelNDWF9CUmVMUTg3R1RBblBYdEIwRjdkS1BTdUU4Snpsdld4bnNuZGJ6YzVndkdhQ0o4bFdzbTQyYV9lWGtPYTBnMjFkZVVwVWxu?oc=5",
+          "source": "Bloomberg.com",
+          "published": "2026-12-20T22:04:44+00:00"
         }
       ]
     },
     {
-      "market": "equity",
-      "market_name": "股市",
-      "title": "Nvidia董事會諮詢美國安全官員",
-      "summary": "Nvidia在黃仁勳回國前與美國國安官員會面，影響美股科技股情緒。",
+      "market": "macro",
+      "market_name": "總經",
+      "title": "胡塞襲擊沙特油氣設施",
+      "summary": "伊朗支持的胡塞組織攻擊沙特Jeddah天然氣公司，可能推高油價並影響相關貨幣。",
       "sources": [
         {
-          "title": "Nvidia board consulted US national security officials before Huang's return",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ2J2X3lSUzFUUGRYT1d5U1ZuTGx1YjJEMWJvV3VqNThaYzloZ0pEbUVUV2dndDdodUVqQnlRZXJhTzB1TWZuTnU0bTg3ZWlKZVBmTzRlUzE5c1l4dXFLWHJ2cmh4ZDdDSktWR0dFMVFCeHpVN3NHMmM4TVluVzA4QnMtSC1MUjJhUVFJdEo3WWM3bnZGY1NGUDNrTUUwWll3WjF5WWJab0w2bWJDX2VRYzVWQXg5VU84VDdqUFJpNA?oc=5",
-          "source": "Reuters",
-          "published": "2026-12-19T15:58:27+00:00"
+          "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
+          "url": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
+          "source": "CNBC",
+          "published": "2026-12-20T13:26:34+00:00"
         }
       ]
     },
     {
-      "market": "equity",
-      "market_name": "股市",
-      "title": "日本公布4100億美元防衛計畫",
-      "summary": "日本宣布4100億美元防衛預算，提升相關產業股價與政府支出預期。",
+      "market": "macro",
+      "market_name": "總經",
+      "title": "12月全球股市跌逾2%受美日通膨影響",
+      "summary": "12月全球股市下跌逾2%，美國與日本通膨數據牽動央行利率決策。",
       "sources": [
         {
-          "title": "Japan unveils 410 billion dollar defense plan and 80000 drones for long war",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcVdmeElXNk1mN1l6RU1EY19xREZoaXNNeVNWSjBYZzFKT2JVdmp2STNKa0hnTG1mWnM0VUdfRmRfc1djdHFsbEMzZjc1VE5VbFpGdUxkTGZIZjFLWU5ST2lpMkk4U2dqcnFDbVlyOHNLX2FOSnJFaEloUG1FeHoxaWlWUHdwbHNkZDlzX2NEYXdUSFUwckhweU1hM2IzbDV0MERlR0dQNEYxTmZvYjhQY2Z1ZkpCV1NEOVVN0gHAAUFVX3lxTE1sSnRyRWt4YnNsT29Dam1TdU9zVk9zaEdVbVdSTVpTYVhkZzM5ang5OVdiVWRxSzI2YXVMcmp4N3FWWmNqZW1wUkctcjZ1ZDNYSENtMlNBVU05SEMwdWw3dFpUZTJWVjU2R2x1U0hZWDUtdnhtSFZlWkdTajlkdGhWN0NaMEFmUXA1dGlfWTNoeDd3SzN0Mm5ic0VNUG5xSDRuUnNFajNUb2hlZ2pSTDFOY1BVSjJNOFk4WnoyRHpDdg?oc=5",
-          "source": "Zoom News",
-          "published": "2026-12-19T12:40:17+00:00"
+          "title": "本週操盤筆記：聖誕行情還會來嗎？全球股市12月跌逾2% 美日通膨數據牽動央行決策",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4wWTlXeHF3M1hXbEx2T3Q0ZlFlWFNSelBacl9DOFRuemwxQTFCa1UwSmVqblo5bm5MZ0p3VWNkYzVUdlJ3a3EyZVJNTUlNSWs?oc=5",
+          "source": "鉅亨網",
+          "published": "2026-12-20T13:30:05+00:00"
+        }
+      ]
+    },
+    {
+      "market": "macro",
+      "market_name": "總經",
+      "title": "新加坡通膨前景受壓",
+      "summary": "新加坡通膨前景不佳，銀行面臨壓力，可能影響區域資金流向。",
+      "sources": [
+        {
+          "title": "Singapore inflation outlook in focus, banks under pressure",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTUVyWDJuMElWbmEzX1pUQ0poRFh5bmxSZ1p1eWJQSXlVX1hOSGZqbzNSaWFnb3g3RkgwaXMxWTc5UnV1T05UdTNjaVhMT2p6LWpuZXZOaEtJYnNYSHZpd242Q0F0aGFDRjl4dmdGakVBaDFBZWpFNUZWWFZ3RlRuTkljVlVrR1VHbEZoQmdsZTJVeWo5ZTlOWHlwODR6ZDZqbUloSG9wQUU0Sm9kQ19ad1FYU3JHYkVLV3hibF9tMkJqUQ?oc=5",
+          "source": "The Straits Times",
+          "published": "2026-12-20T22:00:00+00:00"
         }
       ]
     }
   ],
   "usage": {
-    "prompt_tokens": 2393,
-    "completion_tokens": 2022,
-    "total_tokens": 4415
+    "prompt_tokens": 2416,
+    "completion_tokens": 2147,
+    "total_tokens": 4563
   }
 }

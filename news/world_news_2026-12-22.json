@@ -1,0 +1,177 @@
+{
+  "generated_at": "2026-12-21T23:17:49.660006+00:00",
+  "date": "2026-12-22",
+  "window_hours": 24,
+  "model": "openai/gpt-oss-120b",
+  "headline_count": 70,
+  "feeds": [
+    {
+      "name": "Google News 商業",
+      "ok": true,
+      "count": 58
+    },
+    {
+      "name": "Google News 國際",
+      "ok": true,
+      "count": 46
+    },
+    {
+      "name": "Google News 市場",
+      "ok": true,
+      "count": 100
+    },
+    {
+      "name": "Google News 亞洲",
+      "ok": true,
+      "count": 41
+    },
+    {
+      "name": "Google News 台灣財經",
+      "ok": true,
+      "count": 49
+    },
+    {
+      "name": "CNBC",
+      "ok": true,
+      "count": 23
+    },
+    {
+      "name": "BBC Business",
+      "ok": true,
+      "count": 8
+    }
+  ],
+  "status": "ok",
+  "note": "",
+  "items": [
+    {
+      "market": "fx",
+      "market_name": "匯市",
+      "title": "日本升息，日圓急升至160上方",
+      "summary": "日本央行加息，日圓匯率短暫突破160日圓兌美元。",
+      "sources": [
+        {
+          "title": "Japan Raised Rates. What Should U.S. Gold Investors Watch in the Dollar?",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPX25LRlQ5VVZ5dmg5bW9odk1LRkhXdHZ5U0hobDk4QXVCZmNtVG5yc252cFRmZW1iMHFMZ0ZYUnhCWVhVaFBfN3BVbG90VDZEcGN4bDU0MEFlLUx4LXpPd2xjMk1LQmMyLVE4TndnVVowVTE4TkRlZ2ZsdHFuQmo5M3dCUmVlMy1ZVHc?oc=5",
+          "source": "GoldSilver",
+          "published": "2026-12-21T20:29:12+00:00"
+        },
+        {
+          "title": "Yen Surges After Bank of Japan Rate Hike, Briefly Touches Upper 160s; Year-End Position Adjustments Favor Dollar Selling",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10T1J1T28tSjIxNHJhd3RqZ182QTducVJBS184a1NUSGVhNDV6aUdIS2oyLVZYRGppWjhCUGQ4MFFsTmV6ZW5ZVWJDTi1YbTM3YjI2bXdYcUxrMkRfYkVwQlJ4XzdZM29oMjhsTXJjdkpScmFUUGc?oc=5",
+          "source": "BigGo Finance",
+          "published": "2026-12-21T18:14:26+00:00"
+        }
+      ]
+    },
+    {
+      "market": "macro",
+      "market_name": "總經",
+      "title": "美國國會通過AI晶片出口限制",
+      "summary": "美國國會在Nvidia醜聞後通過限制AI晶片出口的法案。",
+      "sources": [
+        {
+          "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "published": "2026-12-21T22:52:24+00:00"
+        },
+        {
+          "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+          "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+          "source": "CNBC",
+          "published": "2026-12-21T22:08:11+00:00"
+        }
+      ]
+    },
+    {
+      "market": "bond",
+      "market_name": "債市",
+      "title": "美聯儲凍結大型銀行資本要求至2027",
+      "summary": "美聯儲決定將主要銀行的資本要求凍結至2027年。",
+      "sources": [
+        {
+          "title": "Federal Reserve Freezes Capital Requirements for Major Banks Through 2027",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPel95azlYQktsV3JzNjZWSHl0ZzhiNTZjUkJHTFNpVmRiNXc2dVR3eVJmUjBGVEkwRVhidE8tM0Q4aGxjTTZmNXQ2bzlCTFFxVHliYzkyd1UwSk9JcjlPTnllZlRRNVM2Um51QXg1UklpSDZ1emxUUEhxVHg5ZVFwRkRXVmx4SjdGUllORUpCekNMc2FTRDJOMFVkRzVNVEtUWGxRNTJlR3A5ZlVIeUZmWnh5bw?oc=5",
+          "source": "FF News",
+          "published": "2026-12-21T22:08:13+00:00"
+        }
+      ]
+    },
+    {
+      "market": "bond",
+      "market_name": "債市",
+      "title": "10年期美債殖利率回到5%",
+      "summary": "10年期美國國債殖利率重新升至5%，市場關注升息前景。",
+      "sources": [
+        {
+          "title": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
+          "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+          "source": "CNBC",
+          "published": "2026-12-21T21:07:17+00:00"
+        }
+      ]
+    },
+    {
+      "market": "fx",
+      "market_name": "匯市",
+      "title": "盧布兌美元、歐元走強",
+      "summary": "盧布相對美元、歐元及俄羅斯本幣在BCSE上升。",
+      "sources": [
+        {
+          "title": "Rubel up against US dollar, euro, Russian currency at BCSE",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBrNXJkSFNhOTV2bHFCWlkzQVQ1cjFDVkIzbGZISE1QeFNIOUdRZ3J3M1d1d004WnB4S0EwWFBuUkFCbUpDTFRfYkg0eXRYQQ?oc=5",
+          "source": "Позірк",
+          "published": "2026-12-21T12:09:56+00:00"
+        }
+      ]
+    },
+    {
+      "market": "macro",
+      "market_name": "總經",
+      "title": "中國指責美國濫用出口管制",
+      "summary": "中國指責美國對晶片新限制的出口管制行為。",
+      "sources": [
+        {
+          "title": "China accuses US of 'abusing export controls' in response to new chip restrictions",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWVBZVXo0b1MtYlh1QjhTZEk0MC1NbjE3amNGMENqamE1SWFLblRwb3NZMFhrVHMyMDhycjh4SHZnUW1URHpmUThpaUIxZTMydDV3cmhoRVVyN1NER0lnVHdoVXhocmliX1J2amtIR3ZjcFdGTHV4eUNOSmVuUi1Scll3ckZWSTdSY05GVHJSRFNWck1qODZJRHRyN3RCQkVWeE1XQVZEVlRfUldpVVFGbk8xNVNSZEwyVWM0Yk9LUS11dGM5OGh2dVYwRDR3RHpsejJZ?oc=5",
+          "source": "Yahoo Finance",
+          "published": "2026-12-21T22:01:46+00:00"
+        }
+      ]
+    },
+    {
+      "market": "macro",
+      "market_name": "總經",
+      "title": "美眾院通過晶片管制法案",
+      "summary": "美國眾議院通過晶片管制法案，影響半導體產業。",
+      "sources": [
+        {
+          "title": "〈美股盤後〉美眾院通過晶片管制法案！費半逆勢收黑 那指重返25000點",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE14SlNlN1hRQjZfdkhYRXl5eWU2YWxXeFNxSTlkdmRQUVdkQlZUY2xCVzhpVWhfWnlNcV9faUdoc2VoakpxOHFHcUJyaU92LU0?oc=5",
+          "source": "鉅亨網",
+          "published": "2026-12-21T22:04:32+00:00"
+        }
+      ]
+    },
+    {
+      "market": "macro",
+      "market_name": "總經",
+      "title": "聯儲利率預測圖未定，Warsh調整溝通",
+      "summary": "聯儲官員Warsh重新調整利率預測圖的公開溝通方式。",
+      "sources": [
+        {
+          "title": "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMTVrTHRHa014dG13al9odFAta1ZITGE2M3Ftd2EwZzh1TUxtNE9hS1I3a1lSWV9VLTdULXVOaU9vNnExZEwzSzJhTXRsYk5SRVo2TWh1anNPSmRiUWVhRzBRQ3hURDdaRFEyT1lBaUJaTFlUS05XOHhpYklSUHZOZnh3RWNBMndoVUdGcUlkT3FlS2tNN2JMQ2FTMF9Rd21pUjZRcGluSTMzV3VHcUNseVYzLXkzLXpVbUtUZjBpbWNwWU9veVNjZnZB?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-21T22:58:03+00:00"
+        }
+      ]
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2353,
+    "completion_tokens": 2492,
+    "total_tokens": 4845
+  }
+}

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T23:17:49.660006+00:00",
-  "date": "2026-12-22",
+  "generated_at": "2026-12-22T23:17:25.917037+00:00",
+  "date": "2026-12-23",
   "window_hours": 24,
   "model": "openai/gpt-oss-120b",
   "headline_count": 70,
@@ -8,12 +8,12 @@
     {
       "name": "Google News 商業",
       "ok": true,
-      "count": 58
+      "count": 44
     },
     {
       "name": "Google News 國際",
       "ok": true,
-      "count": 46
+      "count": 33
     },
     {
       "name": "Google News 市場",
@@ -23,155 +23,125 @@
     {
       "name": "Google News 亞洲",
       "ok": true,
-      "count": 41
+      "count": 42
     },
     {
       "name": "Google News 台灣財經",
       "ok": true,
-      "count": 49
+      "count": 43
     },
     {
       "name": "CNBC",
       "ok": true,
-      "count": 23
+      "count": 26
     },
     {
       "name": "BBC Business",
       "ok": true,
-      "count": 8
+      "count": 11
     }
   ],
   "status": "ok",
   "note": "",
   "items": [
     {
-      "market": "fx",
-      "market_name": "匯市",
-      "title": "日本升息，日圓急升至160上方",
-      "summary": "日本央行加息，日圓匯率短暫突破160日圓兌美元。",
+      "market": "equity",
+      "market_name": "股市",
+      "title": "美國通過 AI 晶片出口管制法案",
+      "summary": "美國國會通過限制 AI 晶片出口中國的法案，導致美股晶片股下跌。",
       "sources": [
         {
-          "title": "Japan Raised Rates. What Should U.S. Gold Investors Watch in the Dollar?",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPX25LRlQ5VVZ5dmg5bW9odk1LRkhXdHZ5U0hobDk4QXVCZmNtVG5yc252cFRmZW1iMHFMZ0ZYUnhCWVhVaFBfN3BVbG90VDZEcGN4bDU0MEFlLUx4LXpPd2xjMk1LQmMyLVE4TndnVVowVTE4TkRlZ2ZsdHFuQmo5M3dCUmVlMy1ZVHc?oc=5",
-          "source": "GoldSilver",
-          "published": "2026-12-21T20:29:12+00:00"
+          "title": "Stock Market News, Dec. 22, 2026: Dow ends flat, S&P 500 and Nasdaq snap 4-day win streaks as chip stocks come under pressure after Congress passes AI chip export controls",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONUlhYkZSYklOaUFZQ0JFakpFR296Y3MzQk5qVHZydEg0UkJBNHZWREdxNTZ1dlhnakN0RlYwOUluN0xYQ1c5eXlqc0ZnTzlveGYtZ05tR1Y1Wk5ING1XSTRDTml4OWZ2YUVTb2h4VFVrM2hQSFBTQXo5My1SaWRsaU1oSnd5OUFMbkplbm5nMEJnNS1zYlhseFBnTWlUajdUYVdlWFJGbGtEcjdCeHhSaXF0cnVfVlh3ZzFBdXZLSQ?oc=5",
+          "source": "MarketWatch",
+          "published": "2026-12-22T22:52:00+00:00"
         },
         {
-          "title": "Yen Surges After Bank of Japan Rate Hike, Briefly Touches Upper 160s; Year-End Position Adjustments Favor Dollar Selling",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10T1J1T28tSjIxNHJhd3RqZ182QTducVJBS184a1NUSGVhNDV6aUdIS2oyLVZYRGppWjhCUGQ4MFFsTmV6ZW5ZVWJDTi1YbTM3YjI2bXdYcUxrMkRfYkVwQlJ4XzdZM29oMjhsTXJjdkpScmFUUGc?oc=5",
+          "title": "Trump leaves open whether he’ll sign AI chip export control bill",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZURTZjVOZkdjZEJuclg3N3hlYzg3VlBrMVAzdEx6X3UzRi14VDlOUVVncThLZ0xYakl4eXpDbE1nWTF3U1dFUWN6d3ZicHNFZ09mSG9jVEJHa2k2TzdxcEY3S3RDdXJwUnlNVmhCUkxwMVlwNi1aUzBZeWczNFhaQjlrWVF5UXRwZWdmRdIBkgFBVV95cUxQalBOWUV1M09jWXc2cTR0VzZzb0liYVFQVE9iN1JJMC1hV0VUZVZRUHA0ZUZlVjRwcldfQ0REcWUyQ2pFX3JlUHFoc0JKZXVucGYyazd5QTh5TzcxdEpwanRuYWpqTDU3YjAxWmxHU3BGQk1sM0VPczEtYU43VmNFVVFmZzc4VVZlWW9ILUgtenZzdw?oc=5",
+          "source": "CNBC",
+          "published": "2026-12-22T22:15:00+00:00"
+        },
+        {
+          "title": "Stock Market Today, Dec. 22: AI Stocks Tumble as Congress Passes Sweeping China Chip Restrictions",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVHlxcHJWNjNGaF9YYmJ3XzM3SWFvYmg5UVpNR3p3ZTBkQjF4V1lqSDBYd3U3UVluRjhTaDNiblVsU0dlVHdWcFhwU0twRm1LcHRkcFlNYy1ldjlQZW4yM3dMRWRpYUtQSzdaMzNMamVYQmxYeFR4N1JzS2ZDczlFN3dhYlBncjZwU1VpNDQ0S0pDVGRiTV9GbjFBeTZObklkUzdiMkVIODhtVTROY0xVdHRTZnU5YVBnZUxac1VxTlp1UV9lb09YVGRQelRBQjlXSVJmTDdFMjhYTU1LdWpBcVhYYk9fa1dlRmdB?oc=5",
+          "source": "The Motley Fool",
+          "published": "2026-12-22T22:54:02+00:00"
+        }
+      ]
+    },
+    {
+      "market": "equity",
+      "market_name": "股市",
+      "title": "台股與台幣因美國晶片管制大幅下挫",
+      "summary": "美國晶片出口限制使台積電ADR跌5%，台指收跌2.15%，台幣收跌0.88分。",
+      "sources": [
+        {
+          "title": "U.S. Chip Export Controls Spark AI Concerns; Taiwan Stock Market Plunges 853 Points, Taiwan Dollar Depreciates 8.8 Cents to Close at NT$33.12",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GejR3OUh2ajFHaGt6NWE3dmJ5eVFMRXRGdG0wQmJnZWtjYXZlSnpISmhhTjQ1SE5ycm9SYnN6NEozMzRXTXMxbFc3QXRobjdiQl9UdzJnRUx1c0w5ZjJlTUNnR1B3b0hKdkM4My1hZUVSN2dEelE?oc=5",
           "source": "BigGo Finance",
-          "published": "2026-12-21T18:14:26+00:00"
+          "published": "2026-12-22T11:35:00+00:00"
+        },
+        {
+          "title": "Taiwan shares lower at close of trade; Taiwan Weighted down 2.15% By Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVER0dWQ2ZERTWkx2QU5MSXM2cWZsNkg4RWdmUklUbmQzeUZ4dVNKMXd0V3gzUGRCU2xKX3VqZUlPOUJXa29oajZoWGVwcFlNYmdFU2lPT0F2VkVwSVNEZWJLSzNoWnRKTTk4V3l5TUpFaGNWcmljeVNQX1U0cUlTanB5LWxVaWJ5X1o0VHRGRm9ZNzEyU3VucWwydkpjc05ZR1FrNnRiT3c2MmV5bkFCNUZxOHVadXlqU0E?oc=5",
+          "source": "Investing.com India",
+          "published": "2026-12-22T12:27:25+00:00"
+        },
+        {
+          "title": "38K恐不保！ 台指期夜盤急殺逾800點 台積電ADR盤前跌5％",
+          "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNSjd0Mk9BcFhnRUJxVnBJQTVYV0UtOXpuZGhiaFJuZUw3SWR5UDVuTHkwSjloNnBfLTZNMlNYbEp0WUd2UWFKLVBzLTJUcGh3dTR2YVpRcmJfdVJqVDRNLXB1VnNFTG01R3U0STlDODB4bmpkLUpkSVpYcm9WOEZSd0lNcHM4VU5pQkR4cmtCNTRlSnpDZUhiOE44T2lfTjlvN3BqMEVDemZ6S202WGhadi1MUEdrTldsYWFydU15QWpOS1NxVjF1VXBDcnBEMDkySUdxc2RDSkdDa25VRjhtNk1FeDg0amlocXRyTTFSTEZPTWtTSXBxa2FPMWlWQk1jc1hXWDMwYTlPSEN3RGRyQ3dLWlZ0b0JCXzNsWGVCZ0NsY0I4emxUcGxYT2dVRWNRclJHOWY3MFNyYnNoc1dFLTF6VQ?oc=5",
+          "source": "Yahoo股市",
+          "published": "2026-12-22T13:16:12+00:00"
         }
       ]
     },
     {
       "market": "macro",
       "market_name": "總經",
-      "title": "美國國會通過AI晶片出口限制",
-      "summary": "美國國會在Nvidia醜聞後通過限制AI晶片出口的法案。",
+      "title": "美國12月消費者信心大跌10.2點",
+      "summary": "美國12月消費者信心指數下降10.2點，接近選後最低水平。",
       "sources": [
         {
-          "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "published": "2026-12-21T22:52:24+00:00"
-        },
-        {
-          "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
-          "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-          "source": "CNBC",
-          "published": "2026-12-21T22:08:11+00:00"
+          "title": "比最悲觀預期還差！美12月消費者信心暴跌10.2點 幾乎吐光選後漲幅",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBmQVRqMDJGT2liSjdnQmxFYWhrMFdOdXd6Sm8xbks2QndWS3RSVjlRb0dfMWpMemlkNnBSRk9jeGtTWUhyZF8wZGs2OXpmY0U?oc=5",
+          "source": "鉅亨網",
+          "published": "2026-12-22T16:36:42+00:00"
         }
       ]
     },
     {
       "market": "bond",
       "market_name": "債市",
-      "title": "美聯儲凍結大型銀行資本要求至2027",
-      "summary": "美聯儲決定將主要銀行的資本要求凍結至2027年。",
+      "title": "美國10年期國債殖利率逾5%",
+      "summary": "10年期美債殖利率維持在5%以上，投資人關注即將公布的通膨指標。",
       "sources": [
         {
-          "title": "Federal Reserve Freezes Capital Requirements for Major Banks Through 2027",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPel95azlYQktsV3JzNjZWSHl0ZzhiNTZjUkJHTFNpVmRiNXc2dVR3eVJmUjBGVEkwRVhidE8tM0Q4aGxjTTZmNXQ2bzlCTFFxVHliYzkyd1UwSk9JcjlPTnllZlRRNVM2Um51QXg1UklpSDZ1emxUUEhxVHg5ZVFwRkRXVmx4SjdGUllORUpCekNMc2FTRDJOMFVkRzVNVEtUWGxRNTJlR3A5ZlVIeUZmWnh5bw?oc=5",
-          "source": "FF News",
-          "published": "2026-12-21T22:08:13+00:00"
-        }
-      ]
-    },
-    {
-      "market": "bond",
-      "market_name": "債市",
-      "title": "10年期美債殖利率回到5%",
-      "summary": "10年期美國國債殖利率重新升至5%，市場關注升息前景。",
-      "sources": [
-        {
-          "title": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
-          "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+          "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+          "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
           "source": "CNBC",
-          "published": "2026-12-21T21:07:17+00:00"
+          "published": "2026-12-22T21:02:42+00:00"
         }
       ]
     },
     {
       "market": "fx",
       "market_name": "匯市",
-      "title": "盧布兌美元、歐元走強",
-      "summary": "盧布相對美元、歐元及俄羅斯本幣在BCSE上升。",
+      "title": "歐元短線升至1.0720美元",
+      "summary": "歐元在歐洲交易時段短暫觸及1.0720美元，顯示美元拋售加速。",
       "sources": [
         {
-          "title": "Rubel up against US dollar, euro, Russian currency at BCSE",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBrNXJkSFNhOTV2bHFCWlkzQVQ1cjFDVkIzbGZISE1QeFNIOUdRZ3J3M1d1d004WnB4S0EwWFBuUkFCbUpDTFRfYkg0eXRYQQ?oc=5",
-          "source": "Позірк",
-          "published": "2026-12-21T12:09:56+00:00"
-        }
-      ]
-    },
-    {
-      "market": "macro",
-      "market_name": "總經",
-      "title": "中國指責美國濫用出口管制",
-      "summary": "中國指責美國對晶片新限制的出口管制行為。",
-      "sources": [
-        {
-          "title": "China accuses US of 'abusing export controls' in response to new chip restrictions",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWVBZVXo0b1MtYlh1QjhTZEk0MC1NbjE3amNGMENqamE1SWFLblRwb3NZMFhrVHMyMDhycjh4SHZnUW1URHpmUThpaUIxZTMydDV3cmhoRVVyN1NER0lnVHdoVXhocmliX1J2amtIR3ZjcFdGTHV4eUNOSmVuUi1Scll3ckZWSTdSY05GVHJSRFNWck1qODZJRHRyN3RCQkVWeE1XQVZEVlRfUldpVVFGbk8xNVNSZEwyVWM0Yk9LUS11dGM5OGh2dVYwRDR3RHpsejJZ?oc=5",
-          "source": "Yahoo Finance",
-          "published": "2026-12-21T22:01:46+00:00"
-        }
-      ]
-    },
-    {
-      "market": "macro",
-      "market_name": "總經",
-      "title": "美眾院通過晶片管制法案",
-      "summary": "美國眾議院通過晶片管制法案，影響半導體產業。",
-      "sources": [
-        {
-          "title": "〈美股盤後〉美眾院通過晶片管制法案！費半逆勢收黑 那指重返25000點",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE14SlNlN1hRQjZfdkhYRXl5eWU2YWxXeFNxSTlkdmRQUVdkQlZUY2xCVzhpVWhfWnlNcV9faUdoc2VoakpxOHFHcUJyaU92LU0?oc=5",
-          "source": "鉅亨網",
-          "published": "2026-12-21T22:04:32+00:00"
-        }
-      ]
-    },
-    {
-      "market": "macro",
-      "market_name": "總經",
-      "title": "聯儲利率預測圖未定，Warsh調整溝通",
-      "summary": "聯儲官員Warsh重新調整利率預測圖的公開溝通方式。",
-      "sources": [
-        {
-          "title": "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMTVrTHRHa014dG13al9odFAta1ZITGE2M3Ftd2EwZzh1TUxtNE9hS1I3a1lSWV9VLTdULXVOaU9vNnExZEwzSzJhTXRsYk5SRVo2TWh1anNPSmRiUWVhRzBRQ3hURDdaRFEyT1lBaUJaTFlUS05XOHhpYklSUHZOZnh3RWNBMndoVUdGcUlkT3FlS2tNN2JMQ2FTMF9Rd21pUjZRcGluSTMzV3VHcUNseVYzLXkzLXpVbUtUZjBpbWNwWU9veVNjZnZB?oc=5",
-          "source": "Reuters",
-          "published": "2026-12-21T22:58:03+00:00"
+          "title": "Euro Briefly Hits 1.0720 Dollars in European Trading as Dollar Selling Accelerates, Breaking Previous Day's High",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hWEJKTFR2andpdmtYdjlnZ3JTd2lZVVF4X0VoMkJKOTBxNEEtUWdSd0xGYVVYZTlMMk1EaXdUWTBnemU5Z0o3RU5iUUEzekRScmZVMVJOa2ZSVV80cEhWb2tFeG9TaWVRRXpjS3ZuWVhTLUkyQmc?oc=5",
+          "source": "BigGo Finance",
+          "published": "2026-12-22T10:35:00+00:00"
         }
       ]
     }
   ],
   "usage": {
-    "prompt_tokens": 2353,
-    "completion_tokens": 2492,
-    "total_tokens": 4845
+    "prompt_tokens": 2453,
+    "completion_tokens": 2500,
+    "total_tokens": 4953
   }
 }

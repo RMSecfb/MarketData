@@ -1,0 +1,317 @@
+{
+  "generated_at": "2026-12-22T22:07:52.835021+00:00",
+  "target_date": "2026-12-22",
+  "vix": {
+    "value": 17.35,
+    "prev": 17.0,
+    "chg_abs": 0.35,
+    "chg_pct": 2.0588,
+    "date": "2026-12-22",
+    "target_date": "2026-12-22",
+    "is_stale": false,
+    "source": "yahoo_daily:query2.finance.yahoo.com"
+  },
+  "move": {
+    "value": 86.8893,
+    "prev": 86.93,
+    "chg_abs": -0.040703,
+    "chg_pct": -0.0468,
+    "date": "2026-12-22",
+    "target_date": "2026-12-22",
+    "is_stale": false,
+    "source": "yahoo_daily:query2.finance.yahoo.com"
+  },
+  "y2": {
+    "value": 4.85,
+    "prev": 4.86,
+    "chg_abs": -0.01,
+    "chg_pct": -0.2058,
+    "date": "2026-12-22",
+    "target_date": "2026-12-22",
+    "is_stale": false,
+    "source": "treasury_gov"
+  },
+  "y10": {
+    "value": 5.02,
+    "prev": 5.02,
+    "chg_abs": 0.0,
+    "chg_pct": 0.0,
+    "date": "2026-12-22",
+    "target_date": "2026-12-22",
+    "is_stale": false,
+    "source": "treasury_gov"
+  },
+  "y30": {
+    "value": 5.41,
+    "prev": 5.41,
+    "chg_abs": 0.0,
+    "chg_pct": 0.0,
+    "date": "2026-12-22",
+    "target_date": "2026-12-22",
+    "is_stale": false,
+    "source": "treasury_gov"
+  },
+  "spread": 17.0,
+  "sox": {
+    "value": 9662.6348,
+    "prev": 10125.6201,
+    "chg_abs": -462.985352,
+    "chg_pct": -4.5724,
+    "date": "2026-12-22",
+    "target_date": "2026-12-22",
+    "is_stale": false,
+    "source": "yahoo_daily:query2.finance.yahoo.com"
+  },
+  "stocks": {
+    "NVDA": {
+      "value": 134.93,
+      "prev": 141.44,
+      "chg_abs": -6.51001,
+      "chg_pct": -4.6027,
+      "date": "2026-12-22",
+      "target_date": "2026-12-22",
+      "is_stale": false,
+      "source": "yahoo_daily:query2.finance.yahoo.com",
+      "name": "輝達",
+      "emoji": "🟢",
+      "grade": "IG1"
+    },
+    "TSM": {
+      "value": 347.09,
+      "prev": 358.04,
+      "chg_abs": -10.950012,
+      "chg_pct": -3.0583,
+      "date": "2026-12-22",
+      "target_date": "2026-12-22",
+      "is_stale": false,
+      "source": "yahoo_daily:query2.finance.yahoo.com",
+      "name": "台積電",
+      "emoji": "🔵",
+      "grade": "IG1"
+    },
+    "SMCI": {
+      "value": 25.98,
+      "prev": 26.45,
+      "chg_abs": -0.470001,
+      "chg_pct": -1.7769,
+      "date": "2026-12-22",
+      "target_date": "2026-12-22",
+      "is_stale": false,
+      "source": "yahoo_daily:query2.finance.yahoo.com",
+      "name": "超微電腦",
+      "emoji": "⚡",
+      "grade": "HY1"
+    },
+    "ARM": {
+      "value": 187.13,
+      "prev": 197.2,
+      "chg_abs": -10.069992,
+      "chg_pct": -5.1065,
+      "date": "2026-12-22",
+      "target_date": "2026-12-22",
+      "is_stale": false,
+      "source": "yahoo_daily:query2.finance.yahoo.com",
+      "name": "安謀控股",
+      "emoji": "💻",
+      "grade": "IG1"
+    },
+    "TSLA": {
+      "value": 392.16,
+      "prev": 391.54,
+      "chg_abs": 0.619995,
+      "chg_pct": 0.1583,
+      "date": "2026-12-22",
+      "target_date": "2026-12-22",
+      "is_stale": false,
+      "source": "yahoo_daily:query2.finance.yahoo.com",
+      "name": "特斯拉",
+      "emoji": "🚗",
+      "grade": "IG3"
+    }
+  },
+  "data_quality": {
+    "target_date": "2026-12-22",
+    "stale_items": [],
+    "missing_items": [],
+    "has_stale": false,
+    "has_missing": false,
+    "all_same_day": true
+  },
+  "markets_ext": {
+    "indices": {
+      "twii": {
+        "value": 38667.49,
+        "prev": 39520.69,
+        "chg_abs": -853.2,
+        "chg_pct": -2.1589,
+        "date": "2026-12-22",
+        "target_date": "2026-12-22",
+        "is_stale": false,
+        "source": "twse_mi_index",
+        "name": "台股加權",
+        "symbol": "^TWII"
+      },
+      "n225": {
+        "value": 61013.6,
+        "prev": 61438.7617,
+        "chg_abs": -425.161719,
+        "chg_pct": -0.692,
+        "date": "2026-12-22",
+        "target_date": "2026-12-22",
+        "is_stale": false,
+        "source": "yahoo_meta:query2.finance.yahoo.com",
+        "name": "日經 225",
+        "symbol": "^N225"
+      },
+      "kospi": {
+        "value": 5173.41,
+        "prev": 5290.3398,
+        "chg_abs": -116.929844,
+        "chg_pct": -2.2103,
+        "date": "2026-12-22",
+        "target_date": "2026-12-22",
+        "is_stale": false,
+        "source": "yahoo_meta:query2.finance.yahoo.com",
+        "name": "韓國 KOSPI",
+        "symbol": "^KS11"
+      },
+      "hsi": {
+        "value": 22230.68,
+        "prev": 22214.8008,
+        "chg_abs": 15.879219,
+        "chg_pct": 0.0715,
+        "date": "2026-12-22",
+        "target_date": "2026-12-22",
+        "is_stale": false,
+        "source": "yahoo_meta:query2.finance.yahoo.com",
+        "name": "香港恒生",
+        "symbol": "^HSI"
+      },
+      "sse": {
+        "value": 3603.057,
+        "prev": 3624.261,
+        "chg_abs": -21.203986,
+        "chg_pct": -0.5851,
+        "date": "2026-12-22",
+        "target_date": "2026-12-22",
+        "is_stale": false,
+        "source": "yahoo_meta:query2.finance.yahoo.com",
+        "name": "上海綜合",
+        "symbol": "000001.SS"
+      },
+      "spx": {
+        "value": 7318.0698,
+        "prev": 7349.1602,
+        "chg_abs": -31.090332,
+        "chg_pct": -0.423,
+        "date": "2026-12-22",
+        "target_date": "2026-12-22",
+        "is_stale": false,
+        "source": "yahoo_daily:query2.finance.yahoo.com",
+        "name": "S&P 500",
+        "symbol": "^GSPC"
+      },
+      "ixic": {
+        "value": 24745.9805,
+        "prev": 25017.2793,
+        "chg_abs": -271.298828,
+        "chg_pct": -1.0844,
+        "date": "2026-12-22",
+        "target_date": "2026-12-22",
+        "is_stale": false,
+        "source": "yahoo_daily:query2.finance.yahoo.com",
+        "name": "NASDAQ 綜合",
+        "symbol": "^IXIC"
+      }
+    },
+    "fx": {
+      "usdtwd": {
+        "value": 33.09,
+        "prev": 33.1038,
+        "chg_abs": -0.013802,
+        "chg_pct": -0.0417,
+        "date": "2026-12-22",
+        "target_date": "2026-12-22",
+        "is_stale": false,
+        "source": "yahoo_daily:query2.finance.yahoo.com",
+        "name": "美元兌台幣",
+        "symbol": "TWD=X"
+      },
+      "usdhkd": {
+        "value": 7.8348,
+        "prev": 7.8344,
+        "chg_abs": 0.00039,
+        "chg_pct": 0.005,
+        "date": "2026-12-22",
+        "target_date": "2026-12-22",
+        "is_stale": false,
+        "source": "yahoo_daily:query2.finance.yahoo.com",
+        "name": "美元兌港幣",
+        "symbol": "HKD=X"
+      },
+      "usdjpy": {
+        "value": 161.624,
+        "prev": 161.691,
+        "chg_abs": -0.067001,
+        "chg_pct": -0.0414,
+        "date": "2026-12-22",
+        "target_date": "2026-12-22",
+        "is_stale": false,
+        "source": "yahoo_daily:query2.finance.yahoo.com",
+        "name": "美元兌日圓",
+        "symbol": "JPY=X"
+      },
+      "audusd": {
+        "value": 0.6504,
+        "prev": 0.6465,
+        "chg_abs": 0.003989,
+        "chg_pct": 0.617,
+        "date": "2026-12-22",
+        "target_date": "2026-12-22",
+        "is_stale": false,
+        "source": "yahoo_daily:query2.finance.yahoo.com",
+        "name": "澳幣兌美元",
+        "symbol": "AUDUSD=X"
+      }
+    },
+    "credit": {
+      "hy_oas": {
+        "value": 357.0,
+        "prev": 365.0,
+        "chg_abs": -8.0,
+        "chg_pct": -2.1918,
+        "date": "2026-12-21",
+        "target_date": "2026-12-22",
+        "is_stale": true,
+        "source": "fred_api",
+        "unit": "bp",
+        "fallback_reason": "target_date_unavailable",
+        "name": "美國高收益債利差",
+        "symbol": "FRED:BAMLH0A0HYM2"
+      }
+    },
+    "volatility": {
+      "vxn": {
+        "value": 23.72,
+        "prev": 22.7,
+        "chg_abs": 1.019999,
+        "chg_pct": 4.4934,
+        "date": "2026-12-22",
+        "target_date": "2026-12-22",
+        "is_stale": false,
+        "source": "yahoo_daily:query2.finance.yahoo.com",
+        "name": "VXN 那斯達克100波動率",
+        "symbol": "^VXN"
+      }
+    },
+    "quality": {
+      "target_date": "2026-12-22",
+      "stale_items": [
+        "hy_oas"
+      ],
+      "missing_items": [],
+      "has_stale": true,
+      "has_missing": false
+    }
+  }
+}

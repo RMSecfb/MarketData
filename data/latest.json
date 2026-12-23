@@ -316,20 +316,20 @@
   },
   "cds": {
     "US": {
-      "value": 23.1,
+      "value": 44.78,
       "prev": 44.69,
-      "chg_abs": -21.59,
-      "chg_pct": -48.31,
+      "chg_abs": 0.09,
+      "chg_pct": 0.2,
       "date": "2026-12-22",
       "name": "美國",
       "flag": "🇺🇸",
       "source": "manual"
     },
     "KR": {
-      "value": 44.78,
+      "value": 23.1,
       "prev": 23.47,
-      "chg_abs": 21.31,
-      "chg_pct": 90.8,
+      "chg_abs": -0.37,
+      "chg_pct": -1.58,
       "date": "2026-12-22",
       "name": "南韓",
       "flag": "🇰🇷",
@@ -366,6 +366,6 @@
       "source": "manual"
     }
   },
-  "cds_updated_at": "2026-12-23T00:38:17.495Z",
+  "cds_updated_at": "2026-12-23T00:38:29.961Z",
   "cds_updated_by": "Cloudflare Pages user"
 }

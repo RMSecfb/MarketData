@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T23:17:30.233417+00:00",
-  "date": "2026-12-24",
+  "generated_at": "2026-12-24T23:17:28.227329+00:00",
+  "date": "2026-12-25",
   "window_hours": 24,
   "model": "openai/gpt-oss-120b",
   "headline_count": 70,
@@ -8,12 +8,12 @@
     {
       "name": "Google News 商業",
       "ok": true,
-      "count": 54
+      "count": 48
     },
     {
       "name": "Google News 國際",
       "ok": true,
-      "count": 38
+      "count": 47
     },
     {
       "name": "Google News 市場",
@@ -23,7 +23,7 @@
     {
       "name": "Google News 亞洲",
       "ok": true,
-      "count": 45
+      "count": 35
     },
     {
       "name": "Google News 台灣財經",
@@ -33,75 +33,16 @@
     {
       "name": "CNBC",
       "ok": true,
-      "count": 27
+      "count": 12
     },
     {
       "name": "BBC Business",
       "ok": true,
-      "count": 7
+      "count": 11
     }
   ],
-  "status": "ok",
-  "note": "",
-  "items": [
-    {
-      "market": "bond",
-      "market_name": "債市",
-      "title": "10年期美債殖利率升至5.02%",
-      "summary": "10年期美國國債殖利率上升至5.02%，因通膨仍居高不下。",
-      "sources": [
-        {
-          "title": "10-year Treasury yield rises to 5.02% as inflation remains elevated",
-          "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
-          "source": "CNBC",
-          "published": "2026-12-23T21:10:57+00:00"
-        }
-      ]
-    },
-    {
-      "market": "macro",
-      "market_name": "總經",
-      "title": "核心PCE創三年新高 台指期夜盤上漲",
-      "summary": "核心個人消費支出指標升至三年最高，台灣指數期貨夜盤上漲397點。",
-      "sources": [
-        {
-          "title": "Core PCE Surges to Three-Year High; Taiwan Index Futures Night Session Rises 397 Points Against the Trend as Philadelphia Semiconductor Index Weakens",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBDVTR6WWdhRmVvU0FsNWdXWHowTnBoUDNxYkpKVGRwaXNIVmc2bXVvTk51bWhvTVpFZU9QQ2dnQV9jTWFaX2I0RkVMdE91VlBSMmd1OElkTnhHYm9NZ3g0aHVQYUhzRS0xNFFzOGZUNXp0WHk0MVE?oc=5",
-          "source": "BigGo Finance",
-          "published": "2026-12-23T17:25:00+00:00"
-        }
-      ]
-    },
-    {
-      "market": "equity",
-      "market_name": "股市",
-      "title": "美中貿易休戰延長 股市再創新高",
-      "summary": "美國與中國延長貿易休戰六個月，促使道瓊與台積電ADR等股指回升。",
-      "sources": [
-        {
-          "title": "美股收盤》美中貿易休戰延長！道瓊重返5萬點 台積電ADR走揚",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lNjN0Zmc1YzV6M3l3bi0wMTkxUzJxOXYxVktKV0pKZXNxQ3dSSnJrVEdyd0RpbWNLMGlidVNpcEw4bllWbmVrckowZUJMSDd1UHQyaW1BRHpFQUoyWDFZ0gFkQVVfeXFMT3BFUU1Tc3Q5U0hfM3B1MVRHWG84ejliOUlCczlDM2lBWUhUSzY3aTJPejJZRWFyUjFXWUwzRW5kZW15UWZ5SVM4ZXRyVXY3Vy1pNEVFbEJHLXZzMzZaSU9qektjNg?oc=5",
-          "source": "自由財經",
-          "published": "2026-12-23T21:59:59+00:00"
-        },
-        {
-          "title": "Dow closes above 50,000 as year-end rally gains steam, U.S.-China trade truce extended",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBzR2c0TkJFekU3SVY0Y2NWUzZWZVkxUTZCT3V3Q2dNUjNrVEViV1pjMzRQaDk0eXlKTmVoM0dpeUE0ZDU3REdmcVphbFMyYVRzMy05WGFwUUVDQ2xzUklxdGJsMTJrWXRlY1RUVTc5dDlJREJTLXFN0gF8QVVfeXFMUDY3ZEk1eWFGT2pNaFFidDdzS1hObE9XWENYWUlMeEpNSmtxeUVaeU42cnNITUhMOElwaUdfOVAwNWxlNWV3OUFhQlBCZFUtYmdPNXNYd3BXTTJKZFltcWZHQ3lsMWo5SEZieEtfZllZLTdORTA2dElrYXFlTw?oc=5",
-          "source": "CNBC",
-          "published": "2026-12-23T21:34:00+00:00"
-        },
-        {
-          "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-          "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
-          "source": "CNBC",
-          "published": "2026-12-23T22:12:49+00:00"
-        }
-      ]
-    }
-  ],
-  "usage": {
-    "prompt_tokens": 2424,
-    "completion_tokens": 2500,
-    "total_tokens": 4924
-  }
+  "status": "llm_error",
+  "note": "模型呼叫失敗，今日不產生摘要",
+  "items": [],
+  "error": "RuntimeError: Groq HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}}\n"
 }

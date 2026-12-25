@@ -1,0 +1,183 @@
+{
+  "generated_at": "2026-12-25T23:17:42.136714+00:00",
+  "date": "2026-12-26",
+  "window_hours": 24,
+  "model": "openai/gpt-oss-120b",
+  "headline_count": 70,
+  "feeds": [
+    {
+      "name": "Google News 商業",
+      "ok": true,
+      "count": 38
+    },
+    {
+      "name": "Google News 國際",
+      "ok": true,
+      "count": 43
+    },
+    {
+      "name": "Google News 市場",
+      "ok": true,
+      "count": 100
+    },
+    {
+      "name": "Google News 亞洲",
+      "ok": true,
+      "count": 36
+    },
+    {
+      "name": "Google News 台灣財經",
+      "ok": true,
+      "count": 37
+    },
+    {
+      "name": "CNBC",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "name": "BBC Business",
+      "ok": true,
+      "count": 3
+    }
+  ],
+  "status": "ok",
+  "note": "",
+  "items": [
+    {
+      "market": "macro",
+      "market_name": "總經",
+      "title": "美聯儲可能2027再加息 影響股債匯市",
+      "summary": "美國市場面臨兩次2027年加息預期，投資人關注利率走向。",
+      "sources": [
+        {
+          "title": "US Stock Market Faces Fresh Risks as Wall Street Braces for Two Potential Fed Rate Hikes in 2027",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8yMHFQcUhiMTFuMy1QV2FzMnlIaFFHWkI0VTRhWHFwMU15TXVibDRHUTBIM0RFWXhpVGVKRjV4Q05HaGd4VzNad2hJRGVPRGVMNWtTa21fb1JFOW9XOFZ6alZ1V2hxRU53SXRHX1pOeUZXZw?oc=5",
+          "source": "Stocks Down Under",
+          "published": "2026-12-25T22:44:00+00:00"
+        },
+        {
+          "title": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSXF2bDVYVG9jUUk2NVVfXzJ3NU1rRXBiUWk5NzBrbFJkSjZHWTlMRnZON0dablY3TEtCRE9GS3BqUENsZzdpb2lHaGlOLWFlbHRqVzJRaVd5QUxVZ0gyZU5rRXAzNFhmNXNiZWZpNkh4WXZVb1g2cVNqVjVMOWNFR1hrOVJtVjZNR3RudFJTRlM5cHRGMzVpQmlVQno1R0pBVDZqaGFLaVVVLTN40gFWQVVfeXFMUHB5NnhjRFpsbC1BcXpZWGgwSmF6Q0ptZTRQNzZSc1ByLWhIS2tMMVotVHREV3RvYjF4YVpWa0NXRUU4dndMcHpHdVhwT1J0N091ZjQ0Qnc?oc=5",
+          "source": "Dunya News",
+          "published": "2026-12-25T06:33:45+00:00"
+        }
+      ]
+    },
+    {
+      "market": "macro",
+      "market_name": "總經",
+      "title": "中國警告美國晶片法致全球經濟混亂",
+      "summary": "中國指出美國晶片限制可能引發全球經濟混亂與供應鏈危機。",
+      "sources": [
+        {
+          "title": "China warns of global economic chaos over US chip law",
+          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "published": "2026-12-25T14:01:20+00:00"
+        },
+        {
+          "title": "Supply chain ‘chaos’: China warns US against signing export bill",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTl9lUVRXbS1hTmk4WVljb0xMZkFRWU1wbW5WcElxd3pfb0k0eGNQMmR0OE4wT21UQ29wVGpWdVBjRzVBY25pUDJwQTl5M2pxZjZkLXh4WnZ0aEtZQ19sa2F5S3hDOGRJZF93U01sbVJ2MXhxZUxkX1liTG1VaVNsRXZXbHVDU19BY0k5aXpObW9GNjJtajd2ODZiVXhBUE1xdFhHTm9Wd01aZ9IBrwFBVV95cUxNQmxvZGQ0VVhscHhuWmNDUmY3M294bWhGdVlFdngtbjdQN0tuM2RCQjJhRktTaHZtcnRQM3dfRzNJRGhQR1ZTcmVvdzkzWklNUFFWUmF2LVdCWEJhbEd2SjVIT0ZVVDRHVEFoWEtYUkN2ekp5dlFlS0tUd001VWlXaTJGVjN2Sm51RU5oQWJqbTFMR3dCZjBIQnhjclZBajdOQTdRY1VIRC1tUGtiM3M0?oc=5",
+          "source": "Al Jazeera",
+          "published": "2026-12-25T15:07:09+00:00"
+        }
+      ]
+    },
+    {
+      "market": "fx",
+      "market_name": "匯市",
+      "title": "美元芯片限制致人民幣走弱",
+      "summary": "因美國晶片限制，人民幣匯率下跌，市場擔憂貿易緊張。",
+      "sources": [
+        {
+          "title": "China's yuan weakens as US chip curbs threaten renewed trade tensions",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRmdFbXdYTFNVSWdWVkNyRzdlSm9HRVVISEJsOGk5TlhSekYzRTBKbTlEWDY0SDFBcnVMYUtmSE1rMldXT3VzS0pkYTFhOFY5eEstQVE2S2pGcktRQl9lN2NSRlJWRU9nS0pjOHFtUGQ2eUI0VmFEMk1uNnB0ZVV5ak5qcUktalJhMURUODZpMmXSAZYBQVVfeXFMTUQ5Nm03OHBRa2RENGNpTTNCMWFZcF94YUJLUURkRU1VLXFZTFV4VC1PRjlMZGZ4eFJQTEdnNEptN3p3Y3RCMWxzQXhsTVRzZE5sNlIwc3FOWU1mbG9ETFBrLVBlY3JfT2t5MHBiLUpwaHcwQzhjV2JrY1ByRm1Jb0JkTFVEdlJEUWJEb3BVNVE0MlJLdkd3?oc=5",
+          "source": "Forex Factory",
+          "published": "2026-12-25T13:36:00+00:00"
+        },
+        {
+          "title": "Chinese yuan weakens as U.S. chip restrictions spur trade war fears",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOenJwdzF5U0pfd29oRzVHYXVXOC0yWHUyamFKYjhkMG9iMnhfZGJuSFBuT0tMVGxtZkpWZ2x1U281QnpmRzBpVUhHOGl0Rnp3T1dDbEhyckpEY1RnLTZJclBBN3NBMUtneHJqa1lFYUpIV3pDNEFxTlhGT090bVBkNWp0Q3ZhU0d0YldrM2N0c0lSVjlQbjFIREJFQlg3YWF6cUtpaGpGYUFUZ2RpVFYwRkljbnJSQQ?oc=5",
+          "source": "Investing.com",
+          "published": "2026-12-25T08:23:56+00:00"
+        }
+      ]
+    },
+    {
+      "market": "macro",
+      "market_name": "總經",
+      "title": "中國央行承諾維護金融市場穩定",
+      "summary": "中國人民銀行表示將保障金融市場穩定，防範波動。",
+      "sources": [
+        {
+          "title": "China’s Central Bank Pledges To Safeguard Financial Market Stability",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZ2NqMGRGM19JeWU1bGF6d0V5X2pudVZXcnVnakFWQlZlUUhSSUszQjBNVGlmV0dsbTR2eTZMZlVFaEdJRlhRck5xeWRiQW9EendFb3dkNGIyOS1hYm4wWDE0OGJYYUh6X3VHQnNTT3pKRmYtbkQwV1o0dC12SkY5VUVDSl9FMG92R0hyamZBT2R3YVE?oc=5",
+          "source": "Arise News",
+          "published": "2026-12-25T19:23:03+00:00"
+        }
+      ]
+    },
+    {
+      "market": "fx",
+      "market_name": "匯市",
+      "title": "歐元2026持續走弱 失去對日元等優勢",
+      "summary": "歐元在2026年持續下跌，對日元、人民幣與英鎊失去優勢。",
+      "sources": [
+        {
+          "title": "Euro's 2026 Rout Goes Beyond Dollar, Loses Ground Against Yen, Yuan And Pound",
+          "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPcjV0RHVQd1FPMGw1ZjdKTVNHOVRReDhtSS1KNkN6TnpmZTluY3JZZkZCNEV5TERnVFlhSnJ5TDZUenNLNEFIZm5SSFFyQmU1M2pDbzROYmhHcWh4UWtlelk4NTIwWkZJV2RQTjl5WS1IeENtSWhHWjJZSUpJcEtPZGd5amxUNGp6RzNlWGxzQW5oSllfWkc1cDNidnFWZHA4R3JnVXZQNlc2d1JQS1Vsek5FTVNIanU5Q0ZkTTNNX09fblVmNU9MejdVeEVDZ1B3YTdBQWR3cDBMVVh5MDFfbGVOVlJvVGdSQ0ZIY2RhNnREYV9HQUFHZE9HVkR0dFJidy1PZjN1UC04STkzVC0tUVNvQmxJaTFEZ0tOR1N30gGmAkFVX3lxTFBhR0ZZalFPR05yRTU4ckw2NjlSUDhQNldMdlh4TEdPYnY0bmhZQ2tMa1pxT3J0Nktxa3BoS0czNFZGQU9RRW9hTUNtZlF1bEVMb2ZNZ2wyWUx0RWdEdi0xdGdUWi1QNlhTT3JXczh0aHozTENUWG0xeS1BTHZ2d3MtSWdPaUR2NlFjOHRrc0RJRlpCZklXNVVLcnFlcXFKeE5XR1I4dXMxOWJFaFNoN3o0VXhSZkU1V0F5Qk43TjZEdzg2SkRZNUhSaVA1clljVGdKc1VrUFNRQzRfbnk3Q25fczJTa21senZCLVZkNHZXc0dkWC1PbDFCX292TWhRcE5HZ0ltVGR4aHRCNlp0MldkNWgxVF84MExFNzl6U0l3LXczcFl3QQ?oc=5",
+          "source": "NDTV Profit",
+          "published": "2026-12-25T06:30:06+00:00"
+        }
+      ]
+    },
+    {
+      "market": "equity",
+      "market_name": "股市",
+      "title": "日經指數收跌0.59% 東京股市走低",
+      "summary": "日本股市收盤下跌0.59%，跌幅領先其他指數。",
+      "sources": [
+        {
+          "title": "Nikkei 225 closes 0.59% lower as Tokyo decliners edge out advancers",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWlF1YjhQSE1xaWoxMmFiQkh2c3N6V1NQZjFnX3dSTDBqOHoyYlk2SUVFa2QtZWZnMUZzc0FSTGloWHQzcGczb1FqQ2VXUjktOWtqYm5MZk9ZWjBGM0JHRzFoUlEwR2dWSXk2emdmYndpeTgwSkRyemFxRko3bkVkUmwwRU80RGotYjZsZDZPVjZpRFJRYTBrUA?oc=5",
+          "source": "PrimeXBT",
+          "published": "2026-12-25T08:02:03+00:00"
+        }
+      ]
+    },
+    {
+      "market": "equity",
+      "market_name": "股市",
+      "title": "韓國股市回落 聖誕行情減弱",
+      "summary": "韓國股指跌破5,300點，聖誕行情逐漸消退。",
+      "sources": [
+        {
+          "title": "[This Week in the Stock Market?] South Korea Stocks Retreat From 5,300 as Santa Rally Fades",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5uYzl1S0JxX2N4LW1XN2FuUEdvNzktcUhRLTE5cFU4MnNvTS0xejBpU1daTjEyVzgzQjRmN01RUFg0NEJIR2g4T2cyTDBXb3pETkZKNUl4SlE?oc=5",
+          "source": "파이낸셜뉴스",
+          "published": "2026-12-25T21:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "market": "macro",
+      "market_name": "總經",
+      "title": "亞洲市場受美中貿易緩和影響呈現分化",
+      "summary": "美中貿易緩和抵消晶片緊張，亞洲市場表現分歧。",
+      "sources": [
+        {
+          "title": "Asian markets mixed as US-China trade truce offsets chip tensions",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5LbW9HZXkzN3FSU3RTMXByRWZzbDRjR3dBRzd0TmUwTk1PcDkyc21yWExvT1JreDVYWWY4QWZndEdxbEpvTF83UXdIdHB6UUk10gFWQVVfeXFMT1lpcVJpalBqTlpfbUtzZWpfOHFCU1R0RWZmQThhWFAwZHBXa3JsNlRveGNwWTV1SDNPb2poRjV1bnlFMFBNVVk0Wl9EWGZyaGVSN2ExM3c?oc=5",
+          "source": "Business Recorder",
+          "published": "2026-12-25T06:46:51+00:00"
+        }
+      ]
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2441,
+    "completion_tokens": 2149,
+    "total_tokens": 4590
+  }
+}

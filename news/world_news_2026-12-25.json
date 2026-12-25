@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T23:17:28.227329+00:00",
+  "generated_at": "2026-12-25T03:11:32.642861+00:00",
   "date": "2026-12-25",
   "window_hours": 24,
   "model": "openai/gpt-oss-120b",
@@ -8,7 +8,7 @@
     {
       "name": "Google News 商業",
       "ok": true,
-      "count": 48
+      "count": 47
     },
     {
       "name": "Google News 國際",
@@ -23,12 +23,12 @@
     {
       "name": "Google News 亞洲",
       "ok": true,
-      "count": 35
+      "count": 31
     },
     {
       "name": "Google News 台灣財經",
       "ok": true,
-      "count": 42
+      "count": 44
     },
     {
       "name": "CNBC",
@@ -41,8 +41,149 @@
       "count": 11
     }
   ],
-  "status": "llm_error",
-  "note": "模型呼叫失敗，今日不產生摘要",
-  "items": [],
-  "error": "RuntimeError: Groq HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}}\n"
+  "status": "ok",
+  "note": "",
+  "items": [
+    {
+      "market": "macro",
+      "market_name": "總經",
+      "title": "美聯儲近21年首度升息預期",
+      "summary": "美聯儲可能在1月加息，為近21年首度升息，市場押注機率85%。",
+      "sources": [
+        {
+          "title": "Fed近21年來首度在1月升息？市場押注機率達85%",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5MckN1MGpWQzlaRGN4emw4amVDcEFUWmZ3QVdBUVBmTEp4aGFBekY0Mk9PdjVsNlI0a3RZM0RNX0M5YlY5cjBZZnNPOFZrU2c?oc=5",
+          "source": "鉅亨網",
+          "published": "2026-12-24T16:00:36+00:00"
+        }
+      ]
+    },
+    {
+      "market": "fx",
+      "market_name": "匯市",
+      "title": "美元因聯儲預期創四年最佳年增幅",
+      "summary": "美元預計全年上漲7.9%，創四年最大漲幅，同時人民幣因貿易休戰走升。",
+      "sources": [
+        {
+          "title": "Dollar Heads for Biggest Annual Gain in Four Years, Up 7.9% on Fed Tightening Bets",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5YbGhsYmpYMkpWeE9LYW1hWm15djJocm5oLTM5bko0YzRJOVVoUlBRT3JzQmpCZFdZSXhfN0U5UXd5anRnV1p3Q3dYZ0psWnJUMWlqYktjaGtOVWxVSmVhWXc1SXp0eWhBTDVCMUxKNGpTRU9BM1E?oc=5",
+          "source": "BigGo Finance",
+          "published": "2026-12-25T01:25:00+00:00"
+        },
+        {
+          "title": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOQUdoQTI3QjhtamVzejluVmtjU2w4SktlbnFYYlBoUlBxM051SzVSeFhLUC1yQU1PdlZpUWljaTUzU1NvQ0U3dTNXNURlNW9JNWd5V3RHc181dEZGTE16ZkI2U0JKRTczblExLXN4bXJTVUhzcVdScmFyWWl0VTRrb1dRRDhmU0FOTTZiaXdzXzI3cExCM3VnakN5Q2Z3c2FweWZwZ2lNQmV0LXZTZUJidVZGc2VseVRDOUlESzUtY3czTkVpQUpKZEJ6Q3FlN25QbGhCbWVveWdWdXY5VUpTVHhyZ0NXTXRTWkViMnNYN0hBbU5LaHBzbjNMT0U?oc=5",
+          "source": "The Lufkin Daily News",
+          "published": "2026-12-24T18:55:22+00:00"
+        },
+        {
+          "title": "US dollar eyes best year since 2022, yuan rises on trade truce",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcl9NdWtwQTRsc2dRQ2FEc1MxU3pLVGYySGVmb0JjdnViQzlqZUZzZ29pNXpkVXJISjBYVi0ydmdCc0VMY2I5ZFBZaFBHZkJRTFNTRnlGT09ZaDBkOERPZnc1OEd2UzBkZzUya20tcGZsbVlzVnVfTnVwLVlBbE5HY011aDdwZUM3ZmfSAY8BQVVfeXFMTmRtSUdXdUlVWGVxOU5BOEhwRFVmYVpqY0NzcnpzWHlMZE9EWWZmNG5qWmFBM1B3NC1mU1JfemNPZU1Oa0FLUlRYaW5EazFQNllVaVZqbGoxOG9YTkVSemY3OUNtVnhlZlJHYWg3QjA5ODgyeVlXbnc4eDhiSkVDXzE4QU5mVy1nSVNCWU1YLTQ?oc=5",
+          "source": "Forex Factory",
+          "published": "2026-12-24T18:10:00+00:00"
+        }
+      ]
+    },
+    {
+      "market": "macro",
+      "market_name": "總經",
+      "title": "美中延長貿易休戰六個月",
+      "summary": "美國與中國同意將貿易休戰再延長六個月，緩解雙方緊張局勢。",
+      "sources": [
+        {
+          "title": "US and China agree to extend trade truce by six months",
+          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "published": "2026-12-24T14:25:11+00:00"
+        }
+      ]
+    },
+    {
+      "market": "equity",
+      "market_name": "股市",
+      "title": "川普簽AI晶片管制法 台股大跌",
+      "summary": "川普簽署限制中國AI晶片的法案，導致台股指數跌超千點，台積電ADR走低。",
+      "sources": [
+        {
+          "title": "台股下周不妙！川普要簽晶片禁令 台指期夜盤翻車、台積電ADR走低",
+          "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxQOFE1UWtUT0JyanJMaVBsaVJuTndiZmFBM3RUMlc2UVBPNHRmX29GX3NsVEgyeFBUWm9IQTNiUU80Um5iYlFhZGxJWm5MNEhFWUQya01tcXJpaUxKT2IxNGE5NXJ0bC1qWEl6ZFVjQVpkWXQwbzRpM09WODhTSEhsczNab21LTGowa1lfNi1RT3Z1MUlqRVBxR3V5Q1RqSXF0YVN0WDZ3QjNwYVRGMzEwV2JvZENKUUxEQWluZUtBVnhscm5kSEh4ajVjbWlfcDlQVUgxdmFMYlZSRHA1Mm1WQlFqUnFYOGd4SXhsMVJROGM3QURJZnJ5XzhFd08wV0FSR0ZySEhNcTVLUl9aVnV5ZGdpXzZTVE51OVdYbHZRb1FCcGluOGVmTFdjS0JhdnZldnpNRHB1ZVZuM0dJMXF3amlSY1hoQzBMRVN2YVJGM2MyUTBqNWx0a082NjRPZ0JwR2xCR1NUc2wyZ1NrcDN3dmQ0X213a0ROdHNGZ3NMbDdlNnNMdHlUMFAwQ0tqa2Y0bURwZVlHc21xdDg?oc=5",
+          "source": "Yahoo股市",
+          "published": "2026-12-25T02:31:40+00:00"
+        },
+        {
+          "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-25T00:41:20+00:00"
+        },
+        {
+          "title": "US Chip Control Bill Triggers Selloff: Taiwan Stocks Plunge 1,396 Points, 12 Thousand-Dollar Stocks Hit Limit Down",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9vVkJVdE9Fbkl5VEVxaXVkcVc4SHpydWxaa25UMkZVX0c5blFBc19xa2tWcHVnUXF0NXo2T0ZXeWJSNjJVaDNoNjZubWJSenFLenFfTzhFRW5oNF8xSjRZX29kZnRnUzN2czVIRi16T2IzMl9WM2c?oc=5",
+          "source": "BigGo Finance",
+          "published": "2026-12-24T19:35:16+00:00"
+        }
+      ]
+    },
+    {
+      "market": "equity",
+      "market_name": "股市",
+      "title": "台股上漲768點 台幣轉正",
+      "summary": "台股指數當日上漲768點，台幣匯率升至正值收盤。",
+      "sources": [
+        {
+          "title": "Stocks and Currency Both Rally! Taiwan Stocks Surge 768 Points; Taiwan Dollar Turns Positive to Close at NT$33.043, Weekly Line Ends Three-Week Losing Streak",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAyeC01YjVCVmpLUVF0ODV0RWxJTFdkRmpvVGZOZ00xUDh0SXl5SEZYZl9CRXQ0WTd4WXk0Z25MUWtTOE1NWmdLOFV5YUJuZzhKUXJkVEt5a0l3S3hUYTNMNTNaQjM4ZVp2eWZLOU5xTGd3ZC1zQmc?oc=5",
+          "source": "BigGo Finance",
+          "published": "2026-12-24T11:55:00+00:00"
+        }
+      ]
+    },
+    {
+      "market": "bond",
+      "market_name": "債市",
+      "title": "北韓對俄武器供應減少",
+      "summary": "北韓對俄武器供應減少，因烏克蘭戰事變化，可能影響能源與防務債券。",
+      "sources": [
+        {
+          "title": "North Korea’s Arms Pipeline to Russia Dries Up as War in Ukraine Shifts",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbWVDZldBOGFfTlN0ZHRTOEY3amxDUEx2ak82b1Y4UnZNU0xVaDNsY1NSN3Z2SEtzV0JkbW1fbFotbXRfbmxoMUVEYmJvYkR1WVVZVGJpMEx1cFYxOHVhYmVramN0M2pPQW1QOWJvX2JmdGdwM0xDRzVOZkVJQnBseUZFdjVGeGJ2OC1DNWE5RFBDbXY2Zlg0ejUwS1A1NHRid2lyakRWU0s0ajFnR3ZJ?oc=5",
+          "source": "Bloomberg.com",
+          "published": "2026-12-24T23:30:03+00:00"
+        }
+      ]
+    },
+    {
+      "market": "equity",
+      "market_name": "股市",
+      "title": "英國帝國品牌30億英鎊收購案",
+      "summary": "英國煙草巨頭帝國品牌將以約30億英鎊被收購，將退出倫敦證券交易所。",
+      "sources": [
+        {
+          "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+          "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "published": "2026-12-24T15:28:06+00:00"
+        }
+      ]
+    },
+    {
+      "market": "equity",
+      "market_name": "股市",
+      "title": "道指上漲 中國貿易休戰提振情緒",
+      "summary": "道瓊指數收盤上漲430點，受中國貿易休戰延長提振市場情緒。",
+      "sources": [
+        {
+          "title": "Stock Market News, Dec. 24, 2026: Dow ends up 430 points, S&P 500 and Nasdaq finish higher as ‘Santa Claus rally’ period begins; China trade-truce extension lifts sentiment",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM1NVaFE0eVNmYXJGTFFGMXdxTGRrMTlyTnhZSE90a0RxWVpWcHdBZEFnODlOQ0lfWjR4dzljbHFnY010Tk1kbTh6M2Nwak01YnlSaTFyNjNYVXQ1ek9jLVI5aFlreExMM2lPeDFwSVl5ajQ4NDQzZVg0QWtHWkwxbzcyRFd4RTdBRnMxTHFqUkRhelBEUXVjMlNMZVFHdXhObDhjUlhfM1laYWRqcklLNERHZWtlNW84amlz?oc=5",
+          "source": "MarketWatch",
+          "published": "2026-12-24T20:48:00+00:00"
+        }
+      ]
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2371,
+    "completion_tokens": 2191,
+    "total_tokens": 4562
+  }
 }

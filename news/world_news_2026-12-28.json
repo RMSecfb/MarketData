@@ -1,0 +1,183 @@
+{
+  "generated_at": "2026-12-27T23:17:30.640274+00:00",
+  "date": "2026-12-28",
+  "window_hours": 24,
+  "model": "openai/gpt-oss-120b",
+  "headline_count": 70,
+  "feeds": [
+    {
+      "name": "Google News 商業",
+      "ok": true,
+      "count": 39
+    },
+    {
+      "name": "Google News 國際",
+      "ok": true,
+      "count": 37
+    },
+    {
+      "name": "Google News 市場",
+      "ok": true,
+      "count": 100
+    },
+    {
+      "name": "Google News 亞洲",
+      "ok": true,
+      "count": 49
+    },
+    {
+      "name": "Google News 台灣財經",
+      "ok": true,
+      "count": 37
+    },
+    {
+      "name": "CNBC",
+      "ok": true,
+      "count": 5
+    },
+    {
+      "name": "BBC Business",
+      "ok": true,
+      "count": 6
+    }
+  ],
+  "status": "ok",
+  "note": "",
+  "items": [
+    {
+      "market": "equity",
+      "market_name": "股市",
+      "title": "美國晶片出口法案將成法律",
+      "summary": "特朗普不簽署，晶片出口限制法案將自行生效，影響美中貿易與科技股。",
+      "sources": [
+        {
+          "title": "Trump says he'll let chip export bill \"move forward\" but won't sign it",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wY1JEb09JaEJUZEVFeUFPOW9UVEN5RVM2V2cwb05uV2Y1eFBYWDNycXdkdzRIQU1pMENIR2h4d1VydFBDTXVBNnhwSGF4V2NHNkVjRDEydmxKbzJFaVdrenZiMmFqTjdYeHRmUC1QZw?oc=5",
+          "source": "Axios",
+          "published": "2026-12-27T21:52:48+00:00"
+        },
+        {
+          "title": "No veto from Trump: China chip curbs set to become law despite his farm warning",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZzNGMXlNbm9aaTJ5Z2RBZE9oN21YMWZoakdoWTNfejJIVUxsUVJqcWlBUDZiMUdLc3FrYWdoX0NqQ2JpWi1WYlNPaHpDank5bU5uSE5uR3dMSmlYZGN4dlZhc3VxbERVWWFKNHRaeUc2bDdueFM4QnhtWDV5VWVOQjc4ZWQxZFM4NmxTeUZkTXZZbXZySzNEWUhybzc5Nkl2dDdSZldiMTE2YUVBb05KdGNB?oc=5",
+          "source": "investingLive",
+          "published": "2026-12-27T21:58:28+00:00"
+        },
+        {
+          "title": "Trump says he will let export-control bill become law without his signature",
+          "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+          "source": "CNBC",
+          "published": "2026-12-27T22:58:31+00:00"
+        }
+      ]
+    },
+    {
+      "market": "bond",
+      "market_name": "債市",
+      "title": "美聯儲會議紀要公布",
+      "summary": "會議紀要顯示通膨仍具黏性，暗示未來利率政策走向。",
+      "sources": [
+        {
+          "title": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZWoyeHNJN2pHT3FKeXBjdWFydHhSeEpncjZ4NkhDTlNPTkY4V205OHVVZmxsVmdsb3hOWXN5dFNfVWVaN3dia2JQLTRiZVpLN1hYZmdMM0tFMWhHNG1GdDhXVTlhUjEyVlFsSXhTLXhCbzVaTzdZQ2c4X3RZMzdhSDV0eEFYbjFDd05HaXBJdkotMVhGdWJZS1MyWFUwbUZGYkNyMjg4ZXNDY2MtV1pNY1FEbklidTFQLWNVM2duckV4RzNFMDRGclF1dDU?oc=5",
+          "source": "WRAL",
+          "published": "2026-12-27T21:06:18+00:00"
+        }
+      ]
+    },
+    {
+      "market": "bond",
+      "market_name": "債市",
+      "title": "日本央行7-2票通過2027加息路徑",
+      "summary": "BOJ投票決定2027年持續升息，影響日圓與債券市場。",
+      "sources": [
+        {
+          "title": "BOJ Summary of Opinions preview: 7-2 vote puts the pace of 2027 rate hikes in focus",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWUs4c18wQUJMNnRjcGVuckFZOG5GVWZWQnZVMXdNVXNXOV9TenZLNEo1X1FEY0RaOHIzY3FacktYbnpWOWJfaXVnbWp0NVlIbVkzamRGa1pVb3Z5UVluUklfUXZ1NEpJUUJlc0hndGtpRktOajBydjFodGp4a25IMy1QdXZTcDlTS3JhU1R3bk9DdjRJbnk2LUFoSkJsTjVYaVlEMEFYaEFWZTl0WUZOcUFacTFneXphRDlmTjlZTDU?oc=5",
+          "source": "investingLive",
+          "published": "2026-12-27T21:08:13+00:00"
+        }
+      ]
+    },
+    {
+      "market": "fx",
+      "market_name": "匯市",
+      "title": "美元兌日圓在161-162區間波動",
+      "summary": "美元兌日圓持續在上位區間震盪，市場關注日圓弱勢。",
+      "sources": [
+        {
+          "title": "Dollar-Yen Consolidates in Upper 161 Range; Gains Capped Ahead of 162 in Tokyo Market",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KQ2JqNDNRYjExTF9ncEo3WUJIMkhJei1VaUZWZU9PNXI4SHNrRlBnUUh4dFJuTV9HeG1udXVISlU5QzZoczd0TFJNYzVoQXpObzZpOXBYR2h1RklwRUJQRnhYUHpnYS0yZlFCZll0YUJvVXl2Qnc?oc=5",
+          "source": "BigGo Finance",
+          "published": "2026-12-27T21:50:38+00:00"
+        },
+        {
+          "title": "USD/JPY Forecast: Will Yen Weakness Extend Into 2027?",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ2tLOU1nanFRbkFzWnpCUTZsVWY5Y0FWb0xaa2JHRW5oM0NEdURhOE53TV9CT3BIeHdHc1gyZ2RvOV9XUks5Ry1UZHgxYS00azVIZVBwNFhOX2pXZ19ITHZXeVU4dDJVQVZwb1FjWHVEY3FVa3NYc2p0NE1oM2I3UFRnUW9EY0dfNnJtZUpQODJjRmxQQ0NiejJUTGZUQVU?oc=5",
+          "source": "Forex.com",
+          "published": "2026-12-27T17:10:04+00:00"
+        }
+      ]
+    },
+    {
+      "market": "macro",
+      "market_name": "總經",
+      "title": "伊朗核活動比以往更強",
+      "summary": "伊朗原子能署稱核計畫強化，提升中東地緣風險。",
+      "sources": [
+        {
+          "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
+          "url": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html",
+          "source": "CNBC",
+          "published": "2026-12-27T13:42:06+00:00"
+        }
+      ]
+    },
+    {
+      "market": "macro",
+      "market_name": "總經",
+      "title": "烏克蘭首次使用本土彈道導彈攻擊俄羅斯",
+      "summary": "烏克蘭使用自製彈道導彈對俄軍事目標發射，顯示衝突升級。",
+      "sources": [
+        {
+          "title": "Ukraine strikes Russia with domestic ballistic missiles for first time",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSXdnanIwMjdKenFmLVllTU96R2gxeHE3X0Z6dk1OY09qcHVtcjlkTkRGSVBRTldIQ0U0aENib3A3OXVSYlN3UzZJSmpVS1FPYzEwZU9LODFEVXFFQUx1R2JlZ2ZneTJyOU9pUkUwbE1LTHI4aVJ3enZ5SUFzM255V1VJTG1YaFR50gGIAUFVX3lxTFBtVjl0VGVoSWpzT3Y3a05wdXZUQkFqUUpyeFJwaFlieWJnVUt4c3MyZFJyLVBFdmZpbzJNMjk5ZFFZbVEwdHc4U29iYTBZRFI0NVgyWTZmVDBTY1dxZE5LUnM0aWRkQmdQWEI0bHhBck9qV0s2NTB0clN3Vm9iQmhHTFN6bTZ0MGo?oc=5",
+          "source": "DW.com",
+          "published": "2026-12-27T20:01:29+00:00"
+        }
+      ]
+    },
+    {
+      "market": "macro",
+      "market_name": "總經",
+      "title": "蘇丹指控埃塞俄比亞為侵略者",
+      "summary": "蘇丹宣稱埃塞俄比亞為侵略國，數千人逃離，區域緊張升高。",
+      "sources": [
+        {
+          "title": "Sudan declares Ethiopia an aggressor state as thousands flee Gallabat",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQjNkeWJDSGtBZmplSXdjLVk2el9VOXFna0YxTXExNE5NR2ZRbjJST2hyYWIzTEZwN3hzYi1sVjlJY3JMZzVkZkRfYk5TSTM4NnhrRE1Cb2RNb0NwQV9MTEVYbnRERElyUmdROVFFUHF2VFdrQS1GLUhKeXpXTHpCVGVJc0tTTVFLdWNZMzdROEQ2WUZYQi1ISzI0X1YwZzFWUW1YZzdWemVXV1hMZEg4TUJn0gG3AUFVX3lxTE5Qa2pGaV95MXZyNjJWR043SlVsV1RuQ2UxR1FMZXc2ckl1T0FWdmxaMHBXaUpjRWI4ZFdHem1DOGMtaWNFREFhUkt1QUVTUlRMaGxLUUhMczBvNXZIZzZkMnZMeDNpejZoZ2ZRNGNFdzhuNnBPSWp1VklLUEVfMjhHSVhGU3VLYmFWVng0MWQ2MnVVRXBlTnRiVkF3Y19udDF2Yy1NdENHRTJXaVBVaHN0dFhrOTg3QQ?oc=5",
+          "source": "Al Jazeera",
+          "published": "2026-12-27T20:48:45+00:00"
+        }
+      ]
+    },
+    {
+      "market": "fx",
+      "market_name": "匯市",
+      "title": "中國公司遭AI駭客盜走數千萬人民幣",
+      "summary": "駭客利用人工智慧竊取中國企業數千萬人民幣，影響人民幣信心。",
+      "sources": [
+        {
+          "title": "Hackers reportedly used AI to steal millions of yuan from a Chinese company",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE52enMwX0ExdVZpbUYwaW1sRmF0ZXl0c1pJOWpZeUNUZGZxMHkzdmVvQm11NVdPNEY2VlVPaFliQkRkT1VaeDQ1dFZPS3FUdzdTMU9LUmxnRUdMMmZRR0REQjR0TElnMEprUTZpaUd0OA?oc=5",
+          "source": "Techish Kenya",
+          "published": "2026-12-27T18:51:30+00:00"
+        }
+      ]
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2336,
+    "completion_tokens": 2192,
+    "total_tokens": 4528
+  }
+}

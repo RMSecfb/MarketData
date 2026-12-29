@@ -24,8 +24,8 @@
   "y2": {
     "value": 4.85,
     "prev": 4.85,
-    "chg_abs": 0.0,
-    "chg_pct": 0.0,
+    "chg_abs": 0,
+    "chg_pct": 0,
     "date": "2026-12-28",
     "target_date": "2026-12-28",
     "is_stale": false,
@@ -34,8 +34,8 @@
   "y10": {
     "value": 5.04,
     "prev": 5.04,
-    "chg_abs": 0.0,
-    "chg_pct": 0.0,
+    "chg_abs": 0,
+    "chg_pct": 0,
     "date": "2026-12-28",
     "target_date": "2026-12-28",
     "is_stale": false,
@@ -51,7 +51,7 @@
     "is_stale": false,
     "source": "treasury_gov"
   },
-  "spread": 19.0,
+  "spread": 19,
   "sox": {
     "value": 9825.0742,
     "prev": 9743.25,
@@ -276,9 +276,9 @@
     },
     "credit": {
       "hy_oas": {
-        "value": 353.0,
-        "prev": 355.0,
-        "chg_abs": -2.0,
+        "value": 353,
+        "prev": 355,
+        "chg_abs": -2,
         "chg_pct": -0.5634,
         "date": "2026-12-24",
         "target_date": "2026-12-28",
@@ -313,5 +313,59 @@
       "has_stale": true,
       "has_missing": false
     }
-  }
+  },
+  "cds": {
+    "US": {
+      "value": 44.97,
+      "prev": null,
+      "chg_abs": null,
+      "chg_pct": null,
+      "date": "2026-12-28",
+      "name": "美國",
+      "flag": "🇺🇸",
+      "source": "manual"
+    },
+    "KR": {
+      "value": 22.89,
+      "prev": null,
+      "chg_abs": null,
+      "chg_pct": null,
+      "date": "2026-12-28",
+      "name": "南韓",
+      "flag": "🇰🇷",
+      "source": "manual"
+    },
+    "JP": {
+      "value": 30.24,
+      "prev": null,
+      "chg_abs": null,
+      "chg_pct": null,
+      "date": "2026-12-28",
+      "name": "日本",
+      "flag": "🇯🇵",
+      "source": "manual"
+    },
+    "CN": {
+      "value": 33.86,
+      "prev": null,
+      "chg_abs": null,
+      "chg_pct": null,
+      "date": "2026-12-28",
+      "name": "中國",
+      "flag": "🇨🇳",
+      "source": "manual"
+    },
+    "HK": {
+      "value": 23.77,
+      "prev": null,
+      "chg_abs": null,
+      "chg_pct": null,
+      "date": "2026-12-28",
+      "name": "香港",
+      "flag": "🇭🇰",
+      "source": "manual"
+    }
+  },
+  "cds_updated_at": "2026-12-29T00:37:19.351Z",
+  "cds_updated_by": "Cloudflare Pages user"
 }

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T23:17:28.553503+00:00",
-  "date": "2026-12-30",
+  "generated_at": "2026-12-30T23:17:30.423338+00:00",
+  "date": "2026-12-31",
   "window_hours": 24,
   "model": "openai/gpt-oss-120b",
   "headline_count": 70,
@@ -8,17 +8,17 @@
     {
       "name": "Google News 商業",
       "ok": true,
-      "count": 50
+      "count": 42
     },
     {
       "name": "Google News 國際",
       "ok": true,
-      "count": 46
+      "count": 45
     },
     {
       "name": "Google News 市場",
       "ok": true,
-      "count": 99
+      "count": 100
     },
     {
       "name": "Google News 亞洲",
@@ -28,108 +28,150 @@
     {
       "name": "Google News 台灣財經",
       "ok": true,
-      "count": 44
+      "count": 45
     },
     {
       "name": "CNBC",
       "ok": true,
-      "count": 18
+      "count": 19
     },
     {
       "name": "BBC Business",
       "ok": true,
-      "count": 3
+      "count": 6
     }
   ],
   "status": "ok",
   "note": "",
   "items": [
     {
-      "market": "bond",
-      "market_name": "債市",
-      "title": "美國10年、2年債殖利率創新高",
-      "summary": "10年與2年美國國債殖利率在2026年創下歷史新高，顯示債市壓力升高。",
+      "market": "macro",
+      "market_name": "總經",
+      "title": "美聯儲會議紀要鷹派致美股下跌、債券收益上揚",
+      "summary": "美聯儲會議紀要顯示鷹派訊號，導致美股大幅下挫、短期美債殖利率上升，美元走強。",
       "sources": [
         {
-          "title": "US Bonds: Why are 10-year, 2-year treasury yields up record highs in 2026?",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQM3ZOOU5HN2RRUk1ncHhtd1ZMMWRsY0RzSEFxLUdlY1h0eFYtSEF4QTBHQ05PWlpPZXRUZjN2VmJ4dTVYSFFoVnBqWlN0TFpUT2Fkdm0zZHZZQ1lYNU5Vb0hHSHhLbFd0TlI0YTF2WGI4RTFGWE5DUlRCaE1aYkowV3BhQXQ5M2JtdWtscmI1MWloUHF5N183UGtDNU1BaU5GNmQ0Ql94OU5zUk9FakFUVER6SFRJdE1wTlZVd2t1VWwwb0xHLWpicmVsRGdWZzNuYmg4WUJ6ONIB3AFBVV95cUxNQllHbUZGVV9RaHFDSEp1RXVsellCWkRaYnJiMGNxODZuc1U4dWpZSktjS1VYcFd2MllIQTlUYnM0dlkzdm9ZbzlUZ1BxQ1NYeUo4WHdJWlFneXA4OWFhVzRFLU12clNKNDJXSFBfTkVwRVkteHpFcGJ4Mmw0M09rQU1RT2Q3ZEFzTEJmWVhGQl9ESm5sQWg0SFRIVGdMeXZ6aW9WMHctZXNHaURBbnREUFF0SE96V2U5OUhXVTVBZlNHdFZNcnRBMXRFZHVBQzB1VXR2cnNicGt4MUJx?oc=5",
-          "source": "The Economic Times",
-          "published": "2026-12-29T21:51:41+00:00"
-        }
-      ]
-    },
-    {
-      "market": "fx",
-      "market_name": "匯市",
-      "title": "美元升至22個月高點",
-      "summary": "美元在聯儲會議紀要前升至22個月高，提振匯市並推高債券殖利率。",
-      "sources": [
+          "title": "World shares stay down after Fed minutes, oil drops as US inventories rise",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-30T19:43:16+00:00"
+        },
         {
-          "title": "Dollar reaches 22-month high as Fed minutes loom",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWWhSSHhidjRlUWRUWjFCSmlYdUpheWxTNHNvV3JMRGx0OGlvMnlZTDBkUmlqaVA5Wjhpa3VGNGdHSDZGMFU4S0V0aDhTY2phM2d4dFlWWDhISnFFUnJVQnBVOE1tSmluSENuOHF2cXdQR3FVSGVpeWppZE9CWmc5N0FQS0M3VWpIb2ItU2hJQTVnTGFtLTk3eUd6MA?oc=5",
-          "source": "The Spokesman-Review",
-          "published": "2026-12-29T20:05:00+00:00"
+          "title": "【盤前】聯準會放鷹美股連3黑！台指夜盤狂瀉720點 台股漲勢恐中斷",
+          "url": "https://news.google.com/rss/articles/CBMiiANBVV95cUxOb0l0MHdiUkg3RDFrTWVoeDdzV2hHMWpHZTlXNV9URnc3SXAyTC1KeGc5Z1JRRG12VUZOdFZzS0l2TzF3ekg4SGZWREJiczhDcDB3aUtMdW4xeW16Sy1SMTc3bnF5a2xXTkxUaTdMT0hvd3hrbFJLbFpiMXlfd0lMNWdaV2dmbmFrdjZpZ2lnLUJyeW1RcUM5Wk1EUk1LWHNkLWItZXlvVk0tUldpZTBRdmUtQV9tSFBPb1ZKb3VNZDRDOVZHOFcyQ1ctU1loME1YWmctNEFBLWZSajlRMlJpVE1tT0hGX1B1ejlvdTZwZnFDT1pyd1JabmxXTnljNnBYbENhd0h0aWRsSF94T2gzMzNuRXFfSm8tcFZUSXB3cjBndmt0TWpMR01BZ090bzRnMGpEUWhldHhtMThDajQyVlRqVXM2RnpqZEJXejU5RmdGNXVVd3JpODBxYmFrU3FuYzRSTHdrdTliTXV3aVdBZ2dsR2x2TWMyVXU2a2xJeEVBWkJiMjgzTA?oc=5",
+          "source": "Yahoo新聞",
+          "published": "2026-12-30T22:24:00+00:00"
+        },
+        {
+          "title": "〈美股盤後〉Fed會議紀錄曝鷹訊！道瓊跌近500點失守5萬點大關 輝達挫逾2%",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBiQlFXMlJfZFZCaVlBNFFqNHNnQ1F5N3lPM3FtS2VfQjRXRnRrTlNMTnJPSkhKZnJkT1pBLU5IYVNDZlVwQWpnT1laXzZuTUE?oc=5",
+          "source": "鉅亨網",
+          "published": "2026-12-30T21:57:32+00:00"
         }
       ]
     },
     {
       "market": "equity",
       "market_name": "股市",
-      "title": "美股受升息與AI擔憂拖累",
-      "summary": "美國股指因美債殖利率上升與AI監管焦慮而普遍下跌。",
+      "title": "日經指數上漲 20% 且日圓貶至 40 年低點",
+      "summary": "日經指數年內上漲 20%，日圓跌至 40 年低，國債殖利率創 1995 年以來新高。",
       "sources": [
         {
-          "title": "〈美股盤後〉AI資安風暴延燒！標普驚現死亡交叉 費半挫近2% 美光摔逾4%",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9uMXRLV3NDMUxOZUMtb1AyWUhfdGYxck1kREIxTTN0VUxuQWJ6VE1tbHlWTjVJeDB2cnV1MWZFMFVrVnNKLVJmVmZkVQ?oc=5",
-          "source": "鉅亨網",
-          "published": "2026-12-29T21:56:15+00:00"
-        },
+          "title": "Nikkei Ends 2026 Up 20% as Yen Slides to 40-Year Low, JGB Yields Hit 1995 Highs",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5IMVZjTU1fdVdWNnFmZ3RhbGJySUV6RG9sTGFYcDVoZHM3VWlVZVFucEhqYW5FRk0xckJRS1BUS1dXZHFvT3dCb3hJRGxORlh4MXFoRk9jX3htRFZ3akExZ2wwTnZ4YkpvZnBWSkNZNlNreFc5elE?oc=5",
+          "source": "BigGo Finance",
+          "published": "2026-12-30T10:35:00+00:00"
+        }
+      ]
+    },
+    {
+      "market": "fx",
+      "market_name": "匯市",
+      "title": "盧布兌美元、人民幣大幅下跌",
+      "summary": "盧布對美元及人民幣匯率顯著下滑，顯示俄羅斯貨幣承壓。",
+      "sources": [
         {
-          "title": "〈美股早盤〉聖誕行情再遇逆風！美債殖利率攀升、晶片戰陰影籠罩 主要指數開低",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB2SUlJR3VSNTBzZ3pFelRqUFFwem5teWhZQVkxZVpmVExmcER6RWprOEhhcEY2SkdCdWI2SDhYay1Vc21jZXp2a2tFZw?oc=5",
-          "source": "鉅亨網",
-          "published": "2026-12-29T14:37:38+00:00"
-        },
+          "title": "Rubel drops against US dollar, yuan at BCSE",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9QMHJqdHFodlZ1SGVEb3VuZ01qc1ZRcEoxeHdjZnZST2hBSUwzbFhKM3dyMWFlNlNHbVo0akM2SmtWNGQ5WWgxWDE4X2gtQQ?oc=5",
+          "source": "Позірк",
+          "published": "2026-12-30T11:45:52+00:00"
+        }
+      ]
+    },
+    {
+      "market": "fx",
+      "market_name": "匯市",
+      "title": "台幣午盤跌至 33.05 收盤",
+      "summary": "外資拋售逾千億台幣，台幣匯率跌至 33.05，結束四日升勢。",
+      "sources": [
         {
-          "title": "Nasdaq closed lower as AI trade concerns, Treasury yields and Cuba strikes weigh",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSUE2VDdDeGRscGtvbnZ4a203dUp2ZWlLQzg5YkpGXzB0UV9mbVJvdGpZbzh5LVRqVXFZSmJGWFRLS1FqMExEUUkxMUFIX3VVamtWN0RlVUY4TFI0YUpwajhZcU1rSGRBQTRXUzczeWZKN183OUxEbTlMaUt5bTl2ZWwycW8zWmo1N3ozcnNRT2d2eVRaM1VidTRQclZfY2JtMWJUdWpPSGtmd3EwNjl4YXMwMkdMdHRYQnc?oc=5",
-          "source": "Invezz",
-          "published": "2026-12-29T22:08:03+00:00"
+          "title": "Foreign Investors Turn Sellers Before Year-End, Offloading Over NT$10 Billion; Taiwan Dollar Slumps in Afternoon to Close at 33.05, Ending Four-Day Winning Streak",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qa0w3MlhqS3Q3Vk13TkpCOGt0NTFFV3ZfSS1BYmNtRzZwVDhWOUtrd0lrY19Fb2tFUUNuRzdqSTZTS2JzRml2US1QRjRFaENrbFdNTUpQWGpPZ1ZBVk5yNWVsTGtKQ09pX3IyTnVIWGVFZUhRMVE?oc=5",
+          "source": "BigGo Finance",
+          "published": "2026-12-30T10:35:00+00:00"
         }
       ]
     },
     {
       "market": "macro",
       "market_name": "總經",
-      "title": "油價因海灣油輪襲擊下跌",
-      "summary": "儘管海灣油輪遭襲，油價仍出現下滑，影響能源市場情緒。",
+      "title": "烏克蘭在停火前遭大規模導彈與無人機襲擊",
+      "summary": "烏克蘭在與俄羅斯停火前夕遭受大規模導彈與無人機攻擊，提升地緣政治風險。",
       "sources": [
         {
-          "title": "Oil prices dip despite Gulf tanker attacks",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
+          "title": "Ukraine hit by huge missile and drone attack shortly before ceasefire with Russia began",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd3pBR2tGYmVvQURvMDlzak5qVTJjU3NRdmhUY2NYeFpHQUZxMGJIYlFhSE9KaGFXbmdjUGNnLTR4REJya3Z6UGcyQW5qR1ljUjlJalhoTzhwNWIyNDlQV0xPWEJpZHpOT3B1cTBES1BpbnAzNXVmUmVmbkwwY2ktZEZRTFd5Vm1naC1Nc05RZ0Ricml0Ul9ZVGZjN1JiUlg5aWJJdWd3am94SWdkYnliSXNRZzZHTnIyQ3Fv?oc=5",
+          "source": "The Guardian",
+          "published": "2026-12-30T22:35:02+00:00"
+        }
+      ]
+    },
+    {
+      "market": "macro",
+      "market_name": "總經",
+      "title": "胡塞組織報復攻擊沙特四處設施",
+      "summary": "胡塞組織稱在阿美煉油廠油輪遭擊後，對沙特四個目標發動攻擊，影響能源供應。",
+      "sources": [
+        {
+          "title": "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOVF1VjB6Skp6NGtCUVhWZ0NkQ3NqZmxVYkNpYUVXb1dGNGUxM1MwcnllcXc1cHRFSkpIbkcyWGtpMkRjc2x2NDh0bEE3NVFYQ1BhYmZ1cVl1LU00cjFjQ1hqS1FRbUxZZTc5NTdvQTlxalRYOEpBdlVLZHdMXzVTUmtCQ2hoaXQtMVlQVGo4Y1lpdEpMR08yeWNfYkNZVnBsa1pWTXpkVHNhWHFzYVQwYmhWZ2JoTFBNcFUyZjln?oc=5",
           "source": "Reuters",
-          "published": "2026-12-29T22:33:19+00:00"
+          "published": "2026-12-30T21:55:35+00:00"
         }
       ]
     },
     {
-      "market": "macro",
-      "market_name": "總經",
-      "title": "中國DRAM被美軍除名",
-      "summary": "中國主要記憶體廠被美軍方名單除名，可能影響相關公司股價與供應鏈。",
+      "market": "equity",
+      "market_name": "股市",
+      "title": "美股連跌三日 科技股受AI憂慮拖累",
+      "summary": "美國股市連續第三天下跌，科技板塊因AI風險擔憂表現不佳。",
       "sources": [
         {
-          "title": "記憶體要降價了？中國DRAM龍頭獲美軍方除名 美光還握有兩張王牌",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAybDdBQTRpLWFYTGt1Nlo0Q3VYa1RzbmtQQUtKdFRvZk14bUdNNVM4VzRwNVdPd0NFNzdXOTZReFI1S3VVYnNDeUc4QQ?oc=5",
-          "source": "鉅亨網",
-          "published": "2026-12-29T13:34:36+00:00"
+          "title": "US Stocks Fall for Third Day as Tech Drops on Mounting AI Worry",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb0l1U0dsTjBQWjlqUVdRWWF4aHpXQ0FvNDNfMy1Za1lDeWhPczlNQU1yeENMYXZHR1ZxMURWcGkzU3JscmlTYW9LeXNQZUxtbWUtMVd1Z3ozNTdtUGpSRlFweVFVaU9yN05fb21waXFwWHpHNzBGMnM3T0lwX2h2Qk1mRnNXcTQ2bXB3SDJjRlZPX2JkZmI5SXo3bS1hc24xQjBLZ0lrZE5TY2pjN0JxVXJKWQ?oc=5",
+          "source": "Bloomberg",
+          "published": "2026-12-30T21:05:44+00:00"
+        }
+      ]
+    },
+    {
+      "market": "bond",
+      "market_name": "債市",
+      "title": "油價暴跌 4.78% 隨美債殖利率下降",
+      "summary": "布倫特原油價格下跌 4.78% 至 85.10 美元，因美國國債殖利率全線回落。",
+      "sources": [
+        {
+          "title": "Brent crude tumbles 4.78% to $85.10 as Treasury yields slip across the curve",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JOE5LdDlhcFYzeFFaX1pLWnNWaVNWRzFjNFVLemw5dE41MHM4MnNneXgzRHFadUxwVXRhbWUtUXZpMTIyc3hIX0Y2Z1ZSUUtCMEdUUm5CX1BpTDZIRWhVR2Ffc04?oc=5",
+          "source": "CEO Economy",
+          "published": "2026-12-30T22:26:03+00:00"
         }
       ]
     }
   ],
   "usage": {
-    "prompt_tokens": 2381,
-    "completion_tokens": 2500,
-    "total_tokens": 4881
+    "prompt_tokens": 2417,
+    "completion_tokens": 2332,
+    "total_tokens": 4749
   }
 }

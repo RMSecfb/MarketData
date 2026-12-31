@@ -51,7 +51,7 @@
     "is_stale": false,
     "source": "treasury_gov"
   },
-  "spread": 23.0,
+  "spread": 23,
   "sox": {
     "value": 9491.3506,
     "prev": 9634.7998,
@@ -276,9 +276,9 @@
     },
     "credit": {
       "hy_oas": {
-        "value": 351.0,
-        "prev": 352.0,
-        "chg_abs": -1.0,
+        "value": 351,
+        "prev": 352,
+        "chg_abs": -1,
         "chg_pct": -0.2841,
         "date": "2026-12-29",
         "target_date": "2026-12-30",
@@ -313,5 +313,59 @@
       "has_stale": true,
       "has_missing": false
     }
-  }
+  },
+  "cds": {
+    "US": {
+      "value": 45.37,
+      "prev": 45.07,
+      "chg_abs": 0.3,
+      "chg_pct": 0.67,
+      "date": "2026-12-30",
+      "name": "美國",
+      "flag": "🇺🇸",
+      "source": "manual"
+    },
+    "KR": {
+      "value": 22.67,
+      "prev": 22.86,
+      "chg_abs": -0.19,
+      "chg_pct": -0.83,
+      "date": "2026-12-30",
+      "name": "南韓",
+      "flag": "🇰🇷",
+      "source": "manual"
+    },
+    "JP": {
+      "value": 29.89,
+      "prev": 30.18,
+      "chg_abs": -0.29,
+      "chg_pct": -0.96,
+      "date": "2026-12-30",
+      "name": "日本",
+      "flag": "🇯🇵",
+      "source": "manual"
+    },
+    "CN": {
+      "value": 33.46,
+      "prev": 33.63,
+      "chg_abs": -0.17,
+      "chg_pct": -0.51,
+      "date": "2026-12-30",
+      "name": "中國",
+      "flag": "🇨🇳",
+      "source": "manual"
+    },
+    "HK": {
+      "value": 22.95,
+      "prev": 23.95,
+      "chg_abs": -1,
+      "chg_pct": -4.18,
+      "date": "2026-12-30",
+      "name": "香港",
+      "flag": "🇭🇰",
+      "source": "manual"
+    }
+  },
+  "cds_updated_at": "2026-12-31T00:37:15.953Z",
+  "cds_updated_by": "Cloudflare Pages user"
 }

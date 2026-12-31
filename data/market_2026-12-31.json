@@ -228,10 +228,10 @@
     },
     "fx": {
       "usdtwd": {
-        "value": 33.119,
+        "value": 33.114,
         "prev": 33.006,
-        "chg_abs": 0.112999,
-        "chg_pct": 0.3424,
+        "chg_abs": 0.107998,
+        "chg_pct": 0.3272,
         "date": "2026-12-31",
         "target_date": "2026-12-31",
         "is_stale": false,

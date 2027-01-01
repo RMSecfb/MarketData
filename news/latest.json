@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T23:17:26.492914+00:00",
-  "date": "2027-01-01",
+  "generated_at": "2027-01-01T23:17:22.905720+00:00",
+  "date": "2027-01-02",
   "window_hours": 24,
   "model": "openai/gpt-oss-120b",
   "headline_count": 70,
@@ -8,172 +8,41 @@
     {
       "name": "Google News 商業",
       "ok": true,
-      "count": 41
+      "count": 40
     },
     {
       "name": "Google News 國際",
       "ok": true,
-      "count": 45
+      "count": 39
     },
     {
       "name": "Google News 市場",
       "ok": true,
-      "count": 100
+      "count": 99
     },
     {
       "name": "Google News 亞洲",
       "ok": true,
-      "count": 35
+      "count": 40
     },
     {
       "name": "Google News 台灣財經",
       "ok": true,
-      "count": 35
+      "count": 34
     },
     {
       "name": "CNBC",
       "ok": true,
-      "count": 17
+      "count": 5
     },
     {
       "name": "BBC Business",
       "ok": true,
-      "count": 8
+      "count": 9
     }
   ],
-  "status": "ok",
-  "note": "",
-  "items": [
-    {
-      "market": "bond",
-      "market_name": "債市",
-      "title": "美國基準殖利率逼近25年高點",
-      "summary": "美國國債殖利率年終升至25年最高，帶動債市大幅波動。",
-      "sources": [
-        {
-          "title": "The US Benchmark Yield Is Set to End the Year at 25-Year Peak",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMll0QzRTRlA5VWt6ZWJ4VDBxNU55d2YyTVZhYlg0dmpsYVg0MWI1Ti1fX1J6ZXNFZ3VEWXRqMFVWcHBwZUp4dTdGMU1ESDYySk85bVRXckZsczE2VHJOTFVDZ2JpVWtxWGtland3TC14ME94Yi1jV0NqSjlXOHI5N0RtT2RNRlprSFlncHJJWkZyMElyOUFIOXVfbGNPUEVUaVR1RTFrODhzRE5lc2JnaWxR?oc=5",
-          "source": "Bloomberg",
-          "published": "2026-12-31T19:43:52+00:00"
-        },
-        {
-          "title": "Utilities Down as Treasury Yields Finish the Year Strong -- Utilities Roundup",
-          "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNeW1qdTZqZDVTcXloVUs3eEZkWnlBRGZTNWwzWWotaWY5cGctN0hVT2I5OEhzeThSOWFWQWVFNUJTQ095Z0pCZk5vZkxZVmR1Zy1WZzRJUzBtZVlfNFBRTzVRQ1lSOGJqUHJLc2ljeHZaQzl0QjZUU0xNRGpmUzVYbzVIZG9xVURSWUg3b2luRnc2eS0yLUJwSjN0WF85VWV3MDJqUGdsUEs3M1l5MVVnTXBsak9vS09NSUtwRHZFV2dFWnh5MDVsQWdjOENybjIxdVJjQk9rRjVKclkxYUkxSlcxSm9iTkJ4b2hKN3RVRDBMcXJmVzdTTGNRM0xMam5TNDQwdjZsV054dHRhOVR5a2dzRTQ0UHZtX1o2Y1gzUmw4eHhKVU1BSzBqcVhoLTQ0akotdHlqWVR4U1E?oc=5",
-          "source": "www.marketscreener.com",
-          "published": "2026-12-31T22:54:10+00:00"
-        },
-        {
-          "title": "Markets slides, oil prices soar and Treasury yields tick higher to close out a turbulent 2026",
-          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNM0ZJUWE0aE1yeV9JbHNsbkZIdUpnZ2ZDemp6c1F2ZkJ5VEc1d043VEthT0ptenFLMlNOaWJXTVpDVDNJY0xaX2lFczR2RzlHWlIyazl3a2pMZHFWX1E2S040cVFnSGJBUjI0YVlocVBrZVNERnB3MFpQWmkzb3Z3RjdfeUlWZFZWbThMSFNZb3ZqeWxVNDJpM2FHU3JwVTcxMkNfWllCT3A5bnpLUlhzek1TZk9tOWVVV3pTNDZReWRTRTZteUx2X2ttamhnYzhGVUxOeXlHd1dCdy05R2JkUVlUYWlFQWRWbFE3WXFXT3paNEJHRXlycG9NaHo4NGF0VmZQdUE3Snk?oc=5",
-          "source": "The Journal Gazette",
-          "published": "2026-12-31T22:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "market": "macro",
-      "market_name": "總經",
-      "title": "特朗普連續加徵汽車、銅與中國電動車關稅",
-      "summary": "美國總統特朗普宣布提升對加拿大汽車、銅及中國電動車的關稅，重燃貿易緊張。",
-      "sources": [
-        {
-          "title": "Trump Raises Tariffs on Canadian Cars, Reigniting Trade War",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSE9PblRORUlhd2IwREMwTE9pWDRyTjNHdVdKbUJQOXN1Yl8taGEwcDRGZXZhU2tvaVMyVmxBcDRrVkk1TkNHLUx4aXFnM2N3N1FjZzVVcFo1YTBCbG9BcmhYbU1ERnpSMkVDTmV4d2VYSXBYeml4MFBtZlhYcWFhU2FR?oc=5",
-          "source": "The New York Times",
-          "published": "2026-12-31T21:46:51+00:00"
-        },
-        {
-          "title": "Trump hikes Canada auto tariffs to 35%",
-          "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
-          "source": "CNBC",
-          "published": "2026-12-31T22:42:42+00:00"
-        },
-        {
-          "title": "川普突襲課銅關稅！元旦起精煉銅徵15%、2028年翻倍 美銅一度狂飆11%",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBSLXlReWNHZmNYT3FSSVJvLVJQMkZEai1HaDJmeFcyVnZRWXhfcXZhVHlka1NiOFJoNWVnaEpROG4ycGxTclZlc3U5eGdtVkU?oc=5",
-          "source": "鉅亨網",
-          "published": "2026-12-31T13:22:40+00:00"
-        }
-      ]
-    },
-    {
-      "market": "fx",
-      "market_name": "匯市",
-      "title": "日圓收盤創40年新低",
-      "summary": "日圓兌美元收於2026年最低點，為近四十年最低水平。",
-      "sources": [
-        {
-          "title": "Yen closes 2026 at 40-year-end low against dollar, but not weakest major currency",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbkxjRFhwMEthcXBlYWhZblhXd21ObUM2b3NJcFc0R3pyS1NRTUhpQnUxaTNNVThsNnhHWEo3aU1YLW1nWWs2RmV5UjdNUGtIYnhJeHZTcGpYYlg0QjlmdnZ1aEVfSGlMSDJDclNyc0NQMWhsVGV2bi1xOThYdVczVWhfbEtXaktBRWx0dlByOWctbDNQSlRSRm1KbWs4SFBZRUFSN2swYkFEbHRPRWh3VHBfbjNUR2lrWmE2aTMtTkxRVkxiZk1LQ016NmQ?oc=5",
-          "source": "Nikkei Asia",
-          "published": "2026-12-31T19:30:00+00:00"
-        }
-      ]
-    },
-    {
-      "market": "fx",
-      "market_name": "匯市",
-      "title": "新台幣跌至23年新低 33.088元",
-      "summary": "新台幣收盤報33.088元，創下23年來最低，全年貶值1.65元。",
-      "sources": [
-        {
-          "title": "匯市封關…新台幣33.088元創23年新低 全年重貶1.65元把去年升幅全吐光",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE43ck93WEhrLWdZbTZoSHc1RjFNTzNpN1F4TWZmRzA4blJrUjI1bDZKT0E5NG0ya2NMZkNtNlpxX2Q0SHhUZXRuV183ckZjQnpN0gFWQVVfeXFMTWQ5akNTcXBYUjlnNEFqWWhIMXd4LVpJdndXQ1BlakxyekExSVRiX0I4QUdmVzhmNUJiemx1TEdjVHM0RW5fLU5CQ1FNQ09vZV9IbGJuRUE?oc=5",
-          "source": "UDN",
-          "published": "2026-12-31T17:42:29+00:00"
-        },
-        {
-          "title": "Taiwan Dollar Closes Year at NT$33.088, Down 4.99% for 2026 to 23-Year Low",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5FbmNKdkdVYkVBUms1ZUs4RW1qNTNSZnE4UktvbEktVHBvTkpQMENFWm5OMEdISGRUcWczVVM1OEFyMXROdjViRVNpY3JQdDZDdEtiZHhBWWlUclZlLUY0eDIwWVlkNF84VnZrWVZ3aHJKZG1LeXc?oc=5",
-          "source": "BigGo Finance",
-          "published": "2026-12-31T11:35:00+00:00"
-        }
-      ]
-    },
-    {
-      "market": "fx",
-      "market_name": "匯市",
-      "title": "歐元將取代美元成為人民幣籃子主導貨幣",
-      "summary": "預計2027年歐元在中國CFETS人民幣籃子中權重超過美元。",
-      "sources": [
-        {
-          "title": "Euro to Overtake Dollar in CFETS RMB Basket in 2027",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdjdhVVVJUDlSVGV3bmZOSHhVN2tJaG9wTnJSS1BhY2Z3QW01eDRCVGF5N0JjLXZ1RUlfZzJzdTNpLXZZLU1yNUhKNkwyS3lraWhtUVU1YWRNMXVlZElxc1RjQ3IxcDBiUmdfaXFUS3RTTjVaeWdEbC0wTVlndTNwY0ljdGJNNEFKRjVrOUQzQ2l3X3BoemQ0Z0ZwVFF4UzFFMlhQQUFiMlJJRzc1czVZZGl4aw?oc=5",
-          "source": "WEEX",
-          "published": "2026-12-31T13:33:58+00:00"
-        },
-        {
-          "title": "Euro to Overtake Dollar in China's Yuan Exchange-Rate Basket",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RQTNRQWhPdWZPWGU4anhCdFhJZkkwMFlnbVRxWGlOb2s3b19wU1BFTWNxMnQtM1oxSk9BWTZGMzVESmNVQ0xELVlvWnFzNDVJMlNaNkpXaXdCdw?oc=5",
-          "source": "www.tokenpost.com",
-          "published": "2026-12-31T12:25:42+00:00"
-        },
-        {
-          "title": "China to raise euro weighting above US dollar in 2027 yuan basket adjustment",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeXNrbFRJUWd2WjBWb2pMcVROLTZFT21TWmJXSHhST0RLZ1dzYXVVd05hZE1NRTZMRlBfN20xcVVPTXFCS1E4VU02bWhOZnJkVS1jSWVReXFjbWJCRDZyZlVYZzJCQmRNT3hJeXhOT3ZJVkszQ2IwTDNocm9URl9VTVk0T3JjYjJEdGRtQlpHYjNfVG80QWFmYlJoS0JFbm9GWW9PZ0NIazVjVy0tZy1VN1Q3STI?oc=5",
-          "source": "The Straits Times",
-          "published": "2026-12-31T10:41:00+00:00"
-        }
-      ]
-    },
-    {
-      "market": "fx",
-      "market_name": "匯市",
-      "title": "俄羅斯盧布走強後對人民幣跌10%",
-      "summary": "盧布年內先跑贏美元，隨後對人民幣下跌約10%。",
-      "sources": [
-        {
-          "title": "Russia’s ruble beats 2026 dollar forecasts but sheds 10% against the yuan",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONHBzVEtFWHYxWTMxY3hRSHhmWDgyX056YmV0RGo5Ul80ZzRCMVdwb3pIYUIwY0xsTXY3Nnk1amF1dklpQVlGQ2ZncHEwdUpKdGktSFUtUTFRTUdlWUpEdnNSMHhvNFJyQWtJeG9TOFlIR0VxMllhYXFfckYybmtfeHVpWVZhOTVqMG5PcHFwXzZOMi12XzRPMzdOSEpwYi1sMWc?oc=5",
-          "source": "IntelliNews",
-          "published": "2026-12-31T14:17:14+00:00"
-        }
-      ]
-    }
-  ],
-  "usage": {
-    "prompt_tokens": 2407,
-    "completion_tokens": 2500,
-    "total_tokens": 4907
-  }
+  "status": "llm_error",
+  "note": "模型呼叫失敗，今日不產生摘要",
+  "items": [],
+  "error": "RuntimeError: Groq HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}}\n"
 }

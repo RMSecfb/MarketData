@@ -214,10 +214,10 @@
         "symbol": "^GSPC"
       },
       "ixic": {
-        "value": 24493.168,
+        "value": 24493.1699,
         "prev": 24729.8203,
-        "chg_abs": -236.652344,
-        "chg_pct": -0.957,
+        "chg_abs": -236.650391,
+        "chg_pct": -0.9569,
         "date": "2026-12-31",
         "target_date": "2026-12-31",
         "is_stale": false,

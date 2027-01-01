@@ -178,26 +178,26 @@
         "symbol": "^KS11"
       },
       "hsi": {
-        "value": 22773.48,
+        "value": 22773.4805,
         "prev": 22723.8105,
-        "chg_abs": 49.669453,
+        "chg_abs": 49.669922,
         "chg_pct": 0.2186,
         "date": "2026-12-31",
         "target_date": "2026-12-31",
         "is_stale": false,
-        "source": "yahoo_meta:query2.finance.yahoo.com",
+        "source": "yahoo_daily:query2.finance.yahoo.com",
         "name": "香港恒生",
         "symbol": "^HSI"
       },
       "sse": {
-        "value": 3610.972,
+        "value": 3610.9719,
         "prev": 3583.5691,
-        "chg_abs": 27.402908,
+        "chg_abs": 27.402832,
         "chg_pct": 0.7647,
         "date": "2026-12-31",
         "target_date": "2026-12-31",
         "is_stale": false,
-        "source": "yahoo_meta:query2.finance.yahoo.com",
+        "source": "yahoo_daily:query2.finance.yahoo.com",
         "name": "上海綜合",
         "symbol": "000001.SS"
       },
@@ -228,10 +228,10 @@
     },
     "fx": {
       "usdtwd": {
-        "value": 33.114,
+        "value": 33.0668,
         "prev": 33.006,
-        "chg_abs": 0.107998,
-        "chg_pct": 0.3272,
+        "chg_abs": 0.060799,
+        "chg_pct": 0.1842,
         "date": "2026-12-31",
         "target_date": "2026-12-31",
         "is_stale": false,
@@ -240,10 +240,10 @@
         "symbol": "TWD=X"
       },
       "usdhkd": {
-        "value": 7.8428,
+        "value": 7.8417,
         "prev": 7.8388,
-        "chg_abs": 0.00398,
-        "chg_pct": 0.0508,
+        "chg_abs": 0.00291,
+        "chg_pct": 0.0371,
         "date": "2026-12-31",
         "target_date": "2026-12-31",
         "is_stale": false,
@@ -252,10 +252,10 @@
         "symbol": "HKD=X"
       },
       "usdjpy": {
-        "value": 162.75,
+        "value": 162.427,
         "prev": 162.736,
-        "chg_abs": 0.014008,
-        "chg_pct": 0.0086,
+        "chg_abs": -0.30899,
+        "chg_pct": -0.1899,
         "date": "2026-12-31",
         "target_date": "2026-12-31",
         "is_stale": false,
@@ -264,10 +264,10 @@
         "symbol": "JPY=X"
       },
       "audusd": {
-        "value": 0.6478,
+        "value": 0.6471,
         "prev": 0.6495,
-        "chg_abs": -0.001736,
-        "chg_pct": -0.2672,
+        "chg_abs": -0.00239,
+        "chg_pct": -0.3679,
         "date": "2026-12-31",
         "target_date": "2026-12-31",
         "is_stale": false,

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T23:17:22.905720+00:00",
+  "generated_at": "2027-01-02T03:31:32.721059+00:00",
   "date": "2027-01-02",
   "window_hours": 24,
   "model": "openai/gpt-oss-120b",
@@ -8,12 +8,12 @@
     {
       "name": "Google News 商業",
       "ok": true,
-      "count": 40
+      "count": 44
     },
     {
       "name": "Google News 國際",
       "ok": true,
-      "count": 39
+      "count": 41
     },
     {
       "name": "Google News 市場",
@@ -23,17 +23,17 @@
     {
       "name": "Google News 亞洲",
       "ok": true,
-      "count": 40
+      "count": 41
     },
     {
       "name": "Google News 台灣財經",
       "ok": true,
-      "count": 34
+      "count": 36
     },
     {
       "name": "CNBC",
       "ok": true,
-      "count": 5
+      "count": 3
     },
     {
       "name": "BBC Business",
@@ -41,8 +41,119 @@
       "count": 9
     }
   ],
-  "status": "llm_error",
-  "note": "模型呼叫失敗，今日不產生摘要",
-  "items": [],
-  "error": "RuntimeError: Groq HTTP 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"\"}}\n"
+  "status": "ok",
+  "note": "",
+  "items": [
+    {
+      "market": "macro",
+      "market_name": "總經",
+      "title": "美伊衝突升級 多國空襲與制裁",
+      "summary": "美國與以色列對伊朗發動空襲，市場風險上升。",
+      "sources": [
+        {
+          "title": "Trump says the U.S. has launched airstrikes against Iran",
+          "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+          "source": "CNBC",
+          "published": "2027-01-02T01:47:44+00:00"
+        },
+        {
+          "title": "Iran latest: US has resumed strikes, Donald Trump confirms",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRjRza3hHblVCb3oyYVIzd2Z5US1YdTNGcjVoS2pEZXVUa2FfQjA4VjQydXZadGsyODFzNWJDMDVxR19YQXFoR1BxaWRXN3kwdE5lRlZGUFRFQm9EbjhWZ3FndFJEUXJCNF90MktFU21HS2hnS1pHenVGYmI5TWNqSGRjTFFWZXBMbzAxTzlGTDN6cVo0QmdkWktYOFdpX2c?oc=5",
+          "source": "Sky News",
+          "published": "2027-01-02T01:19:42+00:00"
+        },
+        {
+          "title": "U.S., Israel Launch Iran Attacks; How Will Futures Open?",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeUpqaXBYeDRtSTdqNDBCVFhXU1luSllBVUZzZk9jcFR3dVlYSU1GVHZ0b1lGNHRMX0JRSnNFZ3ZKS2x2LUxKMTBSRmtNNHFsTmhuR2JFSUZtZXRfQm9WSGlPLUFCT0ZpdnRaQkVoQ2R4NFk5QnZIMGgtQkF5Rzg4RmNNVjFyRzlDVmFCd1JtTEtibmRZZnlhcjBlcVRUV2VhRmpDekg0Y2R6V2IycGVkVGdNSk9hb0NIbzR1U1c0d3o5VGJNSVg1NUhLcVdleTRqdzZqMXlHcVVQYkxlZG1ScQ?oc=5",
+          "source": "Investor's Business Daily",
+          "published": "2027-01-02T02:39:00+00:00"
+        }
+      ]
+    },
+    {
+      "market": "macro",
+      "market_name": "總經",
+      "title": "歐央行加息 引發歐元兌美元大跌",
+      "summary": "歐洲央行上調利率，歐元兌美元跌逾10%。",
+      "sources": [
+        {
+          "title": "ECB Hiked Rates. Why Did EURUSD Fall 10% in 2026? [TWC] for OANDA:EURUSD by ARGunaSundar",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNV1Z4bTl4U3gwbkRnaWVhZkNlRUtkdUZ0Y01RQTd1bko0YklEdlI1QmJfZXMyWXZzT0tmbHRON0xCSFVQYXVEMHZjcnZTa010bGVNSkpiRGZxWG53Tlk5VW9qclE2UlQ1c1ByNnVxc19WZi05amNhMVpYUkdNRm9nbWZDZFdWTFNKR3dDdWNoelgxTkp5azhBOUNtbTE1MEtfLUVn?oc=5",
+          "source": "TradingView",
+          "published": "2027-01-02T00:26:11+00:00"
+        }
+      ]
+    },
+    {
+      "market": "fx",
+      "market_name": "匯市",
+      "title": "美聯儲加息致日圓跌至七月最低",
+      "summary": "美聯儲加息推動日圓走弱，創七月以來最低點。",
+      "sources": [
+        {
+          "title": "Yen hits weakest level since July after Fed rate hike, Bloomberg reports",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE03QzFSUGdyTWNFckp5bXp4Rng2bjNZV0pkYUp0TzJfXzlvVkZYZmpWOWw2NFVxekpneUZuUGtTS0lBS2Z0YjFKZ2djdW5ZY2pONGc?oc=5",
+          "source": "Digg",
+          "published": "2027-01-02T01:13:15+00:00"
+        },
+        {
+          "title": "USD/JPY Analysis: Yen Struggles Despite BoJ Rate Hike",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaE1rZjZpUzZqU2MtUGdSMlFEQmlpUVFIYktpeE5jdEx0bGlwc1dnZE16aE42azhVQm5mTkM0OThwU21IWjEzYUgya3lzWnRZSVpnbUZVdGttei1NRWhyQjZQT3R1YWFyNVNmVUFwZTctanA3eWUwX0ZRRlJMUmppRGxFeEJhMkVOeHV6ZWxURE11RGZ3dUl2cV9oYnFkNkpT?oc=5",
+          "source": "Forex.com",
+          "published": "2027-01-01T20:03:44+00:00"
+        }
+      ]
+    },
+    {
+      "market": "fx",
+      "market_name": "匯市",
+      "title": "人民幣年度升值創2020以來最大",
+      "summary": "人民幣匯率今年將創自2020以來最大年度漲幅。",
+      "sources": [
+        {
+          "title": "China’s yuan is on track for its biggest annual...",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObVZjakplT2lNUlZpbDVUaS1aS3ljbHRyRndBRUlPUW41T256ZzBMSEM0MEl6aGlOX3V2ajIyNk5tQl9GcUlVZTNFa2lXVEwyV01nLXdXVEUzMm9yQmZEWEhSOHo5U0I3TnZQN2lLaTBoYUNkS3VEc1dXWEFBYWtFWVp2VU5MVGtDV1k2cWRn?oc=5",
+          "source": "Pluang",
+          "published": "2027-01-02T01:14:36+00:00"
+        },
+        {
+          "title": "China’s yuan targets its biggest annual gain since 2020",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSUU3TTBPczdxUTQyNkxuN2wzd290cXgtbnlDOUtaS1pLU3gzS2FLUTRlUmZtanBTVmZ2Z0VHQUlqUE9qNGdnYTFsUG14cW9COG1oUW1IZUNsSUNESEVyMWdVY3Y4RDZNUGlPc2xEX29KQXJibEFqYzdYUXR4QVpvTTFDY1lGbktJTlRKd0Y5c2Fldi1kZWltbkNJNA?oc=5",
+          "source": "IDNFinancials",
+          "published": "2027-01-02T01:00:00+00:00"
+        },
+        {
+          "title": "Yuan poised for best year since 2020 as exports, FX inflows fuel gains",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iXzRTaDZ3cW1iUlp6SDZ2WXBwaXdvRUN0a3hqV0hVeTA0QVdaV0FHRWlUTUQ4djJ1djJBMk9mZUctOHhBYTE5NWJzUFRmTmEtb2FkMUZB0gFWQVVfeXFMTmJfNFNoNndxbWJSWnpINnZZcHBpd29FQ3RreGpXSFV5MDRBV1pXQUdFaVRNRDh2MnV2MkEyT2ZlRy04eEFhMTk1YnNQVGZOYS1vYWQxRkE?oc=5",
+          "source": "Business Recorder",
+          "published": "2027-01-02T00:49:51+00:00"
+        }
+      ]
+    },
+    {
+      "market": "macro",
+      "market_name": "總經",
+      "title": "美提高對加汽車關稅 影響日系車廠",
+      "summary": "美國將對加拿大汽車徵收更高關稅，豐田、本田受衝擊。",
+      "sources": [
+        {
+          "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "published": "2027-01-01T04:10:27+00:00"
+        },
+        {
+          "title": "貿易戰升溫！美升高加國汽車關稅至35％ 豐田與本田衝擊最大",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pWTRnOS14elpfSTRqc1ZaRkZzaW16V2FYUVpBcVFZaGxZOUxyVl84eGV1ZURyVXpVYVJWWDhLWG84aEc1R01yMEtGMUFLa25HdnJwLW1JakpNMkNtZWdN0gFkQVVfeXFMTjNEV2d5ellUdXpZc3plSDhTb2huU2ZVd3htYm96Z0RUTGhaT3BtS00zbU5ReDc1RFQzMUpMckF4VmpZQUsxV2pWRkZtVXVOM1FBRWhiUXRfTTJPZ1JaSnJHdmxfcw?oc=5",
+          "source": "自由財經",
+          "published": "2027-01-01T14:04:32+00:00"
+        }
+      ]
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2279,
+    "completion_tokens": 1890,
+    "total_tokens": 4169
+  }
 }
